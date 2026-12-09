@@ -126,6 +126,24 @@ details.card[open]>summary::after{transform:rotate(-135deg)}
 .exp::before{content:"해설";display:block;font-size:12px;font-weight:800;color:#8a6d1f;margin-bottom:2px}
 .sticky-actions{position:sticky;bottom:0;background:linear-gradient(transparent,var(--paper) 30%);padding:18px 0 calc(8px + env(safe-area-inset-bottom));display:flex;gap:8px;flex-wrap:wrap}
 .sticky-actions .btn{min-width:0;padding:12px 8px;font-size:14px}
+.wishbar{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);font-size:13.5px;color:var(--muted)}
+.wishbar .track{height:8px;background:#efe5da;border-radius:99px;overflow:hidden;margin:6px 0 2px}
+.wishbar .track i{display:block;height:100%;background:linear-gradient(90deg,var(--gold),#e0607e);border-radius:99px}
+.wishbar b{color:var(--curtain)}
+.wishbtn{width:100%;margin-top:10px;border:2px dashed var(--gold);background:#fff8e6;color:#8a5a12;border-radius:12px;padding:11px;font-weight:800;font-size:15px}
+.modal{position:fixed;inset:0;background:rgba(30,10,15,.62);display:flex;align-items:center;justify-content:center;padding:20px;z-index:50;animation:fade .25s}
+.modal[hidden]{display:none}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.ticket{position:relative;overflow:hidden;width:100%;max-width:360px;background:linear-gradient(160deg,#fff7e0,#ffe3ea);border-radius:22px;
+  padding:30px 22px 22px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.35);border:3px solid var(--gold);animation:pop .55s cubic-bezier(.2,1.4,.4,1)}
+.ticket::before,.ticket::after{content:"";position:absolute;top:50%;width:28px;height:28px;border-radius:50%;background:rgba(30,10,15,.62);transform:translateY(-50%)}
+.ticket::before{left:-17px} .ticket::after{right:-17px}
+.ticket .stamp{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.16em;color:#fff;background:var(--curtain);border-radius:999px;padding:4px 12px;position:relative;z-index:1}
+.ticket .big{font-size:32px;font-weight:900;color:#b0234a;margin:14px 0 6px;line-height:1.25;position:relative;z-index:1}
+.ticket .msg{font-size:17px;font-weight:700;color:#4a2d18;line-height:1.6;position:relative;z-index:1}
+.ticket .cut{border-top:2px dashed #d9b46a;margin:18px -22px 14px}
+.ticket .from{font-size:13px;color:#8a6d4f;position:relative;z-index:1}
+.ticket .btn{margin-top:14px;width:100%;position:relative;z-index:1}
 footer{max-width:760px;margin:0 auto;padding:0 16px 30px;color:var(--muted);font-size:12px;text-align:center}
 </style>
 </head>
@@ -155,6 +173,7 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 30px;color:var(--muted);font
           <button class="btn" id="rndSet">랜덤 세트</button>
           <button class="btn alt" id="rndAll">전 범위 랜덤 10문제</button>
         </div>
+        <div class="wishbar" id="wishbar"></div>
       </div>
       <div class="sets" id="sets"></div>
     </div>
@@ -162,6 +181,17 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 30px;color:var(--muted);font
     <div id="qRes" hidden></div>
   </section>
 </main>
+<div class="modal" id="wishModal" hidden role="dialog" aria-modal="true" aria-labelledby="wishTitle">
+  <div class="ticket">
+    <div class="confetti" id="wishConf"></div>
+    <span class="stamp">100 / 100 CLEAR</span>
+    <div class="big" id="wishTitle">소원권 획득!</div>
+    <div class="msg">무엇이든 들어줄 수 있는건<br>들어줄게!</div>
+    <div class="cut"></div>
+    <div class="from" id="wishDate"></div>
+    <button class="btn" id="wishClose">고마워!</button>
+  </div>
+</div>
 <footer>교재 9~14주 내용(유진 오닐 포함)만으로 만든 공부 자료입니다.</footer>
 
 <script>
@@ -923,7 +953,27 @@ const LET = ['A','B','C','D','E'];
 function shuffle(a){ a = a.slice(); for (let i = a.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 function fmtQ(q){ return esc(q).replace(/\b(NOT)\b/g, '<span class="neg">NOT</span>'); }
 
+function perfectCount(){ return SETS.filter(s => store['set' + s.id] === 10).length; }
+function renderWish(){
+  const n = perfectCount(), el = document.getElementById('wishbar');
+  if (store.wish){
+    el.innerHTML = `<button class="wishbtn" id="wishOpen">🎟️ 소원권 다시 보기</button>`;
+    document.getElementById('wishOpen').onclick = openWish;
+  } else {
+    el.innerHTML = `100문제를 모두 맞히면(10세트 전부 10/10) <b>소원권</b>이 생겨요 · <b>${n * 10}</b> / 100
+      <div class="track"><i style="width:${n * 10}%"></i></div>`;
+  }
+}
+function openWish(){
+  document.getElementById('wishDate').textContent = store.wish ? `획득일 ${store.wish}` : '';
+  const m = document.getElementById('wishModal'); m.hidden = false;
+  confetti('wishConf');
+  document.getElementById('wishClose').focus();
+}
+document.getElementById('wishClose').onclick = () => { document.getElementById('wishModal').hidden = true; };
+document.getElementById('wishModal').addEventListener('click', e => { if (e.target.id === 'wishModal') e.target.hidden = true; });
 function renderSets(){
+  renderWish();
   document.getElementById('sets').innerHTML = SETS.map(s => {
     const b = store['set' + s.id];
     const best = b == null ? '아직 안 풀었어요' : `최고 <b>${b}</b> / 10`;
@@ -1004,6 +1054,10 @@ function grade(){
   const items = run.items, n = items.length;
   const score = items.filter(it => it.pick === it.ans).length;
   if (run.key){ store[run.key] = Math.max(store[run.key] || 0, score); save(); }
+  let newWish = false;
+  if (!store.wish && perfectCount() === SETS.length){
+    const d = new Date(); store.wish = `${d.getFullYear()}.${d.getMonth() + 1}.${d.getDate()}`; save(); newWish = true;
+  }
   const perfect = score === n;
   const anyWrong = score < n;
   let h = '';
@@ -1033,10 +1087,12 @@ function grade(){
   document.getElementById('rAgain').onclick = prev.retry;
   const w = document.getElementById('rWrong'); if (w) w.onclick = () => startWrongOnly(prev);
   document.getElementById('rHome').onclick = goHome;
-  if (perfect) confetti();
+  if (perfect) confetti('conf');
+  if (newWish) setTimeout(openWish, 1200);
 }
-function confetti(){
-  const box = document.getElementById('conf'); if (!box) return;
+function confetti(id){
+  const box = document.getElementById(id); if (!box) return;
+  box.innerHTML = '';
   const colors = ['#c89b3c','#e0607e','#7a1f2b','#f2b134','#5aa9e6','#7bc47f'];
   for (let i = 0; i < 46; i++){
     const e = document.createElement('i');
