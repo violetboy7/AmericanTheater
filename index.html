@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>영미 연극의 이해 9~14주 · 공부 & 문제</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{
+  --curtain:#7a1f2b; --curtain-d:#561520; --gold:#c89b3c; --paper:#faf6ef; --card:#ffffff;
+  --ink:#2a2224; --muted:#776a6c; --line:#eadfd3; --ok:#2f7d4f; --ok-bg:#e6f4ea; --bad:#b3261e; --bad-bg:#fbe9e7;
+  --sel:#fff3d6;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  background:var(--paper);color:var(--ink);line-height:1.6;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;cursor:pointer}
+header{background:linear-gradient(180deg,var(--curtain),var(--curtain-d));color:#fff;padding:18px 16px 0;
+  padding-top:calc(18px + env(safe-area-inset-top))}
+.hwrap{max-width:760px;margin:0 auto}
+.kicker{font-size:12px;letter-spacing:.12em;color:#f1d9a4;font-weight:600}
+h1{font-size:21px;margin:2px 0 14px;font-weight:800;letter-spacing:-.01em}
+.tabs{display:flex;gap:6px}
+.tab{flex:1;background:transparent;border:0;color:#f3dfe2;padding:11px 0 12px;font-weight:700;font-size:15px;
+  border-radius:12px 12px 0 0}
+.tab[aria-selected="true"]{background:var(--paper);color:var(--curtain)}
+main{max-width:760px;margin:0 auto;padding:16px 14px 80px}
+.view[hidden]{display:none}
+
+/* study */
+.chips{display:flex;gap:6px;overflow-x:auto;padding:2px 0 12px;position:sticky;top:0;background:var(--paper);z-index:5;
+  scrollbar-width:none;margin:0 -14px;padding-left:14px;padding-right:14px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font-size:14px;font-weight:600;color:var(--muted)}
+.chip[aria-pressed="true"]{background:var(--curtain);border-color:var(--curtain);color:#fff}
+details.card{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:0 0 12px;overflow:hidden}
+details.card>summary{list-style:none;padding:14px 16px;display:flex;align-items:center;gap:10px;cursor:pointer}
+details.card>summary::-webkit-details-marker{display:none}
+details.card>summary::after{content:"";margin-left:auto;width:9px;height:9px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);
+  transform:rotate(45deg);transition:transform .2s;flex:none}
+details.card[open]>summary::after{transform:rotate(-135deg)}
+.wk{flex:none;font-size:12px;font-weight:700;color:var(--curtain);background:#f6e7e9;border-radius:6px;padding:2px 8px}
+.stitle{font-weight:700;font-size:16px}
+.cbody{padding:0 16px 16px;font-size:15px}
+.cbody h4{font-size:15.5px;margin:20px 0 6px;color:var(--curtain);padding-left:9px;border-left:3px solid var(--gold)}
+.cbody h3{font-size:16px;margin:18px 0 8px;color:var(--curtain)}
+.cbody p{margin:6px 0}
+.cbody ul,.cbody ol{margin:6px 0;padding-left:20px}
+.cbody li{margin:3px 0}
+.tbl{overflow-x:auto;margin:8px 0;-webkit-overflow-scrolling:touch}
+.cbody table{border-collapse:collapse;font-size:14px;min-width:100%}
+.cbody th,.cbody td{border:1px solid var(--line);padding:7px 9px;vertical-align:top;text-align:left}
+.cbody th{background:#f6efe6;white-space:nowrap}
+.cbody blockquote{margin:8px 0;padding:8px 12px;background:#f8f2e8;border-radius:8px;color:var(--muted)}
+.cbody strong{color:#1d1416}
+.memo{display:inline-block;font-size:11px;font-weight:700;color:#8a6d1f;background:#f7ecd0;border-radius:4px;padding:0 5px;margin-right:2px;vertical-align:1px}
+.ovnote{font-size:13px;color:var(--muted);margin:0 2px 12px}
+
+/* quiz home */
+.qhero{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:14px}
+.qhero p{margin:0 0 12px;color:var(--muted);font-size:14px}
+.rowbtn{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:0;border-radius:12px;padding:13px 16px;font-weight:700;font-size:15px;background:var(--curtain);color:#fff;flex:1;min-width:140px}
+.btn.alt{background:#fff;color:var(--curtain);border:1.5px solid var(--curtain)}
+.btn.ghost{background:#f1e9df;color:var(--ink)}
+.btn:disabled{opacity:.45;cursor:default}
+.sets{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media (min-width:600px){.sets{grid-template-columns:1fr 1fr 1fr}}
+.set{background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px 12px;text-align:left;display:flex;flex-direction:column;gap:4px;min-height:92px}
+.set .no{font-size:12px;font-weight:800;color:var(--gold);letter-spacing:.06em}
+.set .nm{font-weight:700;font-size:14.5px;line-height:1.35}
+.set .best{margin-top:auto;font-size:12px;color:var(--muted)}
+.set .best b{color:var(--ok)}
+.set.perfect{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+
+/* quiz run */
+.qtop{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.qtop .back{border:0;background:none;color:var(--muted);font-size:14px;padding:6px 0}
+.qtop .meta{margin-left:auto;font-size:13px;color:var(--muted);font-weight:600}
+.bar{height:6px;background:#efe5da;border-radius:99px;overflow:hidden;margin-bottom:14px}
+.bar i{display:block;height:100%;background:var(--gold);width:0;transition:width .25s}
+.dots{display:flex;gap:6px;justify-content:center;margin:0 0 14px;flex-wrap:wrap}
+.dot{width:30px;height:30px;border-radius:50%;border:1.5px solid var(--line);background:#fff;font-size:12.5px;font-weight:700;color:var(--muted);padding:0}
+.dot.done{background:#f3e7c8;border-color:#e2cd96;color:#6b5418}
+.dot.cur{border-color:var(--curtain);color:var(--curtain);box-shadow:0 0 0 2px #f2d6da}
+.qcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 16px}
+.qtag{font-size:12px;font-weight:700;color:var(--curtain);background:#f6e7e9;border-radius:6px;padding:2px 8px;display:inline-block;margin-bottom:10px}
+.qtext{font-size:17px;font-weight:700;line-height:1.5;margin:0 0 14px}
+.qtext .neg{text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:3px;text-underline-offset:3px}
+.opt{display:flex;gap:10px;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:12px;margin:0 0 9px;font-size:15px;line-height:1.5}
+.opt .lt{flex:none;width:26px;height:26px;border-radius:50%;background:#f3ece3;display:grid;place-items:center;font-weight:800;font-size:13px;color:var(--muted)}
+.opt[aria-checked="true"]{border-color:var(--curtain);background:var(--sel)}
+.opt[aria-checked="true"] .lt{background:var(--curtain);color:#fff}
+.nav{display:flex;gap:8px;margin-top:14px}
+.hint{font-size:13px;color:var(--muted);text-align:center;margin-top:10px;min-height:20px}
+
+/* results */
+.score{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 16px;text-align:center;margin-bottom:14px}
+.score .big{font-size:44px;font-weight:800;color:var(--curtain);line-height:1.1}
+.score .big small{font-size:20px;color:var(--muted);font-weight:700}
+.score .lbl{color:var(--muted);font-size:14px;margin-top:4px}
+.cheer{position:relative;overflow:hidden;background:linear-gradient(135deg,#fff4d1,#ffe0e8);border:2px solid var(--gold);border-radius:18px;
+  padding:22px 18px;text-align:center;margin-bottom:14px;animation:pop .5s cubic-bezier(.2,1.4,.4,1)}
+.cheer .t,.cheer .s{position:relative;z-index:1}
+.cheer .t{font-size:22px;font-weight:800;color:#b0234a;line-height:1.4}
+.cheer .s{font-size:15.5px;color:#5a3a20;margin-top:8px;line-height:1.6;font-weight:600}
+@keyframes pop{from{transform:scale(.85);opacity:0}to{transform:none;opacity:1}}
+.confetti{position:absolute;inset:0;pointer-events:none;z-index:0}
+.confetti i{position:absolute;top:-12px;width:8px;height:12px;border-radius:2px;animation:fall linear forwards;opacity:.9}
+@keyframes fall{to{transform:translateY(260px) rotate(540deg);opacity:0}}
+.rv{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:10px}
+.rv .h{display:flex;gap:8px;align-items:center;margin-bottom:6px}
+.mk{font-size:12px;font-weight:800;border-radius:6px;padding:2px 8px}
+.mk.o{background:var(--ok-bg);color:var(--ok)} .mk.x{background:var(--bad-bg);color:var(--bad)}
+.rv .qq{font-weight:700;font-size:15px;margin:0 0 8px}
+.rv .ro{font-size:14px;padding:7px 10px;border-radius:9px;margin:4px 0;display:flex;gap:8px;border:1px solid transparent}
+.rv .ro b{flex:none;width:18px;color:var(--muted)}
+.rv .ro.ans{background:var(--ok-bg);border-color:#bfe0ca}
+.rv .ro.ans b{color:var(--ok)}
+.rv .ro.wrong{background:var(--bad-bg);border-color:#f2c4bf}
+.rv .ro.wrong b{color:var(--bad)}
+.rv .tagline{font-size:12px;color:var(--muted);margin-left:auto}
+.exp{margin-top:10px;background:#f8f2e8;border-radius:10px;padding:10px 12px;font-size:14.5px;line-height:1.65}
+.exp::before{content:"해설";display:block;font-size:12px;font-weight:800;color:#8a6d1f;margin-bottom:2px}
+.sticky-actions{position:sticky;bottom:0;background:linear-gradient(transparent,var(--paper) 30%);padding:18px 0 calc(8px + env(safe-area-inset-bottom));display:flex;gap:8px;flex-wrap:wrap}
+.sticky-actions .btn{min-width:0;padding:12px 8px;font-size:14px}
+footer{max-width:760px;margin:0 auto;padding:0 16px 30px;color:var(--muted);font-size:12px;text-align:center}
+</style>
+</head>
+<body>
+<header>
+  <div class="hwrap">
+    <div class="kicker">영미 연극의 이해 · 9~14주</div>
+    <h1>미국 연극 공부 & 예상 문제</h1>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" id="tab-study" aria-selected="true" aria-controls="study">공부</button>
+      <button class="tab" role="tab" id="tab-quiz" aria-selected="false" aria-controls="quiz">문제</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="study" class="view" role="tabpanel" aria-labelledby="tab-study">
+    <div class="chips" id="chips"></div>
+    <div id="studyList"></div>
+  </section>
+
+  <section id="quiz" class="view" role="tabpanel" aria-labelledby="tab-quiz" hidden>
+    <div id="qHome">
+      <div class="qhero">
+        <p>세트를 고르거나 랜덤으로 시작하세요. 문제는 영어 5지선다이고, 10문제를 다 풀면 한글 해설이 나옵니다. 보기 순서는 풀 때마다 섞여요.</p>
+        <div class="rowbtn">
+          <button class="btn" id="rndSet">랜덤 세트</button>
+          <button class="btn alt" id="rndAll">전 범위 랜덤 10문제</button>
+        </div>
+      </div>
+      <div class="sets" id="sets"></div>
+    </div>
+    <div id="qRun" hidden></div>
+    <div id="qRes" hidden></div>
+  </section>
+</main>
+<footer>교재 9~14주 내용(유진 오닐 포함)만으로 만든 공부 자료입니다.</footer>
+
+<script>
+// o[0] is always the answer; options are shuffled at runtime.
+const SETS = [
+{ id:1, title:"9주 · 미국 연극 개관과 특징", tag:"Week 9", qs:[
+{ q:"Which of the following is NOT correct about the early history of American theater?",
+  o:["From the beginning, colonial theater focused mainly on original stories written by American playwrights.",
+     "Early religious groups, especially the Puritans, believed that acting and plays were sinful.",
+     "By the 18th century, attitudes relaxed and the first permanent theater buildings appeared in Williamsburg and Philadelphia.",
+     "Early American theater relied heavily on British plays and European actors.",
+     "Theater in the colonies started slowly because of religious opposition."],
+  e:"식민지 시대 연극은 미국 창작 이야기가 아니라 영국 연극과 유럽 배우에 크게 의존했습니다. 청교도의 반대로 느리게 시작했고, 18세기에 분위기가 누그러지면서 Williamsburg와 Philadelphia에 첫 상설 극장이 생겼다는 내용은 모두 맞습니다." },
+{ q:"Which of the following is correct about the Theatrical Syndicate?",
+  o:["It was a powerful monopoly headquartered in New York City that took control of theaters and booking networks.",
+     "It was a small, independent group of experimental artists based in Chicago.",
+     "It actively supported serious and experimental artistic plays.",
+     "It was co-founded by Susan Glaspell and her husband George Cram Cook.",
+     "It was formed in the colonial period by the Puritans."],
+  e:"Theatrical Syndicate는 19세기 후반 뉴욕에 본부를 둔 독점 조직으로, 극장과 공연 예약망을 장악했습니다. 상업적 성공에만 집중해 안전하고 대중적인 오락만 만들었고, 실험적이고 진지한 예술극은 지원하지 않았습니다. Glaspell과 Cook이 공동 설립한 것은 Provincetown Players입니다." },
+{ q:"Which of the following was NOT part of the Little Theatre Movement mentioned in the textbook?",
+  o:["The Theatrical Syndicate","Chicago Little Theatre (1912)","Provincetown Players (1915)","Washington Square Players (1915)","Theatre Guild (1918)"],
+  e:"Little Theatre Movement는 20세기 초 Syndicate의 엄격한 상업적 통제에 좌절한 예술가들이 만든 소규모 독립 극단 운동입니다. Chicago Little Theatre, Provincetown Players, Washington Square Players, Theatre Guild가 교재에 나온 예입니다. Theatrical Syndicate는 이 운동이 반발한 상업 독점 조직입니다." },
+{ q:"Which of the following is correct about the Little Theatre Movement?",
+  o:["Its groups focused on artistic quality, serious drama, and experimental staging rather than money.",
+     "It began in the late 18th century in Williamsburg and Philadelphia.",
+     "It was created by the Theatrical Syndicate to increase its profits.",
+     "Its groups performed only British plays with European actors.",
+     "It was led by major Hollywood film studios."],
+  e:"Little Theatre Movement는 20세기 초에 시작됐고, 돈보다 예술적 수준, 진지한 드라마, 실험적 무대 연출을 중시했습니다. Syndicate의 상업적 통제에 대한 반발로 생겨났으므로 Syndicate가 만들었다는 보기는 반대입니다." },
+{ q:"Which of the following is NOT correct about the Provincetown Players?",
+  o:["Its main goal was to bring safe, popular British plays to Broadway.",
+     "It was founded in 1915.",
+     "It was one of the most important groups to come out of the Little Theatre Movement.",
+     "Its main goal was to produce original plays written only by American playwrights.",
+     "It is most famous for discovering and supporting Eugene O'Neill."],
+  e:"Provincetown Players의 목표는 Susan Glaspell, Eugene O'Neill 같은 미국 극작가만의 창작극을 공연하는 것이었습니다. 영국 연극을 브로드웨이에 올리는 것과는 정반대입니다. 1915년 설립, Little Theatre Movement의 가장 중요한 극단 중 하나, O'Neill을 발굴하고 지원한 것으로 가장 유명하다는 내용은 모두 맞습니다." },
+{ q:"Which of the following is correct about the Group Theatre?",
+  o:["It emphasized ensemble acting, in which the whole cast works together as equals.",
+     "It was formed in the 1950s as part of the regional theater network.",
+     "It focused on highlighting one star actor in each production.",
+     "It avoided plays about the economic struggles of the Great Depression.",
+     "It rejected the Stanislavsky system of acting."],
+  e:"Group Theatre는 1930년대에 결성되어 미국의 연기와 연출을 영원히 바꿨습니다. 스타 한 명을 내세우지 않고 전체 출연진이 동등하게 함께하는 앙상블 연기를 강조했고, 대공황(1929–1939)의 경제적 고통을 다룬 사회적 작품을 올렸습니다. 러시아의 Stanislavsky 시스템을 미국에 처음 본격적으로 도입했고, 이것이 나중에 Method로 발전했습니다." },
+{ q:"Which of the following is NOT correct about \"The Method\"?",
+  o:["It was created by American teachers alone and had no connection to Russian theater.",
+     "It evolved from the psychological acting system of Russian director Konstantin Stanislavsky.",
+     "It was adapted by American teachers Lee Strasberg and Stella Adler.",
+     "It requires actors to use their own personal memories and deep emotions.",
+     "It left a permanent mark on American theater and Hollywood cinema."],
+  e:"Method는 러시아 연출가 Konstantin Stanislavsky의 심리적 연기 시스템에서 발전했고, 미국의 Lee Strasberg와 Stella Adler가 이를 각색했습니다. 러시아 연극과 관련이 없다는 보기가 틀렸습니다. 배우가 자신의 개인적 기억과 깊은 감정을 활용해 사실적인 인물을 만든다는 점, 미국 연극과 할리우드 영화에 영구적인 흔적을 남겼다는 점은 맞습니다." },
+{ q:"Which of the following is correct about regional theaters?",
+  o:["They developed starting in the 1950s because Broadway productions were very expensive to produce.",
+     "They were built only inside New York City's theater district.",
+     "Today, most new plays are performed on Broadway first and then sent to regional theaters.",
+     "They were part of the Theatrical Syndicate's booking network.",
+     "They first appeared in the 18th century in Williamsburg and Philadelphia."],
+  e:"브로드웨이 제작비가 매우 비쌌기 때문에 1950년대부터 regional theaters가 발전했습니다. 미국 전역의 주요 도시에 지어져 뉴욕의 재정적 압박 없이 지역 사회에 수준 높은 예술극을 제공했습니다. 오늘날에는 순서가 반대여서, 새 작품 대부분이 Chicago나 San Diego 같은 지역 극장에서 먼저 개발된 뒤 브로드웨이로 갑니다. 그래서 regional theaters를 브로드웨이의 testing ground라고 합니다." },
+{ q:"Which of the following is NOT correct about the relationship between Broadway and Hollywood?",
+  o:["Hollywood stars usually avoid Broadway because stage acting harms their film careers.",
+     "Successful Broadway plays and musicals are regularly adapted into major Hollywood movies.",
+     "Famous Hollywood stars perform in Broadway plays to prove their serious acting skills.",
+     "Major film studios invest large amounts of money in stage musicals.",
+     "Emma Stone, Denzel Washington, and Hugh Jackman are examples of this relationship."],
+  e:"브로드웨이와 할리우드는 매우 가깝고 수익성 있는 관계입니다. 할리우드 스타들은 진지한 연기력을 증명하려고 오히려 브로드웨이 무대에 섭니다. 성공한 브로드웨이 작품의 영화화, 영화사의 뮤지컬 투자, Emma Stone·Denzel Washington·Hugh Jackman 예시는 모두 교재 내용입니다." },
+{ q:"Which of the following is NOT correct about the characteristics of American theater?",
+  o:["Large commercial theaters usually take the biggest risks by producing brand-new, unusual plays.",
+     "Small artistic theaters take risks by producing new, unusual, and challenging plays.",
+     "If a play from a small theater is highly successful, it is frequently transferred to a large commercial theater.",
+     "The musical combines acting, singing, and dancing to tell a unified emotional story.",
+     "Oklahoma!, West Side Story, and Hamilton heavily influenced global popular culture."],
+  e:"위험을 감수하고 새롭고 낯선 작품을 올리는 쪽은 작은 예술극장입니다. 관객과 비평가에게 크게 성공하면 더 많은 관객과 수익을 위해 대형 상업극장으로 옮겨 갑니다. 뮤지컬은 미국이 세계 연극에 한 가장 독특하고 중요한 기여로, 연기·노래·춤을 결합해 하나의 감정적 이야기를 전합니다." }
+]},
+{ id:2, title:"10주 · Eugene O'Neill", tag:"Week 10", qs:[
+{ q:"Which of the following is NOT correct about Eugene O'Neill's family?",
+  o:["His brother Edmund became a famous playwright and helped Eugene start his career.",
+     "His father, James O'Neill, was a highly successful Irish-born stage actor.",
+     "His father spent most of his career playing the same role in The Count of Monte Cristo.",
+     "His mother's morphine addiction began when she was prescribed the drug after Eugene's painful birth.",
+     "His older brother, James \"Jamie\" Jr., suffered from severe alcoholism."],
+  e:"형 Edmund는 유진이 태어나기 전 아기 때 홍역으로 세상을 떠났습니다. 아버지 James는 아일랜드 태생의 성공한 배우였지만 The Count of Monte Cristo의 같은 역만 연기해, 유진은 아버지가 경제적 안정을 위해 예술적 재능을 희생했다고 느꼈습니다. 어머니 Ella의 모르핀 중독은 유진을 낳을 때의 고통 때문에 시작되어 유진에게 깊은 죄책감을 남겼고, 형 Jamie는 심한 알코올 중독이었습니다." },
+{ q:"Which of the following is correct about Eugene O'Neill?",
+  o:["He is widely considered the father of modern American drama.",
+     "He felt that his father was a true artist who refused financial security.",
+     "He won the Pulitzer Prize for Drama only once.",
+     "He was the first playwright to introduce light, comic musicals to the American stage.",
+     "His family life was peaceful and had little influence on his plays."],
+  e:"O'Neill은 현대 미국 드라마의 아버지로 불리며, 진지하고 사실적이며 심리적으로 복잡한 연극을 처음 무대에 올린 미국 극작가입니다. 아버지는 경제적 안정을 위해 예술을 희생했다고 느꼈고, 퓰리처상은 4번 받았습니다. 문제 많은 가족사는 Long Day's Journey into Night 같은 대표작의 주된 영감이 되었습니다." },
+{ q:"Which of the following is NOT correct about O'Neill's birth and death?",
+  o:["He died peacefully at Tao House in Danville, California.",
+     "He was born in a Broadway hotel in Times Square, New York.",
+     "He was born in a hotel because his father was constantly touring for his acting work.",
+     "He died on November 27, 1953, in a room at the Sheraton Hotel in Boston.",
+     "He died of pneumonia."],
+  e:"O'Neill은 1953년 11월 27일 보스턴 Sheraton Hotel 방에서 폐렴으로 사망했습니다. 뉴욕 Times Square의 브로드웨이 호텔에서 태어났기 때문에 호텔방에서 태어나 호텔방에서 죽은 아이러니한 삶이었습니다. Tao House는 1937~1944년에 살았던 집입니다." },
+{ q:"Which of the following is known as Eugene O'Neill's last words?",
+  o:["\"I knew it. I knew it. Born in a hotel room and God damn it, died in a hotel room.\"",
+     "\"I have always depended on the kindness of strangers.\"",
+     "\"When I was seventeen I walked into the jungle, and when I was twenty-one I walked out.\"",
+     "\"I told what ought to be truth.\"",
+     "\"The ground on which I stand.\""],
+  e:"O'Neill은 호텔에서 죽어 가는 것을 알고 \"알았어, 호텔방에서 태어나서 호텔방에서 죽는구나\"라는 쓰라린 말을 남겼습니다. 'kindness of strangers'와 'what ought to be truth'는 Streetcar의 Blanche, 정글 대사는 Death of a Salesman의 Uncle Ben, 'The Ground on Which I Stand'는 August Wilson의 1996년 연설 제목입니다." },
+{ q:"Which of the following is NOT correct about O'Neill's marriages?",
+  o:["His marriage to Carlotta Monterey lasted only a short time and produced his son Eugene Jr.",
+     "He was married three times.",
+     "His first marriage, to Kathleen Jenkins, ended quickly in divorce.",
+     "His marriage to the writer Agnes Boulton lasted ten years and produced Shane and Oona.",
+     "His last wife, the actress Carlotta Monterey, was fiercely protective of him."],
+  e:"아들 Eugene Jr.는 첫 아내 Kathleen Jenkins와의 짧은 결혼에서 태어났습니다. 세 번째이자 마지막 아내인 배우 Carlotta Monterey는 O'Neill을 맹렬히 보호했지만 관계는 자주 힘들고 감정적으로 지쳤습니다. 두 번째 아내 Agnes Boulton과는 10년을 살며 Shane과 Oona를 낳았습니다." },
+{ q:"Which of the following is correct about O'Neill and his daughter Oona?",
+  o:["Oona married Charlie Chaplin at 18, when he was 54, and O'Neill disowned her.",
+     "O'Neill was happy about Oona's marriage and supported the couple.",
+     "Oona married the playwright Arthur Miller.",
+     "O'Neill and Oona reconciled shortly before his death.",
+     "Oona was the daughter of Carlotta Monterey."],
+  e:"Oona는 18세에 54세의 Charlie Chaplin과 결혼했고, O'Neill은 큰 나이 차이에 격노해 Oona와 의절하고 다시는 말하지 않았습니다. Oona는 두 번째 아내 Agnes Boulton의 딸입니다." },
+{ q:"Which of the following is NOT correct about O'Neill's career with the Provincetown Players?",
+  o:["Bound East for Cardiff was inspired by his years working as a journalist in Iowa.",
+     "In 1916, he moved to New York City and spent his summers in Provincetown, Massachusetts.",
+     "In 1916, the group staged his one-act play Bound East for Cardiff.",
+     "Bound East for Cardiff is one of his \"Sea Plays.\"",
+     "Working with the group became a massive turning point in his career."],
+  e:"Bound East for Cardiff는 O'Neill이 젊은 시절 남미와 지중해로 가는 화물 범선의 선원으로 일한 경험에서 나온 'Sea Plays' 중 하나입니다. Iowa에서 기자로 일한 사람은 Susan Glaspell입니다. Provincetown Players는 O'Neill에게 날것의 사실적인 아이디어를 시험할 무대를 주었고, 이것이 경력의 큰 전환점이 되었습니다." },
+{ q:"Which of the following is correct about O'Neill's plays with African American leading actors?",
+  o:["The Dreamy Kid (1918) had an all-Black cast and told of a Black man running from the law to visit his dying grandmother.",
+     "The Emperor Jones (1924) dealt with an interracial marriage under severe social pressure.",
+     "All God's Chillun Got Wings (1920) told the story of a self-proclaimed emperor of a Caribbean island.",
+     "Lloyd Richards and Marlon Brando famously played the leading roles in these plays.",
+     "The Emperor Jones was written as a realistic comedy."],
+  e:"The Dreamy Kid(1918)는 출연진 전원이 흑인인 단막극입니다. The Emperor Jones(1920)는 표현주의로 카리브해 섬의 자칭 황제가 폭정 붕괴 후 환각적인 정글 도주를 하는 이야기이고, All God's Chillun Got Wings(1924)는 사회적 압박을 받는 인종 간 결혼을 다룹니다. 이 역들을 연기한 배우는 Charles Gilpin과 Paul Robeson입니다." },
+{ q:"Which of the following was NOT one of O'Neill's Pulitzer Prize-winning plays listed in the textbook?",
+  o:["The Iceman Cometh","Beyond the Horizon (1920)","Anna Christie (1922)","Strange Interlude (1928)","Long Day's Journey into Night (1957)"],
+  e:"O'Neill은 퓰리처 희곡상을 4번 받은 유일한 미국 극작가입니다. 수상작은 Beyond the Horizon(1920), Anna Christie(1922), Strange Interlude(1928), Long Day's Journey into Night(사후 1957년)입니다. The Iceman Cometh는 Tao House 시절에 쓴 후기 작품입니다." },
+{ q:"Which of the following is NOT correct about O'Neill's Tao House years?",
+  o:["Because of his illness, he wrote almost nothing there, and it was the weakest period of his career.",
+     "He built Tao House in Danville, California, with the prize money from his 1936 Nobel Prize in Literature.",
+     "He lived at Tao House from 1937 to 1944.",
+     "A nervous system disorder made his hands shake violently, which made writing very difficult.",
+     "There he wrote The Iceman Cometh, Long Day's Journey into Night, and A Moon for the Misbegotten."],
+  e:"신경계 장애로 손이 떨려 글쓰기가 어려웠지만, Tao House 시절은 오히려 가장 빛나는 창작기였습니다. 고통스러운 가족사를 돌아보며 가장 위대하고 자전적인 후기 작품인 The Iceman Cometh, Long Day's Journey into Night, A Moon for the Misbegotten을 썼습니다." }
+]},
+{ id:3, title:"10주 · Susan Glaspell & Trifles", tag:"Week 10", qs:[
+{ q:"Which of the following is NOT correct about Susan Glaspell?",
+  o:["She co-founded the Provincetown Players with Eugene O'Neill in 1920.",
+     "She was born in Iowa in 1876.",
+     "She worked as a journalist and novelist before becoming a playwright.",
+     "She was not only a founder of the Provincetown Players but also one of its most important writers and actors.",
+     "Her theater company rejected the commercial, money-focused plays of Broadway."],
+  e:"Glaspell은 1915년 남편 George Cram \"Jig\" Cook과 함께 Provincetown Players를 공동 설립했습니다. O'Neill은 1916년에 합류한 극작가입니다. Iowa 출생(1876), 기자·소설가 출신, 극단의 주요 작가이자 배우였다는 내용은 맞습니다." },
+{ q:"Which of the following is correct about Glaspell's dramatic works?",
+  o:["She won the 1931 Pulitzer Prize for Drama for Alison's House, inspired by the life of poet Emily Dickinson.",
+     "She won the Pulitzer Prize for Drama for Trifles in 1916.",
+     "The Verge (1921) was a light musical comedy.",
+     "Alison's House was inspired by the life of Marilyn Monroe.",
+     "She never wrote any plays for the Provincetown Players."],
+  e:"Glaspell의 경력 정점은 시인 Emily Dickinson의 삶에서 영감을 받은 Alison's House로 받은 1931년 퓰리처 희곡상입니다. 대표작 Trifles(1916)는 Provincetown Players를 위해 썼고, The Verge(1921)는 복잡한 심리적·사회적 주제를 다룬 작품입니다." },
+{ q:"Which of the following is NOT correct about the background of Trifles?",
+  o:["It was retitled \"A Jury of Peers\" at a time when women were already allowed to serve as jurors.",
+     "It was based on a real-life event.",
+     "As a young journalist in Iowa in 1900, Glaspell reported on the murder of a farmer named John Hossack.",
+     "Hossack's wife was accused of killing him in his sleep.",
+     "A year after its premiere, it was turned into a short story called \"A Jury of Peers.\""],
+  e:"단편 'A Jury of Peers'는 여성이 배심원이 될 수 없던 시절에 나왔다는 점이 핵심입니다. Glaspell은 1900년 Iowa의 젊은 기자로서 농부 John Hossack 살인 사건을 취재했고, 아내가 잠든 남편을 죽였다는 혐의를 받았습니다. 그 재판의 기억으로 Trifles를 썼습니다." },
+{ q:"Which of the following is correct about the characters in Trifles?",
+  o:["George Henderson is the young, confident County Attorney investigating the murder.",
+     "Henry Peters is the neighboring farmer who discovered the dead body.",
+     "Lewis Hale is the local Sheriff.",
+     "Mrs. Hale is the Sheriff's wife.",
+     "John and Minnie Wright appear on stage in the final scene."],
+  e:"George Henderson은 검사(County Attorney)입니다. Henry Peters가 보안관(Sheriff), Lewis Hale이 시체를 발견한 이웃 농부이고, 보안관의 아내는 Mrs. Peters입니다. John과 Minnie Wright는 끝까지 무대에 등장하지 않습니다." },
+{ q:"Which of the following is NOT correct about the characters in Trifles?",
+  o:["Seven characters appear on stage, including John and Minnie Wright.",
+     "Mrs. Peters feels she must obey the law, but she hides the crucial evidence.",
+     "Mrs. Hale feels deeply guilty for not visiting her isolated neighbor.",
+     "Lewis Hale is the farmer who discovered the dead body.",
+     "Minnie Wright, the prime suspect, is being held in the local jail."],
+  e:"무대에는 5명만 등장하고, 핵심 인물 2명(살해된 남편 John Wright와 아내 Minnie Wright)은 끝까지 나오지 않습니다. Mrs. Peters는 법을 따라야 한다고 느끼지만 결정적 증거를 숨기고, Mrs. Hale은 고립된 이웃을 찾아가지 않은 데 죄책감을 느낍니다." },
+{ q:"Which of the following is correct about the plot of Trifles?",
+  o:["The play takes place entirely in the messy, freezing kitchen of the Wright farmhouse.",
+     "The three men find the dead canary and use it as evidence.",
+     "The two women tell the County Attorney everything they discovered.",
+     "Minnie killed her husband by poisoning his food.",
+     "The play ends with Minnie's trial in a courtroom."],
+  e:"극 전체가 Wright 농가의 엉망이고 추운 부엌에서 진행됩니다. 남자들은 부엌과 살림을 하찮게 여겨 증거를 찾지 못하고, 두 여성이 죽은 새를 발견합니다. Minnie는 남편이 새를 죽인 것과 똑같은 방식으로 남편의 목을 졸랐고, 극은 두 여성이 죽은 새를 조용히 숨기기로 하면서 끝납니다." },
+{ q:"Which of the following is NOT one of the domestic clues the women notice in Trifles?",
+  o:["A love letter that Minnie wrote to another man","Messy sewing","A broken birdcage","A dead canary with its neck broken","A messy kitchen table"],
+  e:"두 여성은 엉망인 바느질, 부서진 새장, 목이 부러진 카나리아 같은 살림 속 단서로 사건을 풉니다. 제목 해설에서도 바느질, 엉망인 식탁, 새가 가장 중요한 단서라고 설명합니다. 다른 남자에게 쓴 편지는 작품에 나오지 않습니다." },
+{ q:"Which of the following is correct about the meaning of the title Trifles?",
+  o:["Men use the word to insult women's daily tasks, but Glaspell uses it ironically because domestic items become the most important clues.",
+     "It refers to the small crimes that were common on Iowa farms.",
+     "Glaspell uses the word to agree that women's domestic lives are unimportant.",
+     "It is the name of Minnie's singing canary.",
+     "It refers to the twelve jurors at Minnie's trial."],
+  e:"trifle은 작고 하찮고 중요하지 않은 것을 뜻합니다. 남성 인물들은 여성의 일상 업무를 깎아내리려고 이 말을 쓰고, 사회도 여성의 가정생활을 '하찮은 것'으로 취급해 왔습니다. Glaspell은 이 말을 아이러니하게 써서, 바느질과 식탁과 새가 가장 중요한 단서가 되게 합니다." },
+{ q:"Which of the following is NOT correct about the themes of Trifles?",
+  o:["The male investigators solve the crime because they ignore the kitchen and focus on facts.",
+     "Sexism makes the men blind, so they cannot solve the crime.",
+     "Mrs. Hale and Mrs. Peters are very different, but they unite in female solidarity.",
+     "The women understand Minnie's hidden pain because they share the experience of living in a patriarchal society.",
+     "The dead canary symbolizes Minnie, who was a bright, singing woman before her marriage."],
+  e:"남자들은 성차별 때문에 눈이 멀어 사건을 풀지 못합니다. 여성을 존중하지 않아서 가정 공간을 들여다보지 않기 때문입니다. 두 여성의 연대, 가부장 사회에서의 공통 경험, 죽은 카나리아가 결혼 전 밝게 노래하던 Minnie를 상징한다는 점(남편이 그녀를 고립시키고 목소리를 빼앗음)은 모두 맞습니다." },
+{ q:"Which of the following is correct about the resolution of Trifles?",
+  o:["Minnie strangled her husband the same way he killed her bird, and the two women silently agree to hide the dead bird.",
+     "The County Attorney discovers the dead canary and arrests Minnie.",
+     "Mrs. Peters, as the Sheriff's wife, hands the dead bird to her husband.",
+     "Minnie confesses to the crime in front of the two women.",
+     "Mr. Hale finds the broken birdcage and explains the motive to the men."],
+  e:"John은 Minnie를 감정적으로 학대하고 고립시켰으며, 그녀가 사랑하던 노래하는 새를 죽였습니다. Minnie는 결국 폭발해 남편을 같은 방식으로 목 졸라 죽였습니다. 두 여성은 남성 중심의 눈먼 사법 제도로부터 Minnie를 보호하려고 죽은 새를 조용히 숨기기로 합니다." }
+]},
+{ id:4, title:"11주 · Arthur Miller", tag:"Week 11", qs:[
+{ q:"Which of the following is NOT correct about Arthur Miller's personal life?",
+  o:["His daughter, Rebecca Miller, married the actor Marlon Brando.",
+     "Marilyn Monroe converted to Judaism to express her deep loyalty and love for him.",
+     "Even after their divorce and her death, Miller remained deeply dedicated to Monroe's memory.",
+     "He reflected on Monroe's struggles through the character Maggie in After the Fall.",
+     "After Monroe, he married the photographer Inge Morath."],
+  e:"딸 Rebecca Miller는 현대 영화에서 가장 칭송받는 배우 중 한 명인 Daniel Day-Lewis와 결혼했습니다. Monroe는 사랑과 충성을 표현하려고 유대교로 개종했고, Miller는 이혼과 그녀의 비극적 죽음 이후에도 그녀를 기억하며 After the Fall의 Maggie 같은 인물에 반영했습니다." },
+{ q:"Which of the following is correct about Rebecca Miller?",
+  o:["She is the daughter of Arthur Miller and Inge Morath, and an accomplished writer and filmmaker.",
+     "She is the daughter of Arthur Miller and Marilyn Monroe.",
+     "She played Blanche in the original Broadway production of A Streetcar Named Desire.",
+     "She married the director Elia Kazan.",
+     "She was Arthur Miller's younger sister."],
+  e:"Rebecca Miller는 Arthur Miller와 사진작가 Inge Morath 사이의 딸로, 작가이자 영화감독입니다. 배우 Daniel Day-Lewis와 결혼했습니다." },
+{ q:"Which of the following is NOT correct about the Red Scare and HUAC?",
+  o:["HUAC was a theater group that produced and supported Miller's plays.",
+     "The 1950s \"Red Scare\" was a period of intense anti-communist paranoia.",
+     "HUAC stands for the House Un-American Activities Committee.",
+     "HUAC investigated citizens suspected of having communist ties.",
+     "Miller's anger over the HUAC hearings inspired The Crucible."],
+  e:"HUAC(하원 반미활동위원회)는 공산주의자와 연관이 의심되는 시민들을 조사한 기관입니다. 1950년대 Red Scare는 강한 반공 편집증의 시기였고, HUAC 청문회에 대한 분노가 The Crucible을 낳았습니다." },
+{ q:"Which of the following is correct about Elia Kazan?",
+  o:["He directed Death of a Salesman on Broadway in 1949, but later betrayed Miller and former Group Theatre colleagues by accusing them of being communists.",
+     "He was the playwright who wrote The Crucible.",
+     "He bravely refused to name anyone before HUAC.",
+     "He was Miller's brother and lifelong supporter.",
+     "He directed the first production of Trifles."],
+  e:"Kazan은 Miller의 친한 친구이자 1949년 Death of a Salesman을 브로드웨이에 올린 연출가였습니다. 그러나 Miller와 Group Theatre 시절 동료들을 공산주의자라고 고발해 배신했습니다. The Crucible은 Miller의 작품입니다." },
+{ q:"Which of the following is NOT correct about A View from the Bridge?",
+  o:["Miller wrote it to praise Kazan's decision to testify before HUAC.",
+     "It was written in 1955.",
+     "It harshly criticizes people who act as informers and betray their communities.",
+     "It is widely considered Miller's reply to the film On the Waterfront (1954).",
+     "Kazan had used On the Waterfront to justify his own testimony."],
+  e:"Miller는 Kazan의 배신에 혐오감을 느껴 A View from the Bridge(1955)를 썼습니다. 공동체를 배신하는 밀고자를 강하게 비판한 작품이며, Kazan이 증언을 정당화한 영화 On the Waterfront(1954)에 대한 Miller의 응답으로 여겨집니다." },
+{ q:"Which of the following is correct about The Crucible?",
+  o:["It is set during the Salem witch trials of 1692 and serves as an allegory for the anti-communist \"witch hunts.\"",
+     "It is set in 1950s New York and openly names the HUAC members.",
+     "In the play, a group of boys falsely accuse their neighbors of witchcraft.",
+     "It tells the story of Joe Keller, who sold defective airplane parts.",
+     "It was inspired by Miller's marriage to Marilyn Monroe."],
+  e:"The Crucible(1953)은 1692년 Massachusetts Salem 마녀재판을 배경으로, 많은 삶을 망친 현대 반공 '마녀사냥'의 은유로 쓰였습니다. 소녀들이 이웃을 마녀로 거짓 고발해 집단 히스테리와 처형이 벌어지며, 거짓 고발과 정부 부패의 위험을 경고합니다. Joe Keller는 All My Sons의 인물입니다." },
+{ q:"Which of the following is NOT correct about All My Sons (1947)?",
+  o:["Joe Keller is a 63-year-old traveling salesman who loses his job after 34 years.",
+     "It is a tragedy about a businessman named Joe Keller.",
+     "Joe Keller knowingly sold defective airplane parts during World War II to save his company.",
+     "His decision caused the deaths of 21 pilots.",
+     "It explores the consequences of placing wealth and business above human life and social responsibility."],
+  e:"63세 순회 판매원으로 34년 일한 뒤 해고되는 인물은 Death of a Salesman의 Willy Loman입니다. All My Sons의 Joe Keller는 2차 대전 중 회사를 살리려고 결함 있는 항공기 부품을 알면서 팔아 조종사 21명을 죽게 한 사업가입니다." },
+{ q:"Which of the following is correct about After the Fall (1964)?",
+  o:["It is semi-autobiographical: a lawyer named Quentin examines his past, including his marriage to a self-destructive singer named Maggie.",
+     "It won the 1949 Pulitzer Prize and the Tony Award for Best Play.",
+     "The character Maggie is widely understood to represent Rebecca Miller.",
+     "Quentin is a traveling salesman whose career is failing.",
+     "It is set during the Salem witch trials."],
+  e:"After the Fall은 반자전적 작품으로, 변호사 Quentin이 실패한 결혼들을 돌아봅니다. 특히 자기파괴적인 유명 가수 Maggie와의 결혼이 중심이며, Maggie는 Marilyn Monroe를 나타낸다고 널리 여겨집니다. 1949년 퓰리처상과 토니상은 Death of a Salesman입니다." },
+{ q:"Which of the following pairs of Miller's plays and years is NOT correct?",
+  o:["After the Fall – 1954","All My Sons – 1947","Death of a Salesman – 1949","The Crucible – 1953","A View from the Bridge – 1955"],
+  e:"After the Fall은 1964년 작품입니다. 1954년은 Kazan의 영화 On the Waterfront가 나온 해입니다. 나머지 연도는 모두 교재와 같습니다." },
+{ q:"Which of the following is NOT correct about Arthur Miller?",
+  o:["He stayed close friends with Kazan and defended his testimony before HUAC.",
+     "He lived from 1915 to 2005.",
+     "He is considered one of the most important playwrights in American history.",
+     "His life was deeply connected to the political and cultural events of the 20th century.",
+     "Death of a Salesman is a two-act tragedy about a failing traveling salesman."],
+  e:"Miller는 Kazan의 배신에 혐오감을 느꼈고, A View from the Bridge로 밀고자를 비판했습니다. Miller(1915–2005)는 미국 역사상 가장 중요한 극작가 중 한 명이며, 그의 삶은 20세기의 정치적·문화적 사건과 깊이 얽혀 있습니다." }
+]},
+{ id:5, title:"11주 · Death of a Salesman", tag:"Week 11", qs:[
+{ q:"Which of the following is correct about the background of Death of a Salesman?",
+  o:["It criticizes the materialistic promises of post-WWII America and won both the 1949 Pulitzer Prize and the Tony Award for Best Play.",
+     "It criticizes the decline of the aristocratic Old South.",
+     "It is set in 1920s Chicago during the Great Migration.",
+     "It won the Nobel Prize in Literature in 1949.",
+     "It celebrates how the pressure to achieve financial success makes ordinary people stronger."],
+  e:"이 작품은 2차 대전 이후 미국의 물질주의적 약속을 비판하고, 경제적 성공에 대한 압박이 평범한 사람을 어떻게 파괴하는지 보여 줍니다. 1949년 퓰리처 희곡상과 토니상 최우수 연극상을 모두 받았습니다. 배경은 1940년대 후반 Brooklyn입니다." },
+{ q:"Which of the following is NOT correct about the characters in Death of a Salesman?",
+  o:["Bernard is Willy's older brother, who appears only in Willy's hallucinations.",
+     "Willy Loman is a 63-year-old, exhausted traveling salesman who is losing his grip on reality.",
+     "Linda fiercely protects Willy but also enables his illusions.",
+     "Biff was once a high school football star but is now a drifter.",
+     "Happy has a steady job but lives a morally empty life."],
+  e:"환각 속에서만 나타나는 Willy의 형은 Uncle Ben입니다. Bernard는 이웃 Charley의 아들로, Biff와 Happy의 대조 인물입니다. Willy, Linda, Biff, Happy에 대한 설명은 맞습니다." },
+{ q:"Which of the following is correct about Uncle Ben?",
+  o:["He appears only in Willy's hallucinations and represents an idealized version of the American Dream that Willy misunderstands.",
+     "He is Charley's son and a hardworking lawyer.",
+     "He is Willy's boss, who fires him after 34 years.",
+     "He is the only person who attends Willy's funeral.",
+     "He is Willy's younger son, who has a steady job."],
+  e:"Uncle Ben은 Willy의 형으로, Willy의 환각 속에서만 나타납니다. Willy가 좇지만 오해한 이상적인 American Dream을 상징합니다. \"열일곱에 정글에 들어가서 스물하나에 나왔지. 그리고 부자가 됐어\"라는 대사가 Willy를 계속 괴롭힙니다." },
+{ q:"Which of the following is NOT correct about the foils in Death of a Salesman?",
+  o:["Like Willy, Charley believes that being \"well-liked\" is the only key to success.",
+     "Bernard, Charley's son, is a direct foil to Biff and Happy.",
+     "Bernard represents quiet, diligent hard work that actually produces results.",
+     "Charley is a pragmatic, grounded businessman and a direct foil to Willy.",
+     "Charley achieves the American Dream through practical, unglamorous hard work."],
+  e:"'well-liked'와 매력이 성공의 열쇠라고 믿는 사람은 Willy입니다. Charley는 거창한 환상과 거짓 카리스마 대신 실용적이고 성실한 노동으로 American Dream을 이룬 인물로, Willy와 정반대입니다. Bernard도 조용한 성실함으로 Biff·Happy와 대조됩니다." },
+{ q:"Which of the following is correct about \"The Woman\"?",
+  o:["She is Willy's former mistress, and Biff's discovery of her in Willy's Boston hotel room destroys his idealized image of his father.",
+     "She is Howard's wife, who convinces Howard to fire Willy.",
+     "Linda discovers her in the family home in Brooklyn.",
+     "Happy discovers her, and he gives up his job because of it.",
+     "She represents Willy's confidence and loyalty to his family."],
+  e:"The Woman은 Willy가 Boston 출장 때 외도한 비서입니다. Willy의 깊은 불안과 외부 인정에 대한 갈망, 가족에 대한 배신을 상징합니다. 호텔방에서 그녀를 발견한 Biff는 아버지가 'phony'라는 것을 깨닫고 야망을 버린 채 방황과 좀도둑질에 빠집니다." },
+{ q:"Which of the following is NOT correct about Howard?",
+  o:["He gives Willy a local position so that Willy can stop traveling.",
+     "He is Willy's boss.",
+     "He inherited the Wagner company from his father.",
+     "Willy respected Howard's father.",
+     "He ignores Willy's 34 years of loyal service and fires him."],
+  e:"Willy는 Howard에게 지역 근무를 요청하지만 오히려 해고당합니다. Howard는 Willy가 존경한 아버지에게서 Wagner 회사를 물려받았고, Willy의 34년 충성을 무시합니다. 냉혹한 자본주의를 상징하는 인물입니다." },
+{ q:"Which of the following is correct about the plot of Death of a Salesman?",
+  o:["In Act II, Willy is fired when he asks for a local job, and Biff fails to get a business loan.",
+     "In Act I, Willy returns from a very successful sales trip.",
+     "In Act II, Biff gets a business loan and starts his own company.",
+     "At the restaurant, Biff and Happy take good care of their hallucinating father.",
+     "The play is set in 1960s Chicago."],
+  e:"2막에서 Willy는 지역 근무를 요청했다가 해고되고, Biff는 사업 대출에 실패하며 자기 인생이 아버지의 거짓 위에 세워졌음을 깨닫습니다. 식당에서 Biff와 Happy는 환각에 빠진 아버지를 버리고 나갑니다. 1막 배경은 1940년대 후반 Brooklyn이고, Willy는 실패한 출장에서 지쳐 돌아옵니다." },
+{ q:"Which of the following is NOT correct about Willy's death?",
+  o:["Willy dies of a heart attack at the office right after being fired.",
+     "Feeling he is worth more dead than alive, Willy decides to end his life.",
+     "He intentionally crashes his car.",
+     "He hopes that $20,000 in life insurance money will help Biff start a business.",
+     "Before his death, Biff forces Willy to face the truth that they are ordinary, unsuccessful people."],
+  e:"Willy는 살아 있는 것보다 죽는 것이 더 가치 있다고 느끼고, 일부러 차를 들이받아 스스로 목숨을 끊습니다. 2만 달러의 생명보험금이 Biff의 사업에 도움이 되길 바랐습니다. 그 전에 Biff는 자신들이 평범하고 성공하지 못한 사람들이라는 진실을 Willy에게 직면시킵니다." },
+{ q:"Which of the following is correct about the Requiem?",
+  o:["None of Willy's business clients attend the funeral, and Linda is confused because they have just made the final payment on the house.",
+     "Hundreds of Willy's business clients attend the funeral.",
+     "Howard gives a speech praising Willy's 34 years of service.",
+     "Uncle Ben appears at the funeral and gives the family money.",
+     "Linda is relieved because the family can finally move to Boston."],
+  e:"Requiem(장례식)에는 Willy의 사업 고객이 아무도 오지 않습니다. Linda는 막 집 대출을 다 갚았는데 이제 그 집에 살 사람이 없다며 혼란스러워하며 웁니다." },
+{ q:"Which of the following is NOT correct about the themes and reception of Death of a Salesman?",
+  o:["In Korea, the play failed because audiences could not relate to Willy.",
+     "It shows the danger of a capitalist society that values people only for their financial success.",
+     "Willy's inability to accept reality leads to his death.",
+     "Miller argued that an ordinary man like Willy could be a tragic hero.",
+     "In 1983, Miller directed the play in Beijing and later wrote the book Salesman in Beijing."],
+  e:"한국에서 이 작품은 매우 존중받았습니다. Willy는 급속한 산업화 속에서 가족을 위해 희생한 한국 아버지를 떠올리게 했고, 전무송 배우가 수십 년간 Willy를 연기했습니다. 1983년 베이징 공연도 미국 자본주의를 이해 못할 거라는 걱정과 달리 가족 갈등이라는 보편적 주제로 크게 성공했습니다." }
+]},
+{ id:6, title:"12주 · Tennessee Williams", tag:"Week 12", qs:[
+{ q:"Which of the following is NOT correct about Tennessee Williams's life?",
+  o:["He died at Tao House in Danville, California.",
+     "He was born Thomas Lanier Williams III in Mississippi in 1911.",
+     "He died in 1983 in a New York hotel room.",
+     "His official cause of death was choking on a bottle cap.",
+     "Years of drug and alcohol abuse contributed to his declining health."],
+  e:"Williams는 1983년 뉴욕의 호텔방에서 병뚜껑이 목에 걸려 사망했다고 공식 발표되었습니다. 오랜 약물·알코올 남용도 건강 악화에 영향을 줬습니다. Tao House는 Eugene O'Neill의 집입니다." },
+{ q:"Which of the following is correct about Tennessee Williams's father?",
+  o:["Cornelius Williams was an aggressive, heavy-drinking traveling shoe salesman who ridiculed his son's sensitive nature.",
+     "He was a successful Irish-born stage actor.",
+     "He was a Sudeten German immigrant baker who was mostly absent.",
+     "He strongly encouraged his son's sensitive and artistic nature.",
+     "He was a banker who deeply believed in the American Dream."],
+  e:"아버지 Cornelius Williams는 공격적이고 술을 많이 마시며 정서적으로 거리가 먼 순회 구두 판매원이었습니다. 전통적이고 거친 남성성을 선호해 아들의 감수성을 조롱했습니다. 아일랜드 태생 배우는 O'Neill의 아버지, 독일계 이민자 제빵사는 August Wilson의 아버지, 은행가는 Hwang의 아버지입니다." },
+{ q:"Which of the following is NOT correct about Williams's mother, Edwina Dakin Williams?",
+  o:["She inspired the character Laura Wingfield after her lobotomy.",
+     "She was a former \"Southern belle.\"",
+     "She was deeply puritanical.",
+     "She clung to the aristocratic values of the past.",
+     "Her inability to accept reality influenced the character Amanda Wingfield."],
+  e:"전두엽 절제술을 받고 Laura Wingfield의 영감이 된 사람은 누나 Rose입니다. 어머니 Edwina는 남부 상류층 아가씨(Southern belle) 출신으로, 청교도적이고 과거의 귀족적 가치에 집착했습니다. 현실을 받아들이지 못하는 그녀의 모습은 The Glass Menagerie의 Amanda Wingfield에 영향을 줬습니다." },
+{ q:"Which of the following is correct about Williams's sister, Rose?",
+  o:["Rose suffered from schizophrenia, and her parents authorized a prefrontal lobotomy in 1943.",
+     "Rose was his younger sister and became a famous actress.",
+     "Rose's surgery took place in 1911, the year Williams was born.",
+     "Rose was the main inspiration for Amanda Wingfield.",
+     "Williams himself authorized Rose's lobotomy."],
+  e:"Rose는 Williams의 누나이자 가장 가까운 친구였습니다. 조현병을 앓았고 1943년 부모가 전두엽 절제술을 허락해 영구적으로 무능력해졌습니다. 이 일은 평생 Williams를 괴롭혔고, The Glass Menagerie의 Laura Wingfield의 주요 영감이 되었습니다." },
+{ q:"Which of the following is NOT correct about the phases of Williams's career?",
+  o:["In his late phase, critics praised his experimental plays as his greatest works.",
+     "In his early phase, The Glass Menagerie (1944) and A Streetcar Named Desire (1947) brought him international fame.",
+     "His signature style, \"poetic realism,\" blends harsh reality with lyrical language and memory.",
+     "In his middle phase, Cat on a Hot Tin Roof (1955) and Suddenly Last Summer (1958) dealt more openly with taboo subjects.",
+     "In his late phase, he suffered from critical rejection and severe drug and alcohol addiction."],
+  e:"후기(1960년대 후반~1980년대)에는 작품이 더 실험적이고 개인적이 되었지만, 비평가들에게 대체로 무시당하거나 공격받았습니다. 초기의 poetic realism, 중기의 동성애·광기·극단적 폭력 같은 금기 주제는 맞는 설명입니다." },
+{ q:"Which of the following correctly describes \"Eros and Thanatos\" in Williams's plays?",
+  o:["Eros is the life force and sexual desire, Thanatos is the death drive, and uncontrollable desire leads characters toward tragedy and death.",
+     "Eros is the death drive, and Thanatos is sexual desire and passion.",
+     "Eros and Thanatos are the names of the two sisters in A Streetcar Named Desire.",
+     "Eros represents the Old South, and Thanatos represents the industrial North.",
+     "Eros and Thanatos are Japanese theatrical techniques Williams learned from Kabuki."],
+  e:"Eros는 생명력, 성적 욕망, 열정이고 Thanatos는 죽음 충동, 자기파괴, 타락입니다. Williams 작품에서는 통제할 수 없는 성적 욕망(Eros)이 인물을 비극과 죽음(Thanatos)으로 이끕니다." },
+{ q:"Which of the following best describes \"Southern Gothic\" as explained in the textbook?",
+  o:["Stories about a decaying American South, eccentric characters, deeply flawed families, and a sense of doom.",
+     "Optimistic stories about the success of the industrial North.",
+     "Musicals that combine acting, singing, and dancing.",
+     "Plays about the Salem witch trials of 1692.",
+     "Stories about Black Americans moving from the rural South to the urban North."],
+  e:"Southern Gothic은 몰락하는 미국 남부, 기이한 인물, 결함 많은 가족, 파멸의 분위기를 특징으로 합니다. 남부에서 북부로 이주하는 흑인 이야기는 August Wilson의 Joe Turner's Come and Gone(Great Migration)입니다." },
+{ q:"Which of the following is NOT correct about Williams and Japan?",
+  o:["In the Bar of a Tokyo Hotel (1969) is set in New Orleans.",
+     "Williams and Yukio Mishima shared a profound mutual respect.",
+     "Both were gay men who wrote about the conflict between flesh and spirit, beauty, and death.",
+     "Williams was fascinated by Japanese Kabuki and Noh theater.",
+     "The Milk Train Doesn't Stop Here Anymore (1963) used moving screens, stylized movements, and stage assistants."],
+  e:"In the Bar of a Tokyo Hotel(1969)은 제목 그대로 Tokyo가 배경입니다. Williams와 Mishima는 깊이 존중했고, 둘 다 육체와 정신의 갈등, 아름다움, 죽음의 필연성을 쓴 동성애자 작가였습니다. Williams는 가부키와 노에 매료되어 그 기법을 The Milk Train Doesn't Stop Here Anymore에 넣었습니다." },
+{ q:"Which of the following is correct about The Day on Which a Man Dies?",
+  o:["It is an unpublished, highly experimental play that Williams wrote as a tribute to Mishima.",
+     "It was a big hit on Broadway in 1947.",
+     "It was written as a tribute to his sister Rose.",
+     "It was written after Mishima died of natural causes in 1983.",
+     "Mishima took his life in order to protect Japan's pacifist Constitution."],
+  e:"1970년 Mishima가 일본의 평화헌법을 뒤집자는 의미로 할복하자 Williams는 큰 충격을 받았습니다. 그를 기리며 출판되지 않은 매우 실험적인 작품 The Day on Which a Man Dies를 썼고, 예술적 순수성, 동성애, 죽음의 의식화를 탐구했습니다." },
+{ q:"Which of the following is NOT correct about Williams's identity and themes?",
+  o:["Because he grew up in an accepting era, he rarely wrote about people hiding their true desires.",
+     "He was a homosexual man living in a deeply homophobic era.",
+     "His sexual orientation gave him deep empathy for outcasts and marginalized people.",
+     "In his plays, characters often create beautiful lies to survive brutal realities.",
+     "His father preferred a more traditional, rugged masculinity."],
+  e:"Williams는 동성애 혐오가 심한 시대를 살았고, 그 경험 때문에 아웃사이더와 소외된 사람, 판단하는 사회 앞에서 진짜 욕망을 숨겨야 했던 사람들에게 깊이 공감했습니다. 아름다운 거짓말로 가혹한 현실을 버티는 Illusion vs Reality도 대표 주제입니다." }
+]},
+{ id:7, title:"12주 · A Streetcar Named Desire", tag:"Week 12", qs:[
+{ q:"Which of the following is NOT correct about the background of A Streetcar Named Desire?",
+  o:["The play is set at Belle Reve, the family plantation in Laurel, Mississippi.",
+     "It shows the decline of the romanticized, aristocratic Old South.",
+     "Blanche and Stella's family home, Belle Reve, has been lost.",
+     "It is set in New Orleans, Louisiana.",
+     "Soldiers returning from World War II brought a rough, practical survival instinct."],
+  e:"작품 배경은 Louisiana의 New Orleans입니다. Belle Reve는 이미 잃어버린 집안의 저택이고, Laurel, Mississippi는 Stanley가 Blanche에게 편도 버스표를 주며 돌려보내려는 곳입니다. 옛 남부의 몰락과 2차 대전 이후 산업화된 미국의 거친 에너지가 배경입니다." },
+{ q:"Which of the following is correct about the conflict between Blanche and Stanley?",
+  o:["Blanche represents the fragile, aristocratic Old South, while Stanley represents the brutal, vital, industrial New South.",
+     "Stanley represents the poetic Old South, while Blanche represents the industrial New South.",
+     "Blanche demands absolute truth and physical dominance.",
+     "Stanley relies on illusions and good manners to survive.",
+     "Blanche wins the cultural war and stays in New Orleans."],
+  e:"Blanche는 귀족적이고 시적이며 연약한 옛 남부로, 환상과 예의에 기댑니다. Stanley는 산업적이고 거칠며 활력 있는 새 남부로, 절대적 진실과 육체적 지배를 요구합니다. Blanche는 질 수밖에 없는 문화 전쟁을 하고 있습니다." },
+{ q:"Which of the following is NOT correct about Blanche?",
+  o:["She was fired from her job as a nurse for stealing money from Stella.",
+     "She behaves seductively toward Stanley.",
+     "She urges Stella to leave Stanley.",
+     "She was fired from her high school teaching job because of an inappropriate relationship with a student.",
+     "She insults Stanley with words like \"animal\" and \"Polack.\""],
+  e:"Blanche는 고등학교 교사였다가 학생과의 부적절한 관계로 해고되었습니다. Stanley에게 유혹적으로 행동하고, Stella에게 그를 떠나라고 하며, 'animal'이나 'Polack' 같은 인종 비하 표현으로 Stanley를 모욕합니다." },
+{ q:"Which of the following is correct about Stella?",
+  o:["She adapts to the modern world by marrying a working-class man, choosing sexual fulfillment and reality over her aristocratic heritage.",
+     "She clings to the past and goes mad trying to keep her illusions.",
+     "She was born into a working-class family in New Orleans.",
+     "She leaves Stanley and returns to Belle Reve with Blanche.",
+     "She is Stanley's sister."],
+  e:"Blanche와 Stella는 귀족 집안에서 태어났지만 다른 생존 방식을 골랐습니다. Blanche는 과거에 매달리다 미쳐 가고, Stella는 노동계급 남자와 결혼해 귀족적 유산보다 성적 만족과 현실을 택하며 현대 세계에 적응합니다." },
+{ q:"Which of the following is NOT correct about Mitch?",
+  o:["Mitch is an aggressive, confident \"alpha male\" who dominates his environment.",
+     "Like Stanley, Mitch is working-class.",
+     "Mitch is sensitive, clumsy, and tied to his sick mother.",
+     "Mitch offers Blanche a chance at safe domesticity.",
+     "After learning about Blanche's past, Mitch adopts Stanley's cruel worldview."],
+  e:"공격적이고 자신감 넘치는 'alpha male'은 Stanley입니다. Mitch는 예민하고 서툴며 아픈 어머니에게 묶여 있는 인물로, Blanche에게 안정된 가정의 가능성을 주지만 그녀의 과거를 알고 나서 Stanley의 잔인한 시각을 받아들입니다." },
+{ q:"Which of the following is correct about the scenes of A Streetcar Named Desire?",
+  o:["In Scene 3 (Poker Night), Stanley hits Stella, who flees but returns for a passionate reconciliation that shocks Blanche.",
+     "In Scene 1, Stanley gives Blanche a one-way bus ticket back to Laurel.",
+     "In Scene 4, Blanche kisses a young newspaper boy.",
+     "In Scene 6, Stanley tells Stella about Blanche's secret past.",
+     "In Scene 2, Blanche is taken to a mental asylum."],
+  e:"3장 포커의 밤에 Stanley가 Stella를 때리고, Stella는 도망쳤다가 다시 돌아와 격정적으로 화해해 Blanche를 충격에 빠뜨립니다. 편도 버스표는 8장, 신문 배달 소년에게 키스하는 것은 5장, Stanley가 Blanche의 과거를 폭로하는 것은 7장, 정신병원에 가는 것은 11장입니다." },
+{ q:"Which of the following is NOT correct about the scenes of A Streetcar Named Desire?",
+  o:["In Scene 11, Stella believes Blanche's story and leaves Stanley.",
+     "In Scene 6, Blanche tells Mitch that her young husband killed himself after she discovered he was homosexual.",
+     "In Scene 8, Stanley gives Blanche a one-way bus ticket back to Laurel, Mississippi.",
+     "In Scene 9, Blanche admits she lied but says she told \"what ought to be truth.\"",
+     "At the end, Blanche leaves for the asylum saying she has \"always depended on the kindness of strangers.\""],
+  e:"11장에서 Stella는 Stanley와 계속 살기 위해 강간당했다는 Blanche의 말을 믿지 않기로 합니다. 의사가 Blanche를 정신병원으로 데려가고, Blanche는 \"늘 낯선 사람들의 친절에 의지해 왔다\"는 말을 남깁니다." },
+{ q:"Which of the following is correct about the symbol of the paper lantern?",
+  o:["Blanche covers the bare lightbulb with it to soften reality and hide her aging face, but Mitch and later Stanley tear it off.",
+     "It represents Stanley's power and physical dominance.",
+     "It is a gift from Mitch's sick mother.",
+     "It symbolizes Blanche's desire to cleanse herself of past sins.",
+     "Stella breaks it during the poker night."],
+  e:"종이 등은 맨 전구를 가려 현실을 부드럽게 하고 늙어 가는 얼굴을 숨기려는, 환상 속에 살고 싶은 Blanche의 욕구입니다. Mitch가 먼저, 나중에 Stanley가 그것을 찢어 가혹한 현실을 강요합니다. 과거의 죄를 씻으려는 욕구는 목욕(Bathing)의 상징입니다." },
+{ q:"Which of the following is NOT correct about the symbols in A Streetcar Named Desire?",
+  o:["The Varsouviana Polka is the song everyone dances to at Blanche's birthday party.",
+     "Blanche's long, hot baths show a subconscious desire to cleanse herself of past sins and trauma.",
+     "The Varsouviana Polka plays only in Blanche's head.",
+     "Blanche takes the streetcar \"Desire,\" transfers to \"Cemeteries,\" and arrives at \"Elysian Fields.\"",
+     "The streetcar route is a literal map of Eros leading to Thanatos."],
+  e:"Varsouviana Polka는 Blanche의 머릿속에서만 들리는 음악으로, 젊은 남편이 자살할 때 흘러나오던 곡입니다. 벗어날 수 없는 트라우마와 깊어지는 광기를 상징합니다. 생일 저녁 식사는 Mitch가 오지 않아 망쳐집니다." },
+{ q:"Which of the following is correct about Marlon Brando and Elia Kazan?",
+  o:["Brando played Stanley on Broadway (1947) and in the film (1951), using Method acting; he mumbled, sweated, and moved like an animal.",
+     "Brando played Mitch in both the stage play and the film.",
+     "Kazan directed only the film version, not the Broadway production.",
+     "Brando used clear, polite theatrical diction in the traditional style.",
+     "Kazan wrote the play and Williams directed it."],
+  e:"Brando는 브로드웨이(1947)와 영화(1951)에서 Stanley Kowalski를 연기했습니다. Method 연기로 또렷한 무대 발음 대신 웅얼거리고 땀 흘리며 동물처럼 움직여, 거칠고 예측할 수 없는 남성 인물도 가능하다는 것을 보여 줬습니다. Kazan은 무대와 영화를 모두 연출했고, 배우들에게 인물의 심리적 'spine'(핵심 동기)을 찾게 했습니다." }
+]},
+{ id:8, title:"13주 · August Wilson", tag:"Week 13", qs:[
+{ q:"Which of the following is NOT correct about August Wilson's life?",
+  o:["He graduated from the Yale School of Drama, where he studied playwriting.",
+     "He was born Frederick August Kittel Jr. on April 27, 1945, in the Hill District of Pittsburgh.",
+     "His mother, Daisy Wilson, was an African American cleaning woman.",
+     "His father, Frederick Kittel, was a mostly absent Sudeten German immigrant baker.",
+     "After his father died in 1965, he changed his name to honor his mother."],
+  e:"Wilson은 고등학교에서 심한 인종차별을 겪고 15세에 자퇴했으며, Carnegie Library of Pittsburgh에서 책을 읽으며 독학했습니다. Yale School of Drama는 학장 Lloyd Richards와의 인연으로 나오는 곳이지, Wilson이 졸업한 곳이 아닙니다." },
+{ q:"Which of the following is correct about August Wilson?",
+  o:["He dropped out of high school at 15 because of racism and educated himself at the Carnegie Library of Pittsburgh.",
+     "He changed his name to honor his father's German heritage.",
+     "He died of pneumonia in a Boston hotel room.",
+     "He grew up in Laurel, Mississippi.",
+     "His mother was a Sudeten German immigrant."],
+  e:"Wilson은 15세에 인종차별로 학교를 그만두고 Carnegie Library에서 독학했습니다. 이름은 어머니를 기리고 아프리카계 미국인 유산을 받아들이려고 바꿨고, 2005년 10월 2일 Seattle에서 간암으로 세상을 떠났습니다. 보스턴 호텔에서 폐렴으로 죽은 사람은 O'Neill입니다." },
+{ q:"Which of the following is NOT correct about Wilson's career?",
+  o:["He won his two Pulitzer Prizes for Jitney and Radio Golf.",
+     "He began as a poet, influenced by the Black Arts Movement of the 1960s.",
+     "In 1968, he co-founded the Black Horizon Theater in Pittsburgh.",
+     "His career as a major playwright began after he moved to St. Paul, Minnesota.",
+     "Lloyd Richards, dean of the Yale School of Drama, directed the premieres of many of his major plays."],
+  e:"Wilson의 퓰리처상 두 개는 Fences와 The Piano Lesson으로 받았습니다. 1960년대 Black Arts Movement의 영향을 받은 시인으로 시작했고, 1968년 Black Horizon Theater를 공동 설립했으며, St. Paul로 옮긴 뒤 본격적인 극작가 경력이 시작됐습니다." },
+{ q:"Which of the following is correct about Wilson's 1996 speech?",
+  o:["In \"The Ground on Which I Stand,\" he argued that Black theaters received very little funding compared to white theaters.",
+     "The speech was titled \"On Cultural Power\" and was given at Town Hall in 1997.",
+     "In the speech, he strongly supported colorblind casting.",
+     "He argued that Black theaters should merge into white cultural institutions.",
+     "He gave the speech at the Beijing People's Art Theatre."],
+  e:"1996년 TCG 전국 회의 연설 'The Ground on Which I Stand'에서 Wilson은 재정 형평성을 요구하고 colorblind casting을 강하게 비판했습니다. 'On Cultural Power'는 1997년 Town Hall에서 Brustein과 벌인 토론의 제목입니다." },
+{ q:"Which of the following is NOT correct about Wilson's view of colorblind casting?",
+  o:["He believed it helped Black actors tell their own specific cultural stories.",
+     "Colorblind casting means casting actors without considering their race or ethnicity.",
+     "He believed colorblind casting was harmful.",
+     "He argued that it forced Black actors to assimilate into white cultural narratives.",
+     "He believed Black identity should be celebrated and visible on stage."],
+  e:"Wilson은 colorblind casting이 흑인 배우에게 자기 문화의 이야기를 하게 하는 대신 백인 문화 서사에 동화되도록 강요한다고 봤습니다. 흑인 정체성은 지워지거나 무시되지 않고 무대에서 드러나고 기려져야 한다는 입장입니다." },
+{ q:"Which of the following is correct about the 1997 debate between Wilson and Robert Brustein?",
+  o:["Brustein defended colorblind casting as \"universal,\" while Wilson argued that \"universal\" in American culture almost always meant \"white.\"",
+     "Wilson defended colorblind casting, while Brustein criticized it.",
+     "Both agreed that theater should be separated by race.",
+     "The debate took place at the TCG national conference in 1996.",
+     "Brustein argued that African Americans needed their own autonomous cultural institutions."],
+  e:"1997년 뉴욕 Town Hall의 토론 'On Cultural Power'에서 Brustein은 위대한 예술은 보편적이어야 하고 어떤 인종의 배우든 셰익스피어를 포함한 모든 역을 맡을 수 있어야 한다며 colorblind casting을 옹호했습니다. Wilson은 미국에서 'universal'은 거의 'white'를 뜻한다며, 흑인에게 자율적인 문화 기관이 필요하다고 주장했습니다." },
+{ q:"Which of the following is NOT correct about the American Century Cycle?",
+  o:["The plays were written and premiered in the same order as the decades they depict.",
+     "It consists of ten plays.",
+     "Each play is set in a different decade of the 20th century.",
+     "Nine of the ten plays are set in the Hill District of Pittsburgh.",
+     "It is also called the Pittsburgh Cycle."],
+  e:"배경 연대 순서와 발표 순서는 다릅니다. 가장 먼저 발표된 작품은 1970년대 배경의 Jitney(1979)이고, 가장 나중은 1990년대 배경의 Radio Golf(2005)입니다. 10편, 각기 다른 10년, 9편이 Hill District 배경이라는 점은 맞습니다." },
+{ q:"Which play in the American Century Cycle is the only one set outside Pittsburgh, in Chicago?",
+  o:["Ma Rainey's Black Bottom","Fences","The Piano Lesson","Jitney","Gem of the Ocean"],
+  e:"Ma Rainey's Black Bottom(1982, 1920년대 배경)만 유일하게 Chicago가 배경입니다. 백인 음반 제작자가 흑인 음악가를 경제적·예술적으로 착취하는 문제를 다룹니다." },
+{ q:"Which of the following matches of play, decade, and theme is NOT correct?",
+  o:["Radio Golf – 1970s – an unlicensed taxi station",
+     "Gem of the Ocean – 1900s – the legacy of slavery and spiritual healing",
+     "Joe Turner's Come and Gone – 1910s – the Great Migration",
+     "The Piano Lesson – 1930s – whether to sell or keep a carved family piano",
+     "Two Trains Running – 1960s – the Civil Rights Movement and urban renewal"],
+  e:"무허가 택시(jitney) 정류장은 1970년대 배경의 Jitney입니다. Radio Golf는 1990년대 배경으로, 젠트리피케이션과 역사적 과거·문화적 뿌리를 기억하는 일의 중요성을 다룹니다." },
+{ q:"Which of the following is correct about the plays of the American Century Cycle?",
+  o:["King Hedley II (1980s) shows the devastating effects of Reagan-era economics, crime, and the breakdown of community morals.",
+     "Seven Guitars (1940s) is about gentrification displacing poor residents.",
+     "Jitney (1970s) is about white record producers exploiting Black musicians.",
+     "Ma Rainey's Black Bottom (1920s) is about a family debating whether to sell a piano.",
+     "Radio Golf (1990s) is about the Great Migration from the rural South."],
+  e:"King Hedley II는 레이건 시대 경제와 범죄, 공동체 도덕 붕괴를 다룹니다. Seven Guitars는 흑인 남성 정체성과 블루스 가수의 살인 미스터리, Jitney는 도시 경제 쇠퇴와 택시 정류장, Ma Rainey는 음악가 착취, The Piano Lesson이 피아노 이야기, Joe Turner's Come and Gone이 Great Migration입니다." }
+]},
+{ id:9, title:"13주 · Fences", tag:"Week 13", qs:[
+{ q:"Which of the following is NOT correct about the historical background of Fences?",
+  o:["Troy became a Major League star after Jackie Robinson broke the color barrier.",
+     "The play is set in 1957, before the Civil Rights era.",
+     "Because Black players were excluded from Major League Baseball, they created the Negro Leagues.",
+     "In 1947, Jackie Robinson broke the color barrier and became the first Black MLB player.",
+     "Integration came too late for older players who had spent their best years in the Negro Leagues."],
+  e:"Troy는 Negro Leagues의 스타였지만, MLB가 통합됐을 때 '너무 늙었다'는 평가를 받아 메이저리그에서 뛰지 못했습니다. 이것이 백인 사회에 대한 깊은 원한의 바탕이 됩니다." },
+{ q:"Which of the following is correct about Troy Maxson?",
+  o:["He is a 53-year-old Black garbage collector and a former Negro League baseball star.",
+     "He is a 63-year-old traveling salesman.",
+     "He is a 34-year-old jazz musician.",
+     "He is Gabriel's younger brother.",
+     "He played for many years in Major League Baseball."],
+  e:"Troy Maxson은 53세 흑인 쓰레기 수거원이자 전 Negro League 야구 스타로, 성실하지만 결함이 큰 인물입니다. 63세 판매원은 Willy Loman, 34세 재즈 음악가는 큰아들 Lyons이고, Gabriel은 Troy의 남동생입니다." },
+{ q:"Which of the following is NOT correct about the characters in Fences?",
+  o:["Lyons is Troy and Rose's youngest son, who plays college football.",
+     "Rose has been Troy's loyal and warm wife for 18 years.",
+     "Cory is a high school football player with a chance at an athletic scholarship.",
+     "Gabriel has a metal plate in his head from a World War II injury and believes he is the Archangel Gabriel.",
+     "Jim Bono has been Troy's best friend since their time in prison."],
+  e:"Lyons는 Troy의 이전 결혼에서 태어난 큰아들로, 34세 재즈 음악가이며 전통적인 노동을 거부합니다. 미식축구를 하는 10대 아들은 Troy와 Rose의 아들 Cory입니다." },
+{ q:"Which of the following is correct about Gabriel Maxson?",
+  o:["Troy feels guilty because he bought the house with Gabriel's disability compensation money.",
+     "Gabriel bought the house for Troy with his own salary.",
+     "Gabriel is Rose's brother.",
+     "Gabriel is a famous trumpet player in a jazz band.",
+     "Gabriel was injured while playing in the Negro Leagues."],
+  e:"Gabriel은 Troy의 남동생으로, 2차 대전 중 머리를 다쳐 금속판을 넣었고 자신이 대천사 가브리엘이라고 믿습니다. Troy는 Gabriel의 장애 보상금으로 집을 산 것에 죄책감을 느끼고, 나중에 Gabriel을 정신병원에 보내고 돈을 가져가 배신합니다." },
+{ q:"Which of the following is NOT correct about Act I of Fences?",
+  o:["Rose agrees with Troy that white people will never let Black boys succeed in sports.",
+     "Troy and Bono drink gin after finishing a week of garbage collection.",
+     "Troy is protesting to his boss about why Black men are not allowed to drive the garbage trucks.",
+     "Troy refuses to sign the permission papers for the college recruiter.",
+     "Troy demands that Cory keep his job at the grocery store."],
+  e:"Rose는 시대가 바뀌었다며 Troy를 말립니다. 그래도 Troy는 과거의 상처 때문에 '백인은 흑인 소년이 스포츠로 성공하게 두지 않는다'며 허가서 서명을 거부하고, Cory에게 식료품점 일을 계속하라고 요구합니다." },
+{ q:"Which of the following is correct about Act II of Fences?",
+  o:["Alberta dies giving birth to Raynell, and Rose agrees to raise the baby but declares Troy \"a womanless man.\"",
+     "Rose leaves the house with Cory after hearing about the affair.",
+     "Alberta survives and raises Raynell by herself.",
+     "Troy and Cory peacefully reconcile in Act II.",
+     "Troy confesses the affair only to Bono and never tells Rose."],
+  e:"Troy가 Alberta의 임신을 고백하자 Rose는 무너집니다. Alberta는 Raynell을 낳다 죽고, Rose는 아기를 키우기로 하지만 Troy에게 'a womanless man'이라고 선언합니다. Troy와 Cory의 갈등은 야구 방망이 싸움으로 폭발하고, Troy가 Cory를 집에서 내쫓습니다." },
+{ q:"Which of the following is NOT correct about the ending of Fences?",
+  o:["Cory refuses to let go of his anger and leaves before the funeral.",
+     "The final scene takes place eight years later, in 1965, on the day of Troy's funeral.",
+     "Cory returns wearing the uniform of a Marine corporal.",
+     "Rose teaches Cory that avoiding the funeral does not make him a man.",
+     "Gabriel's trumpet makes no sound, but when he performs a dance, the heavens open."],
+  e:"Cory는 처음엔 장례식에 가지 않으려 하지만, Rose의 가르침과 이복동생 Raynell과의 따뜻한 순간을 통해 원한을 내려놓습니다. 극은 용서와 영적 해방으로 끝납니다." },
+{ q:"Which of the following is correct about the theme of duty versus love in Fences?",
+  o:["Troy believes a father only has to provide food, shelter, and clothing, while Rose believes a family also needs emotional warmth and love.",
+     "Rose believes a father only needs to provide money, while Troy believes love is most important.",
+     "Troy believes he must \"like\" Cory in order to be a good father.",
+     "Cory believes his duty is to give up his dreams and work at the grocery store.",
+     "Troy and Rose completely agree about how to raise Cory."],
+  e:"Troy는 아버지의 책임이 음식, 집, 옷을 주는 것뿐이고 Cory를 'like'할 필요는 없다고 봅니다. Rose는 가족에게는 돈만이 아니라 정서적 따뜻함과 사랑이 필요하다고 봅니다." },
+{ q:"Which of the following is NOT correct about the symbol of the fence?",
+  o:["For Rose, the fence represents the racial barrier that kept Troy out of Major League Baseball.",
+     "The fence is the most important symbol in the play.",
+     "For Rose, the fence represents love and protection, keeping her family safe inside.",
+     "For Troy, the fence represents the racial barriers that kept him out of the Major Leagues.",
+     "For Troy, the fence also represents his desire to keep out emotional threats and Death."],
+  e:"Rose에게 울타리는 사랑과 보호, 가족을 안전하게 안에 두려는 마음입니다. 메이저리그에서 Troy를 막은 인종차별의 장벽, 그리고 감정적 위협과 죽음을 막아 내려는 욕구는 Troy에게 울타리가 가진 의미입니다." },
+{ q:"Which of the following is correct about the symbols of baseball and Gabriel's trumpet?",
+  o:["Troy excuses his affair by saying he stood on \"first base\" for 18 years and wanted to \"steal second.\"",
+     "Troy threatens Cory using football terms such as \"touchdown.\"",
+     "Gabriel's trumpet plays loudly and opens the gates of heaven by itself.",
+     "The trumpet represents Lyons's career as a jazz musician.",
+     "Baseball represents the many successes in Troy's personal life."],
+  e:"야구는 Troy의 인생 은유입니다. 외도를 18년간 'first base'에 서 있다가 'steal second' 하고 싶었다고 변명하고, Cory를 'strike one, strike two'로 위협합니다. Gabriel의 트럼펫은 소리가 나지 않고, 아프리카에 뿌리를 둔 춤으로 천국 문을 엽니다. 영적 구원이 자기 유산 안에서 온다는 의미입니다." }
+]},
+{ id:10, title:"14주 · David Henry Hwang & Yellow Face", tag:"Week 14", qs:[
+{ q:"Which of the following is NOT correct about David Henry Hwang's background?",
+  o:["He grew up in a poor neighborhood and had little contact with Western culture or Christianity.",
+     "He was born in 1957 in Los Angeles, California, to Chinese immigrant parents.",
+     "His father, Henry Y. Hwang, was a banker who strongly believed in the American Dream.",
+     "His mother was a piano teacher.",
+     "He graduated from Stanford in 1979 with a degree in English."],
+  e:"Hwang은 중산층의 동화된 환경에서 자라 서양 문화와 서구화된 기독교의 영향을 받았습니다. 이것이 나중에 아시아계 미국인 정체성을 탐구하는 중심 주제가 됩니다. 1957년 LA 출생, 은행가 아버지와 피아노 교사 어머니, 1979년 Stanford 영문학 졸업은 맞습니다." },
+{ q:"Which of the following is correct about Hwang's Trilogy of Chinese America?",
+  o:["FOB (1980) premiered Off-Broadway and contrasts newly arrived Chinese immigrants with assimilated American-born Chinese.",
+     "The Dance and the Railroad is set during the 1957 baseball season.",
+     "Family Devotions is about the 1867 Chinese railroad workers' strike.",
+     "FOB premiered on Broadway and won the Tony Award for Best Play.",
+     "Family Devotions is a Disney musical written with Elton John."],
+  e:"FOB(1980)는 Off-Broadway에서 초연되었고, 새로 온 이민자(FOBs)와 미국에서 태어나 동화된 중국인(ABCs)의 갈등을 다룹니다. The Dance and the Railroad(1981)는 1867년 중국인 철도 노동자 파업, Family Devotions(1981)는 서양 종교와 물질주의가 부유한 중국계 가족에 미친 영향을 다룹니다." },
+{ q:"Which of the following is NOT correct about M. Butterfly?",
+  o:["In the end, Song Liling kills himself while wearing Gallimard's diplomatic uniform.",
+     "It premiered on Broadway in 1988 and won the Tony Award for Best Play.",
+     "It deconstructs Puccini's 1904 opera Madama Butterfly.",
+     "It was inspired by the real 20-year relationship between diplomat Bernard Boursicot and Peking opera singer Shi Pei Pu.",
+     "Song Liling is a Peking opera star who plays female roles and spies for the Chinese Communist government."],
+  e:"마지막에 자살하는 사람은 Gallimard입니다. 이상적인 'Butterfly'가 존재하지 않는다는 것을 받아들이지 못하고 Song의 경극 의상을 입고 목숨을 끊습니다. Song은 20년 동안 순종적인 아시아 여성이라는 서양의 환상을 이용해 기밀을 빼냈고, 법정에서 남성이라는 사실이 드러납니다." },
+{ q:"Which of the following is correct about Hwang's other works?",
+  o:["He co-wrote the book for Disney's musical Aida (2000) with Elton John and Tim Rice.",
+     "Soft Power (2018) is a faithful revival of The King and I.",
+     "He wrote the original 1958 version of Flower Drum Song.",
+     "Dream of the Red Chamber (2016) is a TV drama based on a Chinese novel.",
+     "The Affair is a Broadway musical about the 2016 election."],
+  e:"Aida(2000)는 Elton John, Tim Rice와 함께했습니다. Soft Power는 The King and I를 뒤집은 정치 메타 뮤지컬이고, Flower Drum Song 원작(1958)은 Rodgers와 Hammerstein의 작품을 Hwang이 2002년에 개작한 것입니다. Dream of the Red Chamber는 오페라 리브레토, The Affair는 골든글로브를 받은 TV 드라마입니다." },
+{ q:"Which of the following is NOT correct about the background of Yellow Face?",
+  o:["Face Value was a huge Broadway hit that made Hwang famous.",
+     "Yellow Face premiered in Los Angeles in 2007 as a semi-autobiographical media farce.",
+     "In Miss Saigon, white British actor Jonathan Pryce played the Eurasian character \"The Engineer.\"",
+     "Pryce used eye prosthetics and bronzer, which was called \"yellowface.\"",
+     "Hwang wrote Face Value as a response to the Miss Saigon casting."],
+  e:"Face Value는 브로드웨이 프리뷰 중에 막을 내린 큰 실패작으로, 수백만 달러의 손실과 경력의 걸림돌이 되었습니다. Yellow Face는 그 실패에 대한 유머러스하고 성찰적인 응답입니다." },
+{ q:"Which of the following is correct about the characters in Yellow Face?",
+  o:["Marcus Gee is a white actor whom DHH accidentally casts in an Asian American role.",
+     "HYH is DHH's older brother, who works as a journalist.",
+     "Marcus Gee is a Chinese American actor who was born in Beijing.",
+     "DHH is a New York Times reporter investigating Chinese banks.",
+     "Jane Krakowski is DHH's mother."],
+  e:"Marcus Gee는 DHH가 실수로 아시아계 역에 캐스팅한 백인 배우입니다. DHH는 극작가 본인을 허구화한 인물이고, HYH는 미국과 은행업을 사랑하는 DHH의 아버지입니다. Jane Krakowski 같은 실존 인물이 등장해 다큐멘터리 같은 느낌을 줍니다." },
+{ q:"Which of the following is NOT correct about Act 1 of Yellow Face?",
+  o:["After Face Value closes, Marcus's career also collapses, and he quits acting.",
+     "In 1990, DHH leads a public protest against the Broadway production of Miss Saigon.",
+     "Pryce eventually plays the role and wins a Tony Award.",
+     "DHH casts Marcus G. Dahlman, unconsciously ignoring his white appearance.",
+     "To hide his mistake, DHH has him called \"Marcus Gee\" and invents a \"Siberian Jew\" heritage."],
+  e:"DHH의 경력은 타격을 입지만 Marcus는 오히려 승승장구합니다. The King and I 순회공연에 캐스팅되고, 아시아계 배우 공동체에 합류하며, 'Asian American role model' 상을 받고, DHH보다 더 열정적인 아시아계 인권 운동가가 됩니다." },
+{ q:"Which of the following is correct about Act 2 of Yellow Face?",
+  o:["During the Clinton-era campaign finance scandal, a fictional New York Times reporter assumes HYH is secretly loyal to the Communist government because he is Chinese.",
+     "HYH is convicted of espionage and sent to prison.",
+     "HYH is a liberal activist who dislikes banking.",
+     "The reporter who attacks HYH is Marcus Gee.",
+     "Act 2 takes place during the Reagan era of the 1980s."],
+  e:"2막은 1990년대 후반 Clinton 행정부 시절의 중국발 불법 선거자금 스캔들이 배경입니다. 허구의 NYT 기자는 당시 언론의 인종 프로파일링을 대표합니다. HYH는 Far East National Bank를 세운 부유하고 보수적인 이민자이며, 유죄를 받은 적은 없지만 'perpetual foreigner' 취급 속에 무너지고 American Dream에 대한 믿음을 잃은 채 세상을 떠납니다." },
+{ q:"Which of the following is NOT correct about the ending of Yellow Face?",
+  o:["Marcus admits that he is white and stops living as an Asian man.",
+     "DHH symbolically \"fires\" Marcus from his life.",
+     "DHH accepts that race is an imperfect and messy social construct.",
+     "DHH finds peace by honoring his father's complicated legacy.",
+     "Marcus travels to a Dong minority village in China and learns the traditional songs and dances called Ta-ge."],
+  e:"결말에서도 Marcus는 여전히 아시아인으로 살며, 중국 Dong 소수민족 마을에서 Ta-ge를 배우고 진정한 영적 연결을 느낍니다. 그래서 '백인이 그 문화를 더 적극적으로 체화한다면 그 정체성은 누구의 것인가'라는 질문이 남습니다." },
+{ q:"Which of the following is correct about the comparison between M. Butterfly and Yellow Face?",
+  o:["In M. Butterfly race and gender are performed through deception and costume, while in Yellow Face Marcus wears no makeup and is accepted as Asian through his behavior.",
+     "In Yellow Face, Marcus wears yellowface makeup to look Asian.",
+     "Yellow Face explores only gender, not race.",
+     "M. Butterfly is a realistic play that does not use meta-theater.",
+     "Song Liling wins power without using any costume or Western stereotypes."],
+  e:"두 작품 모두 meta-theater로 정체성을 탐구합니다. M. Butterfly에서는 인종과 젠더가 속임수, 의상, 화장, 서양 고정관념 조작으로 연기됩니다. Yellow Face의 Marcus는 화장 없이 아시아계에게 기대되는 문화적·정치적 행동을 잘 해내서 사회가 그를 아시아인으로 받아들입니다." }
+]}
+];
+
+const STUDY = {"overview": "<h3>주차별 핵심 키워드<\/h3>\n<table>\n<thead>\n<tr>\n<th>주차<\/th>\n<th>주제<\/th>\n<th>핵심 키워드<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>9주 1<\/td>\n<td>미국 연극 개관 (역사)<\/td>\n<td>청교도, Theatrical Syndicate, Little Theatre Movement, Provincetown Players, Group Theatre, Broadway, regional theaters<\/td>\n<\/tr>\n<tr>\n<td>9주 2<\/td>\n<td>미국 연극의 특징<\/td>\n<td>Method acting, 예술극장 ↔ 상업극장, regional theaters = testing ground, Broadway ↔ Hollywood, 뮤지컬<\/td>\n<\/tr>\n<tr>\n<td>10주 1<\/td>\n<td>Eugene O'Neill<\/td>\n<td>현대 미국 드라마의 아버지, 가족사, 호텔방, Provincetown Players, <em>The Emperor Jones<\/em>, 퓰리처상 4회, Tao House<\/td>\n<\/tr>\n<tr>\n<td>10주 2<\/td>\n<td>Susan Glaspell / <em>Trifles<\/em><\/td>\n<td>Provincetown Players 공동 설립, John Hossack 사건, \"A Jury of Peers\", 하찮은 것(trifles)의 아이러니, 여성 연대<\/td>\n<\/tr>\n<tr>\n<td>11주 1<\/td>\n<td>Arthur Miller<\/td>\n<td>Marilyn Monroe, Red Scare, HUAC, Elia Kazan의 배신, <em>A View from the Bridge<\/em>, <em>The Crucible<\/em><\/td>\n<\/tr>\n<tr>\n<td>11주 2<\/td>\n<td><em>Death of a Salesman<\/em><\/td>\n<td>Willy Loman, 거짓 아메리칸 드림, 현실 vs 환상, 현대 비극, 베이징·한국 공연(전무송)<\/td>\n<\/tr>\n<tr>\n<td>12주 1<\/td>\n<td>Tennessee Williams<\/td>\n<td>Southern Gothic, 누나 Rose의 전두엽 절제술, poetic realism, Eros와 Thanatos, Yukio Mishima<\/td>\n<\/tr>\n<tr>\n<td>12주 2<\/td>\n<td><em>A Streetcar Named Desire<\/em><\/td>\n<td>Blanche vs Stanley, Old South의 몰락, 종이 등, Varsouviana, 전차 노선, Brando·Kazan<\/td>\n<\/tr>\n<tr>\n<td>13주 1<\/td>\n<td>August Wilson<\/td>\n<td>colorblind casting 비판, Brustein 토론, American Century Cycle(10편)<\/td>\n<\/tr>\n<tr>\n<td>13주 2<\/td>\n<td><em>Fences<\/em><\/td>\n<td>Negro Leagues, Troy Maxson, 울타리·야구·트럼펫<\/td>\n<\/tr>\n<tr>\n<td>14주 1<\/td>\n<td>David Henry Hwang<\/td>\n<td>Trilogy of Chinese America, <em>M. Butterfly<\/em>(Tony 수상), <em>Aida<\/em>, <em>Soft Power<\/em><\/td>\n<\/tr>\n<tr>\n<td>14주 2<\/td>\n<td><em>Yellow Face<\/em><\/td>\n<td><em>Miss Saigon<\/em> yellowface 논란, <em>Face Value<\/em> 실패, Marcus Gee, HYH와 선거자금 스캔들, 인종 = 연기/사회적 구성물<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<h3>여러 주차에 걸쳐 이어지는 연결고리<\/h3>\n<table>\n<thead>\n<tr>\n<th>연결고리<\/th>\n<th>어디서 나오나<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td><strong>Provincetown Players<\/strong> (1915)<\/td>\n<td>9주(Little Theatre Movement의 핵심 극단) → 10주(O'Neill을 발굴, Glaspell이 공동 설립, <em>Trifles<\/em>)<\/td>\n<\/tr>\n<tr>\n<td><strong>Stanislavsky → Method<\/strong><\/td>\n<td>9주 1(Group Theatre가 처음 도입) → 9주 2(Strasberg·Adler가 Method로 발전) → 12주 2(Brando의 Stanley 연기)<\/td>\n<\/tr>\n<tr>\n<td><strong>Elia Kazan<\/strong><\/td>\n<td>11주(<em>Death of a Salesman<\/em> 브로드웨이 연출, Group Theatre 동료들을 공산주의자로 고발) → 12주(<em>Streetcar<\/em> 무대·영화 연출)<\/td>\n<\/tr>\n<tr>\n<td><strong>Marlon Brando<\/strong><\/td>\n<td>9주 2(<em>On the Waterfront<\/em>의 Method 연기) → 12주 2(Stanley Kowalski)<\/td>\n<\/tr>\n<tr>\n<td><strong><em>On the Waterfront<\/em><\/strong> (1954)<\/td>\n<td>9주 2(Brando의 연기) → 11주(Kazan이 증언을 정당화한 영화, Miller가 <em>A View from the Bridge<\/em>로 응답)<\/td>\n<\/tr>\n<tr>\n<td><strong>평범한 사람의 비극 / 무너진 꿈<\/strong><\/td>\n<td>11주(Willy Loman) → 13주(Troy Maxson): 둘 다 아메리칸 드림이 꺾인 아버지와 아들의 갈등 → 14주(HYH): 조건부 American Dream에 무너진 이민자 아버지<\/td>\n<\/tr>\n<tr>\n<td><strong>인종과 캐스팅<\/strong><\/td>\n<td>13주(Wilson의 colorblind casting 비판) ↔ 14주(Hwang의 <em>Miss Saigon<\/em> yellowface 항의)<\/td>\n<\/tr>\n<tr>\n<td><strong>가족사가 작품의 영감<\/strong><\/td>\n<td>O'Neill(모르핀 중독 어머니, <em>Long Day's Journey into Night<\/em>), Williams(누나 Rose → Laura), Miller(Monroe → Maggie), Hwang(아버지 HYH → <em>Yellow Face<\/em>)<\/td>\n<\/tr>\n<\/tbody>\n<\/table>", "parts": [{"week": 9, "part": 1, "title": "미국 연극 개관 (역사적 접근)", "html": "<h4 class=\"sub\">식민지 시대의 시작<\/h4>\n<ul>\n<li>미국 연극은 식민지 시대에 <strong>아주 느리게<\/strong> 시작됨. 초기 종교 집단, 특히 <strong>청교도(Puritans)<\/strong>가 연기와 연극을 <strong>죄악(sinful)<\/strong>이라고 믿었기 때문.<\/li>\n<li><strong>18세기<\/strong>에 들어 태도가 누그러지고, <strong>Williamsburg<\/strong>와 <strong>Philadelphia<\/strong> 같은 도시에 <strong>최초의 상설 극장 건물<\/strong>이 세워짐.<\/li>\n<li>그러나 초기 미국 연극은 미국 창작 이야기보다 <strong>영국 희곡과 유럽 배우<\/strong>에 크게 의존함.<\/li>\n<li><span class=\"memo\">필기<\/span> British 연극에 의존, American story는 사용하지 않음<\/li>\n<\/ul>\n<h4 class=\"sub\">상업 연극과 Syndicate<\/h4>\n<ul>\n<li><strong>19세기 후반<\/strong> 미국 연극은 거대한 <strong>이윤 추구형 사업<\/strong>이 됨.<\/li>\n<li>뉴욕시에 본부를 둔 강력한 독점 기업 <strong>Theatrical Syndicate<\/strong>가 전국의 극장과 예약(booking) 네트워크를 장악.<\/li>\n<li>Syndicate는 오직 <strong>상업적 성공<\/strong>에 집중해 <strong>안전하고 대중적인 오락물<\/strong>을 만들고, <strong>실험적이거나 진지한 예술극은 지원을 거부<\/strong>함.<\/li>\n<\/ul>\n<h4 class=\"sub\">현대 예술극의 등장과 Little Theatre Movement<\/h4>\n<ul>\n<li><strong>20세기 초<\/strong>, 많은 연극인이 Syndicate의 엄격한 상업적 통제에 <strong>좌절<\/strong>함.<\/li>\n<li>이 좌절이 <strong>\"Little Theatre Movement\"<\/strong>를 촉발: 전국에 흩어진 <strong>작고 독립적인 극단<\/strong>들.<\/li>\n<li>대표 극단: <strong>Chicago Little Theatre (1912)<\/strong>, <strong>Provincetown Players (1915)<\/strong>, <strong>Washington Square Players (1915)<\/strong>, <strong>Theatre Guild (1918)<\/strong><\/li>\n<li>이들은 돈벌이보다 <strong>예술적 질(artistic quality), 진지한 드라마(serious drama), 실험적 무대(experimental staging)<\/strong>에 집중함.<\/li>\n<li><span class=\"memo\">필기<\/span> 돈을 벌려는 목적이 아니라, 예술적으로 질이 높고, 사회나 인간의 문제에 진지하게 접근하며, 무대를 실험적으로 시도하는 것을 추구<\/li>\n<\/ul>\n<h4 class=\"sub\">Provincetown Players의 역할<\/h4>\n<ul>\n<li><strong>1915년<\/strong> 설립. Little Theatre Movement에서 나온 <strong>가장 중요한 극단<\/strong> 중 하나.<\/li>\n<li>주된 목표: <strong>미국 극작가만 쓴 창작극<\/strong>을 공연하는 것. 대표 극작가 <strong>Susan Glaspell<\/strong>, <strong>Eugene O'Neill<\/strong>.<\/li>\n<li>가장 유명한 업적: <strong>현대 미국 드라마의 아버지<\/strong>로 여겨지는 <strong>Eugene O'Neill을 발굴하고 지원<\/strong>한 것.<\/li>\n<\/ul>\n<h4 class=\"sub\">Group Theatre의 공헌<\/h4>\n<ul>\n<li><strong>1930년대<\/strong> 결성. 미국의 <strong>연기와 연출을 영원히 바꾼<\/strong> 매우 영향력 있는 극단.<\/li>\n<li><strong>앙상블 연기(ensemble acting)<\/strong>: 스타 한 명을 부각하지 않고 <strong>출연진 전체가 동등하게 함께 작업<\/strong>.<\/li>\n<li><strong>대공황(1929–1939)<\/strong>의 경제적 고통을 다룬 <strong>사회적으로 의미 있는 연극<\/strong>에 집중.<\/li>\n<li>러시아 <strong>Stanislavsky 연기 체계<\/strong>를 미국에 <strong>처음으로 본격 도입<\/strong> → 이후 실천가들이 이를 <strong>\"Method\"<\/strong>로 발전시킴.<\/li>\n<li><span class=\"memo\">필기<\/span> Stanislavsky는 배우이자 연출가<\/li>\n<\/ul>\n<h4 class=\"sub\">Broadway와 regional theaters의 발전<\/h4>\n<ul>\n<li>20세기 동안 뉴욕시의 극장가 <strong>Broadway<\/strong>가 미국 <strong>상업 연극의 최고 중심지<\/strong>로 자리 잡음.<\/li>\n<li>Broadway 공연은 <strong>제작비가 매우 비쌌기<\/strong> 때문에, <strong>1950년대<\/strong>부터 별도의 <strong>\"regional theaters\"(지역 극장)<\/strong> 네트워크가 발전.<\/li>\n<li>미국 전역의 <strong>주요 도시<\/strong>에 세워진 전문 극장으로, 뉴욕의 <strong>극심한 재정 압박 없이<\/strong> 지역 사회에 <strong>질 높은 예술극<\/strong>을 제공.<\/li>\n<\/ul>"}, {"week": 9, "part": 2, "title": "미국 연극의 특징", "html": "<h4 class=\"sub\">미국의 \"Method\" 연기<\/h4>\n<ul>\n<li>미국 무대 연기는 <strong>\"The Method\"<\/strong>라는 스타일로 세계적으로 유명.<\/li>\n<li>러시아 연출가 <strong>Konstantin Stanislavsky<\/strong>가 만든 <strong>심리적 연기 체계<\/strong>에서 발전 → 미국 교사 <strong>Lee Strasberg<\/strong>와 <strong>Stella Adler<\/strong>가 각색.<\/li>\n<li>배우가 <strong>자신의 개인적 기억(personal memories)과 깊은 감정(deep emotions)<\/strong>을 사용해 <strong>매우 사실적이고 자연스러운 인물<\/strong>을 창조.<\/li>\n<li><strong>미국 연극과 할리우드 영화<\/strong> 모두에 영구적인 흔적을 남김. 예: <strong>Marlon Brando<\/strong>의 <em>On the Waterfront<\/em> 연기<\/li>\n<\/ul>\n<h4 class=\"sub\">상업극장과 예술극장의 상호작용<\/h4>\n<ul>\n<li>작은 예술극장과 큰 상업극장 사이에는 <strong>끊임없고 역동적인 관계<\/strong>가 있음.<\/li>\n<li>작은 예술극장이 <strong>새롭고, 특이하고, 도전적인 작품<\/strong>을 제작하는 <strong>위험을 감수<\/strong>함.<\/li>\n<li>관객과 비평가에게 크게 성공하면 → <strong>큰 상업극장으로 옮겨져<\/strong> 더 많은 관객을 만나고 <strong>수익<\/strong>을 냄.<\/li>\n<li><span class=\"memo\">필기<\/span> 성공하면 큰 극장으로 옮겨져 더 많은 관객에게 공연 → 이익(흥행)<\/li>\n<\/ul>\n<h4 class=\"sub\">뉴욕 Broadway와 regional theaters의 관계<\/h4>\n<ul>\n<li>오늘날 전국의 regional theaters는 Broadway의 <strong>주된 시험장(testing ground)<\/strong> 역할.<\/li>\n<li>Broadway 공연에는 <strong>수백만 달러<\/strong>가 들기 때문에 제작자들이 <strong>새 작품에 위험을 걸기를 두려워함<\/strong>.<\/li>\n<li>그래서 대부분의 새 미국 연극과 뮤지컬은 <strong>Chicago나 San Diego<\/strong> 같은 도시의 regional theaters에서 먼저 개발·공연된 뒤 Broadway로 감.<\/li>\n<li><span class=\"memo\">필기<\/span> regional theaters에서 제작·발전·검증되고 좋은 평가를 받은 뒤 Broadway로 가는 경우가 많음<\/li>\n<\/ul>\n<h4 class=\"sub\">뉴욕 Broadway와 LA Hollywood의 협력<\/h4>\n<ul>\n<li>미국 연극 산업과 영화 산업은 <strong>매우 가깝고 수익성 있는 관계<\/strong>.<\/li>\n<li>성공한 Broadway 연극·뮤지컬은 정기적으로 <strong>할리우드 대작 영화로 각색<\/strong>됨.<\/li>\n<li>유명 할리우드 스타들은 <strong>진지한 연기력을 증명<\/strong>하려고 Broadway 무대에 서고, 대형 영화사는 무대 뮤지컬 제작에 <strong>큰돈을 투자<\/strong>함.<\/li>\n<li>예: Emma Stone, Denzel Washington, Hugh Jackman<\/li>\n<\/ul>\n<h4 class=\"sub\">뮤지컬의 큰 영향<\/h4>\n<ul>\n<li>뮤지컬은 미국이 세계 연극에 한 <strong>가장 독특하고 중요한 기여<\/strong>로 평가됨.<\/li>\n<li><strong>연기, 노래, 춤<\/strong>을 결합해 <strong>하나로 통일된 감정적 이야기<\/strong>를 전함.<\/li>\n<li><strong><em>Oklahoma!<\/em><\/strong>, <strong><em>West Side Story<\/em><\/strong>, <strong><em>Hamilton<\/em><\/strong> 같은 뮤지컬은 미국 무대를 지배했을 뿐 아니라 <strong>세계 대중문화, 음악, 각국 연극 스타일<\/strong>에 큰 영향을 줌.<\/li>\n<\/ul>"}, {"week": 10, "part": 1, "title": "Eugene O'Neill (1888–1953)", "html": "<ul>\n<li><strong>현대 미국 드라마의 아버지(father of modern American drama)<\/strong>.<\/li>\n<li><strong>진지하고(serious), 사실적이며(realistic), 심리적으로 복잡한(psychologically complex)<\/strong> 연극을 무대에 처음 도입한 미국 극작가.<\/li>\n<\/ul>\n<h4 class=\"sub\">가족 배경<\/h4>\n<ul>\n<li>가족생활은 깊은 문제가 많았고, 그의 <strong>가장 위대한 작품들의 주된 영감<\/strong>이 됨 (<strong><em>Long Day's Journey into Night<\/em><\/strong>).<\/li>\n<\/ul>\n<table>\n<thead>\n<tr>\n<th>가족<\/th>\n<th>내용<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>아버지 <strong>James O'Neill<\/strong><\/td>\n<td>크게 성공한 <strong>아일랜드 태생<\/strong> 무대 배우. 그러나 경력 대부분을 <strong><em>The Count of Monte Cristo<\/em><\/strong>의 <strong>같은 역할<\/strong>만 연기 → 유진은 아버지가 <strong>경제적 안정을 위해 예술적 재능을 희생<\/strong>했다고 느낌<\/td>\n<\/tr>\n<tr>\n<td>어머니 <strong>Mary Ellen \"Ella\" Quinlan O'Neill<\/strong><\/td>\n<td>심한 <strong>모르핀 중독<\/strong>. 유진을 낳을 때의 고통 때문에 처방받은 약에서 중독이 시작됨 → 유진에게 깊은 <strong>죄책감<\/strong>을 남김<\/td>\n<\/tr>\n<tr>\n<td>형 <strong>James \"Jamie\" Jr.<\/strong><\/td>\n<td>심한 <strong>알코올 중독<\/strong>, 인생의 방향을 찾지 못함<\/td>\n<\/tr>\n<tr>\n<td>형 <strong>Edmund<\/strong><\/td>\n<td>유진이 태어나기 전 아기 때 <strong>홍역<\/strong>으로 사망<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<h4 class=\"sub\">생애, 죽음, 마지막 말<\/h4>\n<ul>\n<li>삶은 <strong>우울증, 알코올 중독, 만성 질환<\/strong>의 시기들로 얼룩짐.<\/li>\n<li>아이러니하게도 <strong>호텔방에서 태어나 호텔방에서 죽음<\/strong>.<\/li>\n<li>출생: 뉴욕 <strong>Times Square<\/strong>의 <strong>브로드웨이 호텔<\/strong> (아버지가 연기 일로 순회공연을 다녔기 때문)<\/li>\n<li>사망: <strong>1953년 11월 27일<\/strong>, 보스턴 <strong>Sheraton Hotel<\/strong>, <strong>폐렴<\/strong><\/li>\n<li>유언: <strong>\"I knew it. I knew it. Born in a hotel room and God damn it, died in a hotel room.\"<\/strong><\/li>\n<\/ul>\n<h4 class=\"sub\">결혼과 딸 Oona<\/h4>\n<table>\n<thead>\n<tr>\n<th>순서<\/th>\n<th>상대<\/th>\n<th>내용<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>1<\/td>\n<td><strong>Kathleen Jenkins<\/strong><\/td>\n<td>금방 <strong>이혼<\/strong>, 아들 <strong>Eugene Jr.<\/strong><\/td>\n<\/tr>\n<tr>\n<td>2<\/td>\n<td>작가 <strong>Agnes Boulton<\/strong><\/td>\n<td><strong>10년<\/strong> 지속, 자녀 <strong>Shane, Oona<\/strong><\/td>\n<\/tr>\n<tr>\n<td>3<\/td>\n<td>배우 <strong>Carlotta Monterey<\/strong><\/td>\n<td>O'Neill을 <strong>맹렬하게 보호<\/strong>했지만 관계는 자주 힘들고 감정적으로 지침<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<ul>\n<li>딸 <strong>Oona<\/strong>는 <strong>18세<\/strong>에 <strong>54세<\/strong>의 <strong>Charlie Chaplin<\/strong>과 결혼 → O'Neill은 엄청난 나이 차이에 격노해 <strong>의절(disowned)<\/strong>하고 다시는 말하지 않음.<\/li>\n<li><span class=\"memo\">필기<\/span> 자식들과의 관계가 엉망이었던 것에 대한 죄의식<\/li>\n<\/ul>\n<h4 class=\"sub\">Provincetown Players에서의 경력<\/h4>\n<ul>\n<li><strong>1916년<\/strong> 뉴욕시로 이주, 여름을 <strong>Provincetown, Massachusetts<\/strong>에서 보내며 작은 <strong>실험극단 Provincetown Players<\/strong>에 합류.<\/li>\n<li>극단이 <strong>1916년<\/strong> 그의 <strong>단막극 <em>Bound East for Cardiff<\/em><\/strong>를 공연. 남미·지중해로 가는 <strong>화물 범선의 선원<\/strong> 시절에서 영감을 받은 <strong>\"Sea Plays\"<\/strong> 중 하나.<\/li>\n<li><strong>엄청난 전환점<\/strong>: 날것의 사실적인 아이디어를 시험할 무대 → <strong>경력 시작<\/strong>, <strong>미국 연극을 영원히 바꿈<\/strong>.<\/li>\n<\/ul>\n<h4 class=\"sub\">흑인 배우가 주연을 맡은 작품<\/h4>\n<table>\n<thead>\n<tr>\n<th>작품<\/th>\n<th>내용<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td><strong><em>The Dreamy Kid<\/em><\/strong> (1918)<\/td>\n<td><strong>출연진 전원이 흑인(all-Black cast)<\/strong>. 긴장감 있는 단막극. <strong>죽어가는 할머니를 보러 가려고 법을 피해 도망치는 흑인 주인공<\/strong><\/td>\n<\/tr>\n<tr>\n<td><strong><em>The Emperor Jones<\/em><\/strong> (1920)<\/td>\n<td><strong>표현주의(expressionism)<\/strong>로 광기로 빠져드는 과정 탐구. 카리브해 섬의 <strong>자칭 황제<\/strong>가 <strong>폭정<\/strong>이 무너지면서 <strong>환각적인 정글 도주<\/strong>를 하는 이야기<\/td>\n<\/tr>\n<tr>\n<td><strong><em>All God's Chillun Got Wings<\/em><\/strong> (1924)<\/td>\n<td>심한 사회적 압박을 받는 <strong>인종 간 결혼(interracial marriage)<\/strong>을 다뤄 문화적 경계를 더 넓힘. <span class=\"memo\">필기<\/span> 흑인과 백인 간의 결혼을 다룸 (사회적으로 금지되던 시기)<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<ul>\n<li>배우 <strong>Charles Gilpin<\/strong>과 <strong>Paul Robeson<\/strong>이 이 역들을 연기해, <strong>편견에 찬 사회<\/strong>가 가하는 깊은 <strong>심리적 고통<\/strong>을 표현함.<\/li>\n<\/ul>\n<h4 class=\"sub\">퓰리처상 수상작<\/h4>\n<ul>\n<li><strong>퓰리처 희곡상을 4번 받은 유일한 미국 극작가<\/strong>. 이 작품들은 <strong>미국 연극도 유럽 연극만큼 진지할 수 있다<\/strong>는 것을 증명함.<\/li>\n<li><strong><em>Beyond the Horizon<\/em><\/strong> (1920)<\/li>\n<li><strong><em>Anna Christie<\/em><\/strong> (1922)<\/li>\n<li><strong><em>Strange Interlude<\/em><\/strong> (1928)<\/li>\n<li><strong><em>Long Day's Journey into Night<\/em><\/strong> (<strong>사후 1957년<\/strong> 수상)<\/li>\n<\/ul>\n<h4 class=\"sub\">Tao House 시절과 후기 작품<\/h4>\n<ul>\n<li><strong>1936년 노벨 문학상<\/strong>을 받은 뒤 그 <strong>상금<\/strong>으로 California <strong>Danville<\/strong>에 <strong>\"Tao House\"<\/strong>를 지음. <strong>1937~1944년<\/strong> 거주.<\/li>\n<li>조용한 고립의 시간을 보냈지만, 심한 <strong>신경계 장애<\/strong>로 <strong>손이 심하게 떨려 글쓰기가 매우 어려워짐<\/strong>.<\/li>\n<li>그럼에도 Tao House 시절이 <strong>가장 빛나는 창작기<\/strong>. 고통스러운 가족사를 돌아보며 가장 위대하고 <strong>가장 자전적인<\/strong> 후기 작품을 씀: <strong><em>The Iceman Cometh<\/em><\/strong>, <strong><em>Long Day's Journey into Night<\/em><\/strong>, <strong><em>A Moon for the Misbegotten<\/em><\/strong><\/li>\n<\/ul>"}, {"week": 10, "part": 2, "title": "Susan Glaspell &amp; <em>Trifles<\/em> (1916)", "html": "<h4 class=\"sub\">생애, 경력, Provincetown Players<\/h4>\n<ul>\n<li><strong>Susan Glaspell (1876–1948)<\/strong>, <strong>Iowa<\/strong> 출생. 극작가가 되기 전 <strong>기자이자 소설가<\/strong>.<\/li>\n<li><strong>1915년<\/strong> 남편 <strong>George Cram \"Jig\" Cook<\/strong>과 함께 <strong>Provincetown Players를 공동 설립<\/strong>.<\/li>\n<li>Broadway의 상업적이고 돈 중심인 연극을 거부하는 <strong>독립 극단<\/strong>을 만들고, <strong>미국 작가들의 독창적이고 실험적인 작품<\/strong> 제작에 집중.<\/li>\n<li>Glaspell은 설립자일 뿐 아니라 극단의 <strong>가장 중요한 작가이자 배우<\/strong> 중 한 명.<\/li>\n<\/ul>\n<h4 class=\"sub\">작품 활동<\/h4>\n<ul>\n<li>Provincetown Players를 위해 많은 희곡을 썼고, 가장 유명한 것은 <strong><em>Trifles<\/em> (1916)<\/strong>.<\/li>\n<li>이후 <strong><em>The Verge<\/em> (1921)<\/strong> 등에서 <strong>복잡한 심리적·사회적 주제<\/strong>를 탐구.<\/li>\n<li>경력의 정점: <strong><em>Alison's House<\/em><\/strong>로 <strong>1931년 퓰리처 희곡상<\/strong> 수상. 시인 <strong>Emily Dickinson<\/strong>의 삶에서 영감을 받은 작품.<\/li>\n<\/ul>\n<h4 class=\"sub\"><em>Trifles<\/em>의 배경<\/h4>\n<ul>\n<li><strong>실제 사건<\/strong>이 바탕. <strong>1900년<\/strong> Iowa의 젊은 기자였던 Glaspell이 농부 <strong>John Hossack<\/strong> 살인 사건을 취재. 그의 <strong>아내가 잠든 남편을 죽였다는 혐의<\/strong>를 받음.<\/li>\n<li>이 끔찍한 살인 재판의 기억으로 희곡을 씀.<\/li>\n<li>초연 1년 뒤 <strong>단편소설<\/strong>로 바꾸고 제목을 <strong>\"A Jury of Peers\"<\/strong>로 바꿈. 당시는 <strong>여성이 배심원이 될 수 없던<\/strong> 시기.<\/li>\n<li><span class=\"memo\">필기<\/span> peers = 사회적으로 비슷한 사람들로 이루어진 배심원단<\/li>\n<\/ul>\n<h4 class=\"sub\">등장인물 (무대에 5명 + 등장하지 않는 핵심 인물 2명)<\/h4>\n<table>\n<thead>\n<tr>\n<th>인물<\/th>\n<th>설명<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td><strong>George Henderson<\/strong><\/td>\n<td>살인을 수사하는 젊고 자신만만한 <strong>County Attorney(지방 검사)<\/strong><\/td>\n<\/tr>\n<tr>\n<td><strong>Henry Peters<\/strong><\/td>\n<td>지역 <strong>보안관(Sheriff)<\/strong><\/td>\n<\/tr>\n<tr>\n<td><strong>Lewis Hale<\/strong><\/td>\n<td><strong>시체를 발견한<\/strong> 이웃 농부<\/td>\n<\/tr>\n<tr>\n<td><strong>Mrs. Peters<\/strong><\/td>\n<td>보안관의 아내. 법에 복종해야 한다고 느끼지만 <strong>결정적 증거를 숨김<\/strong><\/td>\n<\/tr>\n<tr>\n<td><strong>Mrs. Hale<\/strong><\/td>\n<td>농부의 아내. 고립된 이웃을 <strong>찾아가지 않은 것에 깊은 죄책감<\/strong><\/td>\n<\/tr>\n<tr>\n<td><strong>John &amp; Minnie Wright<\/strong> (무대에 등장하지 않음)<\/td>\n<td>John은 살해된 남편, <strong>차갑고 가혹한 사람<\/strong>. Minnie는 그의 아내이자 <strong>주요 용의자<\/strong>로 지역 감옥에 있음<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<h4 class=\"sub\">줄거리<\/h4>\n<ul>\n<li>극 전체가 Wright 농가의 <strong>지저분하고 몹시 추운 부엌<\/strong>에서 진행.<\/li>\n<li><strong>세 남자<\/strong>(검사, 보안관, Hale 씨)는 살인 동기의 <strong>뚜렷한 증거<\/strong>를 찾아 집을 수색하면서, 부엌과 여성의 살림살이를 <strong>하찮다(unimportant)<\/strong>고 조롱함.<\/li>\n<li>한편 <strong>두 여자<\/strong>(Mrs. Hale, Mrs. Peters)는 Minnie의 옷을 챙기려고 부엌에 남음.<\/li>\n<li>Minnie의 살림살이, 즉 <strong>엉망인 바느질, 부서진 새장, 목이 부러진 죽은 카나리아<\/strong>를 보고 사건을 풂.<\/li>\n<li>John Wright가 <strong>정서적으로 학대<\/strong>하고 Minnie를 세상에서 <strong>고립<\/strong>시켰으며 그녀가 사랑하던 <strong>노래하는 새를 죽였다<\/strong>는 것을 깨달음 → Minnie는 폭발해 <strong>똑같은 방식으로<\/strong> 남편의 목을 졸라 죽임.<\/li>\n<li>두 여자가 <strong>말없이 죽은 새를 숨기기로<\/strong> 하고, 눈먼 <strong>남성 중심 사법 제도<\/strong>로부터 Minnie를 보호하며 끝남.<\/li>\n<\/ul>\n<h4 class=\"sub\">제목의 의미와 주제<\/h4>\n<table>\n<thead>\n<tr>\n<th>항목<\/th>\n<th>내용<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td><strong>\"Trifles\"의 의미<\/strong><\/td>\n<td>trifle = 작고, 시시하고, 전혀 중요하지 않은 것. 극 중 남자들이 <strong>여성의 일상 업무를 모욕<\/strong>할 때 쓰는 말. 역사적으로 사회는 여성의 가정생활을 \"trifles\"로 취급함. Glaspell은 제목을 <strong>아이러니하게<\/strong> 사용: 이른바 \"하찮은 것들\"(바느질, 지저분한 식탁, 새)이 실제로는 <strong>가장 중요한 단서<\/strong><\/td>\n<\/tr>\n<tr>\n<td><strong>성 불평등과 눈먼 정의<\/strong><\/td>\n<td>남자들은 <strong>성차별(sexism)<\/strong> 때문에 눈이 멀어 사건을 풀지 못함. 여성을 존중하지 않기 때문에 가정 공간을 보려고 하지 않음<\/td>\n<\/tr>\n<tr>\n<td><strong>여성 연대<\/strong><\/td>\n<td>Mrs. Hale과 Mrs. Peters는 매우 다른 여성이지만 하나로 뭉침. <strong>가부장적(남성 중심) 사회<\/strong>에서 살아가는 같은 경험을 공유하기 때문에 Minnie의 숨겨진 고통을 이해함<\/td>\n<\/tr>\n<tr>\n<td><strong>고립과 학대<\/strong><\/td>\n<td><strong>죽은 카나리아 = Minnie 자신<\/strong>. 결혼 전 밝고 노래하던 여성이었지만, 남편이 그녀를 고립된 농가에 가두고, 목소리를 빼앗고, 새를 죽였듯 그녀의 영혼을 죽임<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<ul>\n<li><span class=\"memo\">필기<\/span> 남성들은 여성들의 공간을 하찮게 보고 증거를 못 찾음<\/li>\n<\/ul>"}, {"week": 11, "part": 1, "title": "Arthur Miller (1915–2005)", "html": "<ul>\n<li>미국 역사상 <strong>가장 중요한 극작가<\/strong> 중 한 명. 삶이 20세기의 <strong>정치적·문화적 사건<\/strong>과 깊이 연결되어 있음.<\/li>\n<\/ul>\n<h4 class=\"sub\">생애와 개인사<\/h4>\n<ul>\n<li><strong>Marilyn Monroe와의 결혼<\/strong>: Monroe는 그에 대한 충성과 사랑을 보여주려고 <strong>유대교로 개종<\/strong>. <strong>이혼<\/strong>과 그녀의 <strong>비극적 죽음<\/strong> 이후에도 Miller는 그녀를 깊이 기억하며 후기 작품에서 자주 그녀의 고통을 되돌아봄 (<strong><em>After the Fall<\/em>의 Maggie<\/strong>).<\/li>\n<li><strong>가족<\/strong>: Monroe 이후 <strong>사진작가 Inge Morath<\/strong>와 결혼. 딸 <strong>Rebecca Miller<\/strong>는 작가이자 영화감독이 되었고, 현대 영화에서 가장 칭송받는 배우 중 한 명인 <strong>Daniel Day-Lewis<\/strong>와 결혼.<\/li>\n<\/ul>\n<h4 class=\"sub\">HUAC와 Elia Kazan의 배신<\/h4>\n<ul>\n<li><strong>1950년대<\/strong> 미국은 강렬한 반공 편집증의 시기인 <strong>\"Red Scare\"<\/strong>를 겪음.<\/li>\n<li><strong>HUAC(House Un-American Activities Committee, 하원 반미활동위원회)<\/strong>가 공산주의와 연관이 의심되는 시민들을 조사.<\/li>\n<li><strong>배신<\/strong>: <strong>Elia Kazan<\/strong>은 Miller의 친한 친구이자 <strong>1949년 <em>Death of a Salesman<\/em>을 Broadway에 올린 연출가<\/strong>. 그러나 Miller와 <strong>Group Theatre<\/strong>의 옛 동료들을 <strong>공산주의자라고 고발<\/strong>해 배신함.<\/li>\n<li><strong>Miller의 응답<\/strong>: Kazan의 행동에 <strong>혐오감<\/strong>을 느끼고 <strong><em>A View from the Bridge<\/em> (1955)<\/strong>를 씀. <strong>밀고자가 되어 공동체를 배신하는 사람들<\/strong>을 격렬하게 비판하는 작품.<\/li>\n<li>이 작품은 Kazan이 영화 <strong><em>On the Waterfront<\/em> (1954)<\/strong>에서 자신의 증언을 <strong>정당화한 것에 대한 Miller의 답<\/strong>으로 널리 여겨짐.<\/li>\n<li><span class=\"memo\">필기<\/span> Kazan은 증언한 것이 배신이 아니라 시민의 의무라고 변명<\/li>\n<li><strong><em>The Crucible<\/em><\/strong>: HUAC 청문회에 대한 분노로 <strong><em>The Crucible<\/em> (1953)<\/strong>을 씀. <strong>1692년 Salem 마녀재판<\/strong>을 조사해, 많은 삶을 망친 현대의 반공 <strong>\"마녀사냥(witch hunts)\"<\/strong>에 대한 <strong>은유(allegory)<\/strong>로 사용.<\/li>\n<\/ul>\n<h4 class=\"sub\">주요 작품 요약<\/h4>\n<table>\n<thead>\n<tr>\n<th>작품<\/th>\n<th>내용<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td><strong><em>All My Sons<\/em><\/strong> (1947)<\/td>\n<td>회사를 살리려고 <strong>2차 대전 중 결함 있는 비행기 부품<\/strong>을 알면서 판 사업가 <strong>Joe Keller<\/strong>의 비극. 이 행동으로 <strong>조종사 21명<\/strong>이 사망. <strong>부와 사업을 인간의 생명과 사회적 책임보다 앞세운<\/strong> 비극적 결과를 탐구. <span class=\"memo\">필기<\/span> 자본주의의 문제를 잘 반영<\/td>\n<\/tr>\n<tr>\n<td><strong><em>Death of a Salesman<\/em><\/strong> (1949)<\/td>\n<td>경력이 무너져 가는 <strong>63세 순회 판매원 Willy Loman<\/strong>을 따라가는 <strong>2막 비극<\/strong><\/td>\n<\/tr>\n<tr>\n<td><strong><em>The Crucible<\/em><\/strong> (1953)<\/td>\n<td><strong>1692년 Massachusetts<\/strong>의 <strong>Salem 마녀재판<\/strong>. <strong>소녀들<\/strong>이 이웃을 <strong>마녀라고 거짓 고발<\/strong>해 <strong>집단 히스테리와 처형<\/strong>으로 이어짐. <strong>거짓 고발과 정부 부패의 위험<\/strong>에 대한 강력한 경고<\/td>\n<\/tr>\n<tr>\n<td><strong><em>After the Fall<\/em><\/strong> (1964)<\/td>\n<td><strong>반자전적<\/strong> 작품. 변호사 <strong>Quentin<\/strong>이 자신의 과거를 돌아봄. 실패한 결혼들, 특히 <strong>자기 파괴적인 유명 가수 Maggie<\/strong>(널리 <strong>Marilyn Monroe<\/strong>를 나타낸다고 여겨짐)와의 관계를 깊이 탐구. <strong>개인적 죄책감과 실존적 회의<\/strong><\/td>\n<\/tr>\n<\/tbody>\n<\/table>"}, {"week": 11, "part": 2, "title": "<em>Death of a Salesman<\/em> (1949)", "html": "<h4 class=\"sub\">집필 배경<\/h4>\n<ul>\n<li>Miller는 <strong>2차 대전 이후 미국의 물질주의적 약속<\/strong>을 비판하려고 씀.<\/li>\n<li><strong>경제적 성공에 대한 압박이 평범한 사람을 어떻게 파괴할 수 있는지<\/strong> 보여주려 함.<\/li>\n<li><strong>1949년 퓰리처 희곡상<\/strong>과 <strong>토니상 최우수 연극상<\/strong>을 모두 받음.<\/li>\n<\/ul>\n<h4 class=\"sub\">등장인물<\/h4>\n<table>\n<thead>\n<tr>\n<th>인물<\/th>\n<th>설명<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td><strong>Willy Loman<\/strong><\/td>\n<td><strong>63세 순회 판매원<\/strong>. 지쳐 있고, <strong>현실 감각을 잃어 가며<\/strong>, <strong>노쇠(senility)<\/strong>에 빠져듦<\/td>\n<\/tr>\n<tr>\n<td><strong>Linda Loman<\/strong><\/td>\n<td>Willy의 헌신적이고 고통받는 아내. Willy를 맹렬하게 보호하지만 <strong>그의 환상을 부추기기도<\/strong> 함<\/td>\n<\/tr>\n<tr>\n<td><strong>Biff Loman<\/strong><\/td>\n<td>큰아들. 한때 <strong>밝은 미래가 있던 고교 미식축구 스타<\/strong>, 지금은 아버지의 <strong>비현실적인 기대<\/strong>와 씨름하는 <strong>떠돌이(drifter)<\/strong><\/td>\n<\/tr>\n<tr>\n<td><strong>Happy Loman<\/strong><\/td>\n<td>작은아들. 안정된 직장이 있지만 <strong>도덕적으로 텅 빈 삶<\/strong>을 살며, <strong>외모와 인기<\/strong>에 대한 아버지의 얄팍한 관심을 공유<\/td>\n<\/tr>\n<tr>\n<td><strong>Uncle Ben<\/strong><\/td>\n<td>Willy의 형. <strong>Willy의 환각 속에서만<\/strong> 등장. Willy가 필사적으로 좇지만 근본적으로 <strong>오해한 이상화된 아메리칸 드림<\/strong>을 상징. 유명한 말 <strong>\"When I was seventeen I walked into the jungle, and when I was twenty-one I walked out. And by God I was rich.\"<\/strong>가 Willy를 괴롭힘<\/td>\n<\/tr>\n<tr>\n<td><strong>Bernard<\/strong><\/td>\n<td>Charley의 아들, Biff·Happy의 어린 시절 친구. Biff와 Happy의 <strong>직접적인 대조 인물(foil)<\/strong>. Willy는 <strong>\"개인적 매력\"과 \"호감(well-liked)\"<\/strong>만이 성공의 열쇠라고 가르쳤지만, Bernard는 <strong>실제로 결과를 내는 조용하고 성실한 노력<\/strong>을 대표<\/td>\n<\/tr>\n<tr>\n<td><strong>Charley<\/strong><\/td>\n<td>Willy의 옆집 이웃이자 Bernard의 아버지, <strong>실용적이고 현실적인 사업가<\/strong>. Willy의 직접적인 대조 인물. 거창한 환상과 거짓 카리스마가 아닌 <strong>실용적이고 화려하지 않은 노력으로 이룬 아메리칸 드림<\/strong><\/td>\n<\/tr>\n<tr>\n<td><strong>The Woman<\/strong><\/td>\n<td>Willy의 옛 정부, <strong>Boston<\/strong> 출장 중 관계를 가진 비서. Willy의 <strong>뿌리 깊은 불안<\/strong>, <strong>외부 인정에 대한 절박한 욕구<\/strong>, <strong>가족에 대한 궁극적 배신<\/strong>을 상징. Biff가 Willy의 호텔방에서 그녀를 발견한 충격으로 <strong>이상화된 아버지 이미지가 무너지고<\/strong>, Willy가 <strong>\"phony\"(가짜)<\/strong>라는 것을 깨달아 야망을 버리고 <strong>떠돌이 생활과 좀도둑질<\/strong>에 빠짐<\/td>\n<\/tr>\n<tr>\n<td><strong>Howard<\/strong><\/td>\n<td>Willy의 상사. Willy가 깊이 존경했던 아버지에게서 <strong>Wagner 회사<\/strong>를 물려받았지만, Willy의 <strong>34년 충성스러운 근무<\/strong>를 무례하게 무시하고 <strong>해고<\/strong>함. <span class=\"memo\">필기<\/span> 냉혹한 자본주의의 상징<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<ul>\n<li><span class=\"memo\">필기<\/span> Willy: 사람들이 날 좋아하면 그게 성공의 열쇠 / Bernard: 조용히 성실히 일해서 좋은 결과를 얻으면 그게 성공의 열쇠<\/li>\n<\/ul>\n<h4 class=\"sub\">줄거리<\/h4>\n<table>\n<thead>\n<tr>\n<th>막<\/th>\n<th>내용<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td><strong>1막<\/strong><\/td>\n<td><strong>1940년대 후반 Brooklyn<\/strong>. Willy가 실패한 영업 출장에서 지쳐 돌아옴. Linda는 출장을 그만 다닐 수 있게 <strong>지역 근무 자리를 요청<\/strong>하라고 권함. Willy는 아들들의 삶이 <strong>목적 없고 성취가 없다<\/strong>고 걱정을 늘어놓음. 아버지의 정신적 쇠퇴를 알아챈 아들들은 Biff가 <strong>다음 날 야심 찬 사업 계획을 발표<\/strong>할 거라고 털어놓음 → Willy를 안심시키고 두려움을 덜어 주려는 노력<\/td>\n<\/tr>\n<tr>\n<td><strong>2막<\/strong><\/td>\n<td>Willy는 상사에게 지역 근무를 부탁하러 갔다가 <strong>해고<\/strong>됨. Biff는 <strong>사업 대출을 받지 못하고<\/strong> 자기 인생 전체가 <strong>아버지의 거짓말<\/strong> 위에 세워졌다는 것을 깨달음. 가족이 식당에서 만나지만 Biff와 Happy는 <strong>환각에 빠진 아버지를 버려두고<\/strong> 나감. 집에서 Biff는 Willy에게 그들이 <strong>평범하고 성공하지 못한 사람들<\/strong>이라는 진실을 직면하게 함. <strong>살아 있는 것보다 죽는 게 더 가치 있다<\/strong>고 느낀 Willy는 <strong>$20,000 생명보험금<\/strong>이 Biff의 사업 시작을 도울 거라 기대하며 <strong>일부러 차를 들이받아 자살<\/strong><\/td>\n<\/tr>\n<tr>\n<td><strong>Requiem (결말)<\/strong><\/td>\n<td>Willy의 장례식. 슬프게도 <strong>사업 고객은 아무도 오지 않음<\/strong>. Linda는 <strong>집 대출을 막 다 갚았는데<\/strong> 이제 그 집에 살 사람이 없다며 혼란스러워하며 울음<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<h4 class=\"sub\">주요 주제<\/h4>\n<table>\n<thead>\n<tr>\n<th>주제<\/th>\n<th>내용<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td><strong>거짓 아메리칸 드림<\/strong><\/td>\n<td>인간을 <strong>경제적 성공으로만 평가하는 자본주의 사회<\/strong>의 위험. Willy는 아메리칸 드림이 <strong>매력적이고 \"호감 가는\" 것<\/strong>이 부를 보장한다는 뜻이라고 믿음. <strong>성실한 노력과 진짜 실력<\/strong>의 중요성을 이해하지 못함<\/td>\n<\/tr>\n<tr>\n<td><strong>현실 vs 환상<\/strong><\/td>\n<td>Willy는 <strong>자기 환상에 갇혀<\/strong> 있음. 자신이 얼마나 성공했는지 자신과 가족에게 끊임없이 거짓말함. <strong>현실을 받아들이지 못한 것<\/strong>이 결국 죽음으로 이어짐<\/td>\n<\/tr>\n<tr>\n<td><strong>현대 비극<\/strong><\/td>\n<td>전통적으로 비극은 <strong>왕이나 귀족<\/strong>에 관한 것이었음. Miller는 <strong>Willy Loman 같은 평범한 사람도 비극의 주인공<\/strong>이 될 수 있다고 주장. 존엄을 위한 그의 투쟁도 똑같이 강력하고 가슴 아프기 때문<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<h4 class=\"sub\">세계적 공연과 영향<\/h4>\n<ul>\n<li><strong>가족, 돈, 실망<\/strong>이라는 주제가 <strong>보편적<\/strong>이어서 전 세계에서 성공적으로 공연됨.<\/li>\n<li><strong>중국 공연 (1983)<\/strong>: Miller가 직접 <strong>베이징<\/strong>에 가서 <strong>Beijing People's Art Theatre<\/strong>에서 연출. 많은 비평가가 <strong>중국 관객이 미국 자본주의를 이해하지 못할 것<\/strong>이라고 걱정했지만, 관객이 <strong>가족 갈등과 아들에 대한 아버지의 기대<\/strong>라는 보편적 주제에 깊이 공감해 <strong>대성공<\/strong>. Miller는 이 경험을 책 <strong><em>Salesman in Beijing<\/em><\/strong>으로 씀.<\/li>\n<li><strong>한국 공연<\/strong>: 한국에서 매우 존경받는 작품. Willy Loman은 <strong>급속한 산업화의 고난을 가족을 위해 견딘 전통적이고 자기희생적인 한국 아버지<\/strong>를 떠올리게 해 한국 관객에게 강하게 공명함. 가장 유명한 한국 공연은 전설적인 원로 배우 <strong>전무송(Jeon Mu-song)<\/strong>이 출연한 것. 그는 <strong>수십 년에 걸쳐 반복해서<\/strong> Willy를 연기했고, 가혹한 경제 현실에서 살아남으려 애쓰는 아버지의 <strong>슬픔, 피로, 비극적 사랑<\/strong>을 완벽하게 담아내 한국 연극의 상징적인 연기가 됨.<\/li>\n<\/ul>"}, {"week": 12, "part": 1, "title": "Tennessee Williams (1911–1983)", "html": "<h4 class=\"sub\">생애와 가족<\/h4>\n<table>\n<thead>\n<tr>\n<th>항목<\/th>\n<th>내용<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>출생과 죽음<\/td>\n<td>본명 <strong>Thomas Lanier Williams III<\/strong>, <strong>1911년 Mississippi<\/strong> 출생. <strong>1983년 뉴욕의 호텔방<\/strong>에서 사망. 공식 사인은 <strong>병뚜껑이 목에 걸려 질식<\/strong>했지만, 수년간의 <strong>마약과 알코올 남용<\/strong>이 건강 악화에 크게 작용<\/td>\n<\/tr>\n<tr>\n<td>아버지 <strong>Cornelius Williams<\/strong><\/td>\n<td>순회 <strong>구두 판매원<\/strong>. 자주 공격적이고, 술을 많이 마시고, 정서적으로 냉담함. <strong>더 전통적이고 거친 남성성<\/strong>을 선호하며 Williams의 <strong>예민한 성격을 조롱<\/strong><\/td>\n<\/tr>\n<tr>\n<td>어머니 <strong>Edwina Dakin Williams<\/strong><\/td>\n<td>전직 <strong>\"Southern belle\"<\/strong>(미국 Deep South 상류층의 젊은 여성). 매우 <strong>청교도적<\/strong>이고 <strong>과거의 귀족적 가치<\/strong>에 집착. 현실을 받아들이지 못하는 모습이 여성 인물에 깊은 영향 (<strong><em>The Glass Menagerie<\/em>의 Amanda Wingfield<\/strong>)<\/td>\n<\/tr>\n<tr>\n<td>누나 <strong>Rose Williams<\/strong><\/td>\n<td>누나이자 <strong>가장 가까운 동반자<\/strong>. 심한 정신 질환(<strong>조현병<\/strong> 진단). <strong>1943년<\/strong> 부모가 <strong>전두엽 절제술(prefrontal lobotomy)<\/strong>을 승인 → 영구적으로 <strong>무능력 상태<\/strong>가 됨. 이 비극이 평생 Williams를 괴롭혔고 작품의 주요 영감이 됨 (<strong><em>The Glass Menagerie<\/em>의 Laura Wingfield<\/strong>)<\/td>\n<\/tr>\n<tr>\n<td>성적 지향<\/td>\n<td>동성애 혐오가 심한 시대를 산 <strong>동성애자<\/strong>. 이것이 작품을 깊이 형성해 <strong>소외된 사람들, 주변인, 판단하는 사회에서 진짜 욕망을 숨겨야 하는 사람들<\/strong>에 대한 깊은 <strong>공감<\/strong>을 줌<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<h4 class=\"sub\">극작가 경력의 세 시기<\/h4>\n<table>\n<thead>\n<tr>\n<th>시기<\/th>\n<th>내용<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td><strong>초기 (1930년대 후반~1940년대)<\/strong><\/td>\n<td>국제적 명성을 얻음. <strong><em>The Glass Menagerie<\/em> (1944)<\/strong>와 <strong><em>A Streetcar Named Desire<\/em> (1947)<\/strong>로 대표 스타일인 <strong>\"poetic realism\"(시적 사실주의)<\/strong> 확립: <strong>가혹한 현실을 서정적인 언어와 기억<\/strong>과 섞음<\/td>\n<\/tr>\n<tr>\n<td><strong>중기 (1950년대~1960년대 초)<\/strong><\/td>\n<td>더 어둡고 복잡한 <strong><em>Cat on a Hot Tin Roof<\/em> (1955)<\/strong>, <strong><em>Suddenly Last Summer<\/em> (1958)<\/strong>로 큰 성공. <strong>동성애, 광기, 극단적 폭력<\/strong> 같은 <strong>금기 주제<\/strong>를 더 공공연하게 다룸<\/td>\n<\/tr>\n<tr>\n<td><strong>후기 (1960년대 후반~1980년대)<\/strong><\/td>\n<td><strong>비평가들의 외면<\/strong>과 심한 <strong>마약·알코올 중독<\/strong>에 시달림. 작품은 더 <strong>실험적이고, 비사실적이며, 매우 개인적<\/strong>이 되었지만 당대 비평가들에게 대부분 <strong>무시당하거나 공격받음<\/strong><\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<h4 class=\"sub\">반복되는 주요 주제<\/h4>\n<table>\n<thead>\n<tr>\n<th>주제<\/th>\n<th>내용<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td><strong>환상과 현실의 갈등<\/strong><\/td>\n<td>인물들은 <strong>잔혹한 현실에서 살아남으려고 아름다운 거짓말<\/strong>을 만들어 냄<\/td>\n<\/tr>\n<tr>\n<td><strong>Southern Gothic<\/strong><\/td>\n<td><strong>몰락하는 미국 남부<\/strong>를 배경으로 <strong>기이한 인물, 깊은 결함이 있는 가족, 파멸의 예감<\/strong>을 그림<\/td>\n<\/tr>\n<tr>\n<td><strong>Eros와 Thanatos<\/strong><\/td>\n<td>Williams 작품의 핵심 주제. <strong>Eros = 생명력, 성적 욕망, 열정<\/strong> / <strong>Thanatos = 죽음 충동, 자기 파괴, 타락<\/strong>. <strong>통제할 수 없는 성적 욕망(Eros)<\/strong>이 인물들을 필연적으로 <strong>비극과 죽음(Thanatos)<\/strong>으로 이끔<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<h4 class=\"sub\">Yukio Mishima와 일본<\/h4>\n<ul>\n<li><strong>Mishima와의 깊은 유대<\/strong>: Williams와 일본 작가 <strong>Yukio Mishima<\/strong>는 깊이 서로를 존경함. 둘 다 <strong>육체와 정신의 갈등, 아름다움, 죽음의 필연성<\/strong>에 대해 쓴 <strong>동성애자<\/strong> 작가.<\/li>\n<li><strong>일본에서 영감을 받은 작품<\/strong>: 일본 연극, 특히 <strong>가부키(Kabuki)<\/strong>와 <strong>노(Noh)<\/strong>에 매료됨. <strong>움직이는 스크린, 양식화된 동작, 무대 보조자<\/strong> 같은 아시아 연극 기법을 <strong><em>The Milk Train Doesn't Stop Here Anymore<\/em> (1963)<\/strong>에 도입. <strong><em>In the Bar of a Tokyo Hotel<\/em> (1969)<\/strong>은 <strong>도쿄<\/strong>가 배경.<\/li>\n<li><strong><em>The Day on Which a Man Dies<\/em><\/strong>: Mishima가 <strong>1970년<\/strong> 일본의 <strong>평화헌법<\/strong>을 뒤집자는 몸짓으로 <strong>할복(seppuku)<\/strong>하자 Williams는 깊은 충격을 받음. Mishima에게 바치는 <strong>출판되지 않은, 매우 실험적인<\/strong> 작품을 씀. <strong>예술적 순수성, 동성애, 죽음의 의식화<\/strong>를 탐구하며 Mishima의 극적인 최후에 직접 반응함.<\/li>\n<\/ul>"}, {"week": 12, "part": 2, "title": "<em>A Streetcar Named Desire<\/em> (1947)", "html": "<h4 class=\"sub\">문화적·역사적 배경<\/h4>\n<ul>\n<li><strong>Old South의 몰락<\/strong>: <strong>낭만화된 귀족적 미국 남부<\/strong>의 죽음을 포착. <strong>대농장의 부<\/strong>(잃어버린 집안 저택 <strong>Belle Reve<\/strong>로 대표)가 사라지고, 살아남은 사람들은 <strong>가난해지고 설 자리를 잃음<\/strong>.<\/li>\n<li><strong>2차 대전 이후 산업화된 미국<\/strong>: <strong>Louisiana, New Orleans<\/strong>가 배경. <strong>산업 노동, 다문화주의, 공격적인 노동계급의 에너지<\/strong> 위에 세워진 새로운 현대 미국을 반영. <strong>2차 대전에서 돌아온 군인들<\/strong>이 가져온 거칠고 실용적인 <strong>생존 본능<\/strong>이 <strong>옛 예절<\/strong>과 충돌함.<\/li>\n<\/ul>\n<h4 class=\"sub\">인물과 갈등<\/h4>\n<table>\n<thead>\n<tr>\n<th>갈등<\/th>\n<th>내용<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td><strong>Blanche vs Stanley<\/strong><\/td>\n<td><strong>핵심 갈등<\/strong>. Blanche = <strong>귀족적이고, 시적이고, 연약한 Old South<\/strong>, <strong>환상과 예절<\/strong>에 의존. Stanley = <strong>산업적이고, 잔인하고, 활력 있는 New South<\/strong>, <strong>절대적 진실과 육체적 지배<\/strong>를 요구. 둘의 충돌은 <strong>Blanche가 질 수밖에 없는 문화 전쟁<\/strong>. 한편 Blanche도 Stanley의 가족에 <strong>큰 위협<\/strong>: 언니의 남편인 Stanley에게 <strong>유혹적으로<\/strong> 행동하고 Stella에게 그를 떠나라고 부추김. <strong>문란한 과거<\/strong>가 있고 <strong>학생과의 부적절한 관계로 고등학교 교사직에서 해고<\/strong>됨. Stanley를 <strong>\"animal\"<\/strong>, <strong>\"Polack\"<\/strong> 같은 인종 비하어로 모욕하는 <strong>인종차별적 태도<\/strong>도 보임<\/td>\n<\/tr>\n<tr>\n<td><strong>Blanche vs Stella<\/strong><\/td>\n<td>둘 다 <strong>귀족 집안에서 태어난 자매<\/strong>지만 다른 생존 방식을 택함. Blanche는 <strong>과거에 매달리고<\/strong> 환상을 지키려다 <strong>미쳐 감<\/strong>. Stella는 <strong>노동계급 남자와 결혼<\/strong>해 현대 세계에 적응하고, 귀족적 유산보다 <strong>성적 충족과 현실<\/strong>을 택함<\/td>\n<\/tr>\n<tr>\n<td><strong>Stanley vs Mitch<\/strong><\/td>\n<td>둘 다 <strong>노동계급<\/strong> 남자. Stanley는 환경을 완전히 지배하는 공격적이고 자신만만한 <strong>\"alpha male\"<\/strong>. Mitch는 <strong>예민하고, 서투르고, 아픈 어머니에게 매여<\/strong> 있음. Mitch는 Blanche에게 <strong>안정된 가정생활<\/strong>의 기회를 잠시 주지만, 그녀의 과거를 알게 되자 결국 <strong>Stanley의 잔인한 세계관<\/strong>을 받아들임. <span class=\"memo\">필기<\/span> Stanley를 통해 Blanche의 과거를 알게 된 뒤 결혼 X<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<h4 class=\"sub\">줄거리 (장면별)<\/h4>\n<table>\n<thead>\n<tr>\n<th>장면<\/th>\n<th>내용<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td><strong>1<\/strong><\/td>\n<td>Blanche가 New Orleans의 Stella와 Stanley의 <strong>비좁은 아파트<\/strong>에 도착. 조상 대대로의 집 <strong>Belle Reve를 잃었다<\/strong>고 밝힘. Stanley는 곧바로 그녀를 <strong>불신<\/strong><\/td>\n<\/tr>\n<tr>\n<td><strong>2<\/strong><\/td>\n<td>Stanley가 Belle Reve 상실을 조사. Blanche가 <strong>Stella의 돈을 가로챘다고 의심<\/strong>. Blanche의 <strong>죽은 남편에게서 받은 연애편지<\/strong>를 발견<\/td>\n<\/tr>\n<tr>\n<td><strong>3 (포커의 밤)<\/strong><\/td>\n<td>Stanley가 술 취한 <strong>포커 게임<\/strong>을 엶. Blanche가 <strong>Mitch<\/strong>를 만나 서로 끌림. Stanley가 폭력적으로 변해 <strong>Stella를 때리고<\/strong>, Stella는 도망가지만 곧 돌아와 <strong>열정적으로 화해<\/strong> → Blanche는 충격<\/td>\n<\/tr>\n<tr>\n<td><strong>4<\/strong><\/td>\n<td>다음 날 아침 Blanche가 Stanley를 <strong>동물<\/strong>이라고 부르며 Stella에게 그를 떠나라고 설득. Stanley가 <strong>몰래 엿듣고<\/strong> Blanche에 대한 증오를 굳힘<\/td>\n<\/tr>\n<tr>\n<td><strong>5<\/strong><\/td>\n<td>Blanche의 신경 상태가 악화. Mitch와 데이트하러 가기 전 <strong>젊은 신문 배달 소년에게 키스<\/strong> → <strong>젊음에 대한 비극적 끌림<\/strong>을 드러냄<\/td>\n<\/tr>\n<tr>\n<td><strong>6<\/strong><\/td>\n<td>Mitch와 데이트에서 돌아온 Blanche가 <strong>젊은 남편의 비극<\/strong>을 고백: 그녀가 남편이 <strong>동성애자<\/strong>라는 것을 알게 된 뒤 남편이 <strong>자살<\/strong>함. Mitch가 그녀를 위로<\/td>\n<\/tr>\n<tr>\n<td><strong>7<\/strong><\/td>\n<td>몇 달 뒤 <strong>Blanche의 생일<\/strong>. Stanley가 Stella에게 Blanche의 <strong>비밀스러운 과거<\/strong>를 알아냈다고 말함: <strong>학생과의 관계로 교사직에서 해고<\/strong>되고 <strong>악명 높은 호텔<\/strong>에서 살았다는 것<\/td>\n<\/tr>\n<tr>\n<td><strong>8<\/strong><\/td>\n<td>망쳐진 생일 저녁 식사에 <strong>Mitch가 오지 않음<\/strong>. Stanley는 잔인하게 Blanche에게 <strong>Mississippi 주 Laurel로 가는 편도 버스표<\/strong>를 줌<\/td>\n<\/tr>\n<tr>\n<td><strong>9<\/strong><\/td>\n<td>Mitch가 늦게, 술에 취해, 화가 나서 옴. Blanche의 과거를 따지자 그녀는 거짓말했다고 인정하지만 <strong>\"what ought to be truth\"(진실이어야 하는 것)<\/strong>를 말했다고 함. Mitch가 그녀를 <strong>폭행하려 하자<\/strong> 소리를 지르며 쫓아냄<\/td>\n<\/tr>\n<tr>\n<td><strong>10<\/strong><\/td>\n<td>Stella는 <strong>병원에서 출산<\/strong> 중. Stanley가 집에 돌아오니 Blanche가 <strong>낡은 드레스를 입고 환상에 빠져<\/strong> 있음. 갈등이 절정에 달하고 <strong>Stanley가 Blanche를 강간<\/strong>해 그녀의 <strong>심리적 파멸을 완성<\/strong><\/td>\n<\/tr>\n<tr>\n<td><strong>11<\/strong><\/td>\n<td>몇 주 뒤. Blanche는 <strong>완전한 정신 붕괴<\/strong>. Stella는 Stanley와 계속 살기 위해 <strong>강간 이야기를 믿지 않기로<\/strong> 함. 의사가 와서 Blanche를 <strong>정신병원<\/strong>으로 데려감. 그녀는 <strong>\"always depended on the kindness of strangers\"(늘 낯선 사람들의 친절에 기대 왔다)<\/strong>라고 말하며 떠남<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<h4 class=\"sub\">주제와 상징<\/h4>\n<ul>\n<li><strong>주제<\/strong>: <strong>욕망의 파괴적인 힘(Eros가 Thanatos로 이어짐)<\/strong>, <strong>낭만적 환상과 가혹한 현실의 싸움<\/strong>, <strong>약자에 대한 사회의 잔인함<\/strong><\/li>\n<\/ul>\n<table>\n<thead>\n<tr>\n<th>상징<\/th>\n<th>의미<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td><strong>종이 등(The Paper Lantern)<\/strong><\/td>\n<td>Blanche가 맨 전구에 종이 등을 씌움 → <strong>현실을 부드럽게 하고, 나이 든 얼굴을 숨기고, 환상의 세계에서 살고 싶은 욕구<\/strong>. 처음엔 Mitch가, 나중엔 Stanley가 이것을 찢어 <strong>가혹한 현실을 강요<\/strong><\/td>\n<\/tr>\n<tr>\n<td><strong>목욕(Bathing)<\/strong><\/td>\n<td>자주, 오래 하는 뜨거운 목욕 → 과거의 <strong>죄와 감정적 트라우마를 씻어 내려는 무의식적 욕구<\/strong><\/td>\n<\/tr>\n<tr>\n<td><strong>바르수비아나 폴카(The Varsouviana Polka)<\/strong><\/td>\n<td><strong>Blanche의 머릿속에서만<\/strong> 들리는 음악. <strong>젊은 남편이 자살할 때 연주되던 음악<\/strong> → 벗어날 수 없는 <strong>트라우마와 깊어지는 광기<\/strong><\/td>\n<\/tr>\n<tr>\n<td><strong>전차(The Streetcars)<\/strong><\/td>\n<td><strong>\"Desire(욕망)\"<\/strong> 전차를 타고 <strong>\"Cemeteries(묘지)\"<\/strong> 전차로 갈아타 <strong>\"Elysian Fields\"(저승)<\/strong>에 도착 → <strong>Eros(욕망)가 Thanatos(죽음)로 이어지는 문자 그대로의 지도<\/strong><\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<h4 class=\"sub\">Marlon Brando와 Elia Kazan<\/h4>\n<ul>\n<li><strong>Brando의 연기<\/strong>: <strong>Broadway (1947)<\/strong>와 <strong>영화 (1951)<\/strong>에서 <strong>Stanley Kowalski<\/strong>를 연기. 배우가 자신의 실제 감정을 끌어와 깊이 사실적인 연기를 하는 <strong>\"Method Acting\"<\/strong>을 사용. 또렷한 연극 발성 대신 <strong>웅얼거리고, 땀 흘리고, 동물처럼 움직임<\/strong>. 남성 인물이 <strong>날것이고, 다듬어지지 않고, 극도로 남성적이며, 감정적으로 예측 불가능<\/strong>할 수 있다는 것을 보여주며 과거의 <strong>딱딱하고 점잖은 연기 스타일<\/strong>에서 벗어나 연기의 역사를 바꿈.<\/li>\n<li><strong>Kazan의 연출<\/strong>: <strong>Broadway 초연과 영화를 모두 연출<\/strong>. Williams와의 협업은 역사적. <strong>심리적 사실주의의 대가<\/strong>로, Williams의 매우 <strong>시적이고 서정적인 대사<\/strong>를 거칠고 <strong>육체적인 현실<\/strong>에 뿌리내리게 함. 배우들에게 인물의 깊은 심리적 <strong>\"spine\"(핵심 동기)<\/strong>을 찾게 해 대본 속 <strong>강렬한 성적 긴장과 심리전<\/strong>을 끌어냄.<\/li>\n<\/ul>"}, {"week": 13, "part": 1, "title": "August Wilson (1945–2005)", "html": "<h4 class=\"sub\">생애와 가족 배경<\/h4>\n<ul>\n<li>본명 <strong>Frederick August Kittel Jr.<\/strong>, <strong>1945년 4월 27일<\/strong> Pennsylvania 주 Pittsburgh의 <strong>Hill District<\/strong> 출생.<\/li>\n<li><strong>문화적으로 섞인 가족 배경<\/strong>이 인종에 대한 이해에 큰 영향.<\/li>\n<li>어머니 <strong>Daisy Wilson<\/strong>: 아프리카계 미국인 청소부<\/li>\n<li>아버지 <strong>Frederick Kittel<\/strong>: <strong>Sudeten 독일계 이민자 제빵사<\/strong>, 대부분 그의 삶에 부재<\/li>\n<li><strong>1965년<\/strong> 아버지가 죽은 뒤 <strong>어머니를 기리고<\/strong> 아프리카계 미국인 유산을 온전히 받아들이려고 이름을 <strong>August Wilson<\/strong>으로 바꿈.<\/li>\n<li>10대 때 고등학교에서 심한 <strong>인종차별<\/strong>을 겪어 <strong>15세에 자퇴<\/strong>. 정규 교육으로 돌아가지 않고 <strong>Carnegie Library of Pittsburgh<\/strong>에서 수없이 책을 읽으며 <strong>독학<\/strong>.<\/li>\n<li><strong>2005년 10월 2일<\/strong> Washington 주 <strong>Seattle<\/strong>에서 <strong>간암<\/strong>으로 세상을 떠날 때까지 흑인 연극을 위해 글을 쓰고 목소리를 냄.<\/li>\n<\/ul>\n<h4 class=\"sub\">극작가 경력<\/h4>\n<ul>\n<li>1960년대 <strong>Black Arts Movement<\/strong>의 강한 영향을 받아 <strong>시인<\/strong>으로 시작.<\/li>\n<li><strong>1968년<\/strong> 아프리카계 미국인의 이야기를 지역 사회에 전하려고 Pittsburgh에 <strong>Black Horizon Theater<\/strong>를 공동 설립.<\/li>\n<li>1970년대 후반~1980년대 초 Minnesota 주 <strong>St. Paul<\/strong>로 옮겨 희곡을 쓰면서 주요 극작가 경력이 본격적으로 시작.<\/li>\n<li>큰 돌파구: <strong>Yale School of Drama 학장<\/strong>이자 존경받는 연출가 <strong>Lloyd Richards<\/strong>를 만난 것. Richards가 Wilson의 주요 작품 다수의 <strong>초연을 연출<\/strong>.<\/li>\n<li><strong><em>Fences<\/em><\/strong>와 <strong><em>The Piano Lesson<\/em><\/strong>으로 <strong>퓰리처 희곡상을 2번<\/strong> 받으며 미국 역사상 가장 칭송받는 극작가 중 한 명이 됨.<\/li>\n<\/ul>\n<h4 class=\"sub\">1996년 재정 형평성 요구와 colorblind casting 비판 (필기에 '퀴즈'로 표시됨)<\/h4>\n<ul>\n<li><strong>1996년<\/strong> <strong>TCG(Theatre Communications Group) 전국 회의<\/strong>에서 유명한 연설 <strong>\"The Ground on Which I Stand\"<\/strong>를 함.<\/li>\n<li><strong>재정 형평성(funding equity)<\/strong>: 흑인 극장은 백인 극장에 비해 <strong>재정 지원을 거의 받지 못한다<\/strong>고 주장.<\/li>\n<li><strong>colorblind casting 비판<\/strong>: colorblind casting = 배우의 <strong>인종이나 민족을 고려하지 않고<\/strong> 배역을 정하는 것. 이것이 흑인 배우에게 자기 문화의 이야기를 하게 하는 대신 <strong>백인 문화 서사에 동화<\/strong>되도록 강요한다며 해롭다고 주장. <strong>흑인 정체성은 지워지거나 무시되지 않고 무대 위에서 드러나고 기려져야<\/strong> 한다고 봄.<\/li>\n<\/ul>\n<h4 class=\"sub\">August Wilson과 Robert Brustein의 토론 (1997)<\/h4>\n<ul>\n<li>1996년 연설이 저명한 비평가이자 연출가 <strong>Robert Brustein<\/strong>과의 큰 지적 논쟁을 촉발 → <strong>1997년<\/strong> 뉴욕 <strong>Town Hall<\/strong>에서 공개 토론 <strong>\"On Cultural Power\"<\/strong>.<\/li>\n<\/ul>\n<table>\n<thead>\n<tr>\n<th><\/th>\n<th>Robert Brustein<\/th>\n<th>August Wilson<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>colorblind casting<\/td>\n<td><strong>옹호<\/strong><\/td>\n<td><strong>비판<\/strong><\/td>\n<\/tr>\n<tr>\n<td>핵심 주장<\/td>\n<td>위대한 예술은 <strong>\"universal\"(보편적)<\/strong>이어야 함. 연극을 <strong>인종으로 나누면 안 되고<\/strong>, 어떤 인종의 배우든 셰익스피어 같은 고전 유럽 배역을 포함해 <strong>모든 역<\/strong>을 맡을 수 있어야 함<\/td>\n<td>미국 문화에서 <strong>\"universal\"은 거의 언제나 \"white\"<\/strong>를 뜻함. 아프리카계 미국인은 백인 문화 전통에 그냥 참여하는 대신, 자신들의 고유한 역사적·사회적 경험을 진정성 있게 표현할 <strong>자율적인 문화 기관<\/strong>이 필요함<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<ul>\n<li><span class=\"memo\">필기<\/span> 미국은 백인 중심이라 universal = 백인 중심<\/li>\n<\/ul>\n<h4 class=\"sub\">American Century Cycle (= Pittsburgh Cycle)<\/h4>\n<ul>\n<li>Wilson의 <strong>가장 큰 업적<\/strong>. <strong>10편<\/strong>의 연작으로, 각 작품이 <strong>20세기의 서로 다른 10년<\/strong>을 배경으로 함. <strong>10편 중 9편이 Pittsburgh의 Hill District<\/strong> 배경.<\/li>\n<\/ul>\n<table>\n<thead>\n<tr>\n<th>배경 연대<\/th>\n<th>작품 (발표 연도)<\/th>\n<th>핵심 주제<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>1900s<\/td>\n<td><em>Gem of the Ocean<\/em> (2003)<\/td>\n<td><strong>노예제의 트라우마적 유산<\/strong>, 자유에 적응하는 아프리카계 미국인의 <strong>영적 치유<\/strong><\/td>\n<\/tr>\n<tr>\n<td>1910s<\/td>\n<td><em>Joe Turner's Come and Gone<\/em> (1984)<\/td>\n<td><strong>Great Migration<\/strong>(남부 농촌 → 북부 도시로의 흑인 이주), 낯설고 가혹한 환경에서 <strong>정체성 찾기<\/strong><\/td>\n<\/tr>\n<tr>\n<td>1920s<\/td>\n<td><em>Ma Rainey's Black Bottom<\/em> (1982)<\/td>\n<td><strong>유일하게 Chicago 배경<\/strong>. 음악 산업에서 <strong>백인 음반 제작자가 흑인 음악가를 경제적·예술적으로 착취<\/strong><\/td>\n<\/tr>\n<tr>\n<td>1930s<\/td>\n<td><em>The Piano Lesson<\/em> (1987)<\/td>\n<td><strong>문화유산과 가족사<\/strong>를 둘러싼 갈등. 조상의 기억이 새겨진 <strong>피아노를 팔지 지킬지<\/strong> 논쟁<\/td>\n<\/tr>\n<tr>\n<td>1940s<\/td>\n<td><em>Seven Guitars<\/em> (1995)<\/td>\n<td><strong>흑인 남성 정체성<\/strong>의 복잡함, 제도적 불의, 꿈의 파괴. <strong>블루스 가수의 살인 미스터리<\/strong><\/td>\n<\/tr>\n<tr>\n<td>1950s<\/td>\n<td><strong><em>Fences<\/em><\/strong> (1985)<\/td>\n<td><strong>스포츠의 인종차별 장벽<\/strong>, 아버지와 아들의 <strong>세대 갈등<\/strong>, 이루지 못한 잠재력의 감정적 대가<\/td>\n<\/tr>\n<tr>\n<td>1960s<\/td>\n<td><em>Two Trains Running<\/em> (1990)<\/td>\n<td><strong>민권운동<\/strong>이 노동계층에 준 영향, 흑인 동네를 파괴하는 <strong>도시 재개발<\/strong>의 위협<\/td>\n<\/tr>\n<tr>\n<td>1970s<\/td>\n<td><em>Jitney<\/em> (1979)<\/td>\n<td>도시 경제 쇠퇴와 공동체의 생존. <strong>무허가 택시(jitney) 정류장<\/strong><\/td>\n<\/tr>\n<tr>\n<td>1980s<\/td>\n<td><em>King Hedley II<\/em> (1999)<\/td>\n<td><strong>레이건 시대<\/strong> 경제, 범죄, 흑인 노동계층의 공동체 도덕 붕괴<\/td>\n<\/tr>\n<tr>\n<td>1990s<\/td>\n<td><em>Radio Golf<\/em> (2005)<\/td>\n<td><strong>젠트리피케이션<\/strong>(부유한 개발이 가난한 주민을 내쫓음)과 역사적 과거·문화적 뿌리를 기억하는 일의 중요성<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<ul>\n<li>주의: 배경 연대 순서와 발표 순서가 다름. 가장 먼저 발표된 작품은 <em>Jitney<\/em>(1979), 가장 나중은 <em>Radio Golf<\/em>(2005).<\/li>\n<\/ul>"}, {"week": 13, "part": 2, "title": "<em>Fences<\/em> (1985)", "html": "<h4 class=\"sub\">문화적·역사적 배경<\/h4>\n<ul>\n<li>배경은 <strong>1957년<\/strong>, <strong>민권운동 이전(pre-Civil Rights era)<\/strong>.<\/li>\n<li>미국 스포츠의 <strong>인종 분리<\/strong> 역사, 특히 <strong>Negro Leagues<\/strong>와 <strong>MLB의 흑인 배제<\/strong>를 알아야 함.<\/li>\n<li>수십 년 동안 흑인 야구 선수들은 엄격한 인종 분리 규정 때문에 <strong>백인만 뛰는 MLB<\/strong>에서 배제됨 → 아프리카계 미국인들은 <strong>Negro Leagues<\/strong>를 만들어 뛰어난 흑인 선수들끼리 경기함.<\/li>\n<li><strong>1947년 Jackie Robinson<\/strong>이 인종 장벽을 깨고 <strong>첫 흑인 MLB 선수<\/strong>가 됨.<\/li>\n<li>그러나 전성기를 Negro Leagues에서 보낸 많은 나이 든 흑인 선수들에게 <strong>통합은 너무 늦게<\/strong> 옴.<\/li>\n<li>주인공 <strong>Troy Maxson<\/strong>은 Negro Leagues의 스타였지만 MLB가 통합될 무렵 <strong>\"너무 늙었다(too old)\"<\/strong>고 여겨짐 → 이 역사적 현실이 <strong>백인 사회에 대한 깊은 원한<\/strong>의 바탕.<\/li>\n<li><span class=\"memo\">필기<\/span> segregation(분리) ↔ integration(통합)<\/li>\n<\/ul>\n<h4 class=\"sub\">인물과 갈등<\/h4>\n<table>\n<thead>\n<tr>\n<th>인물<\/th>\n<th>설명<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td><strong>Troy Maxson<\/strong><\/td>\n<td><strong>53세<\/strong> 아프리카계 미국인 <strong>쓰레기 수거원<\/strong>, 전 Negro League 야구 스타. 성실하지만 결함이 큼. 주된 갈등은 <strong>억누르는 아들 Cory<\/strong>, <strong>배신한 아내 Rose<\/strong>와의 관계<\/td>\n<\/tr>\n<tr>\n<td><strong>Rose Maxson<\/strong><\/td>\n<td><strong>18년<\/strong> 함께한 충실하고 따뜻한 아내. 가족에게 안정을 줌. Troy의 <strong>외도<\/strong>를 알게 되면서 갈등이 폭발해 그에게 <strong>감정적 경계<\/strong>를 세움<\/td>\n<\/tr>\n<tr>\n<td><strong>Cory Maxson<\/strong><\/td>\n<td>Troy와 Rose의 10대 아들. <strong>체육 장학금<\/strong>으로 대학에 갈 기회가 있는 재능 있는 고교 <strong>미식축구<\/strong> 선수. 아버지가 <strong>질투와 두려움<\/strong> 때문에 꿈을 막음<\/td>\n<\/tr>\n<tr>\n<td><strong>Gabriel Maxson<\/strong><\/td>\n<td>Troy의 남동생. <strong>2차 대전<\/strong>에서 머리를 심하게 다쳐 머리에 <strong>금속판<\/strong>이 있음. 자신이 <strong>대천사 가브리엘<\/strong>이라고 믿음. 그의 순수함과, Troy가 <strong>Gabriel의 장애 보상금으로 집을 산 죄책감<\/strong>이 긴장을 만듦<\/td>\n<\/tr>\n<tr>\n<td><strong>Jim Bono<\/strong><\/td>\n<td>Troy의 가장 친한 친구이자 동료 쓰레기 수거원. <strong>감옥에서부터<\/strong> 친구. Troy의 <strong>외도와 Rose에 대한 대우<\/strong> 때문에 존경을 잃으면서 긴장이 생김<\/td>\n<\/tr>\n<tr>\n<td><strong>Lyons Maxson<\/strong><\/td>\n<td>Troy가 <strong>이전 결혼<\/strong>에서 낳은 큰아들. <strong>34세 재즈 음악가<\/strong>로 전통적인 노동을 거부. <strong>돈<\/strong>과 <strong>의미 있는 삶<\/strong>에 대한 생각 차이로 Troy와 갈등<\/td>\n<\/tr>\n<tr>\n<td><strong>Raynell Maxson<\/strong><\/td>\n<td>Troy가 <strong>Alberta<\/strong>와의 외도로 낳은 <strong>혼외 딸<\/strong>(아기). 가족을 시험하지만 Troy가 죽은 뒤 Rose와 Cory에게 <strong>치유와 화합<\/strong>을 가져옴<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<ul>\n<li><span class=\"memo\">필기<\/span> 인물 관계: Troy – Rose(아내) – Cory(아들) / Lyons(이전 결혼의 아들) / Gabriel(남동생) / Jim Bono(친구) / Alberta(외도 상대) → Raynell(외도로 낳은 딸)<\/li>\n<\/ul>\n<h4 class=\"sub\">줄거리<\/h4>\n<ul>\n<li><strong>1막<\/strong>: <strong>1957년<\/strong> Pittsburgh의 Maxson 집 <strong>뒷마당<\/strong>. Troy와 친구 Bono가 일주일 쓰레기 수거를 마치고 <strong>진(gin)<\/strong>을 마심. Troy는 왜 <strong>흑인은 쓰레기 트럭을 운전하지 못하는지<\/strong> 상사에게 항의하고 있음. 1막 내내 <strong>인종차별로 메이저리그에서 배제된<\/strong> 쓰라린 과거를 드러냄. 그 트라우마 때문에 Cory의 대학 미식축구 꿈을 <strong>격렬하게 반대<\/strong>하며 \"백인은 흑인 소년이 스포츠로 성공하게 두지 않는다\"고 주장. 시대가 바뀌었다는 Rose의 간청에도 <strong>대학 스카우트의 허가서에 서명을 거부<\/strong>하고 Cory에게 <strong>동네 식료품점 일<\/strong>을 계속하라고 요구. 한편 Troy는 <strong>Alberta<\/strong>와 몰래 외도 중.<\/li>\n<li><strong>2막<\/strong>: 갈등이 급격히 고조. Troy가 Rose에게 <strong>Alberta가 자기 아이를 임신했다<\/strong>고 고백. Rose는 자기 삶을 그를 위해 희생했다며 무너짐. 곧 Alberta는 딸 <strong>Raynell<\/strong>을 낳다가 <strong>사망<\/strong>. Troy는 엄마 없는 아이를 키워 달라고 Rose에게 애원 → Rose는 순진한 아기를 돌보기로 하지만 Troy에게 <strong>\"a womanless man\"<\/strong>이라고 엄격하게 말하며 <strong>부부 관계를 완전히 끊음<\/strong>. Troy와 Cory의 갈등이 <strong>몸싸움<\/strong>으로 절정에 달함. Cory가 Troy를 무시하자 <strong>야구 방망이<\/strong>로 싸우고, Troy가 이겨 <strong>Cory를 영원히 집에서 내쫓음<\/strong>.<\/li>\n<li><strong>결말 (8년 뒤 1965년, Troy의 장례식 날)<\/strong>: Cory가 <strong>해병대 상병(Corporal)<\/strong> 군복을 입고 돌아옴. 아직 화가 나서 처음엔 아버지 장례식에 가지 않으려 함. Rose가 장례식을 피한다고 남자가 되는 게 아니라고 <strong>다정하지만 단호하게<\/strong> 가르침. 어린 <strong>이복동생 Raynell<\/strong>과의 따뜻한 순간 덕분에 Cory가 원한을 내려놓음. 마지막으로 Gabriel이 와서 Troy를 위해 천국의 문을 열려고 <strong>트럼펫<\/strong>을 불지만 <strong>소리가 나지 않음<\/strong>. Gabriel이 <strong>영적이고 오래된 춤<\/strong>을 추자 하늘이 마법처럼 열리며 <strong>용서와 영적 해방<\/strong>으로 끝남.<\/li>\n<\/ul>\n<h4 class=\"sub\">주제<\/h4>\n<table>\n<thead>\n<tr>\n<th>주제<\/th>\n<th>내용<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td><strong>인종차별의 유산과 아메리칸 드림<\/strong><\/td>\n<td>역사적 인종차별이 흑인 시민의 아메리칸 드림을 어떻게 파괴하는지 보여줌. 꺾인 야구의 꿈이 Troy를 <strong>냉소적인 사람<\/strong>으로 만들고, 그는 <strong>두려움과 잘못된 보호심<\/strong>으로 아들의 미래를 적극적으로 망침<\/td>\n<\/tr>\n<tr>\n<td><strong>세대 갈등<\/strong><\/td>\n<td>극심한 분리를 견디며 <strong>생존과 의무<\/strong>에만 집중한 Troy 세대 ↔ <strong>인종 통합, 평등한 기회, 열정을 좇을 권리<\/strong>를 기대하는 Cory 세대의 심한 충돌<\/td>\n<\/tr>\n<tr>\n<td><strong>의무 vs 사랑<\/strong><\/td>\n<td>Troy는 아버지의 유일한 책임이 <strong>음식, 집, 옷<\/strong>을 주는 것이라고 믿음. Cory에게 그를 <strong>\"like\"(좋아할)<\/strong> 필요는 없고 부양만 하면 된다고 말함. Rose는 가족에게 경제적 의무만이 아니라 <strong>정서적 따뜻함과 사랑<\/strong>이 필요하다고 주장<\/td>\n<\/tr>\n<tr>\n<td><strong>배신<\/strong><\/td>\n<td>Troy는 <strong>외도로 아내를<\/strong>, <strong>정신병원에 보내고 돈을 가져가 동생 Gabriel을<\/strong>, <strong>대학 교육의 기회를 망쳐 아들을<\/strong> 배신함<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<ul>\n<li><span class=\"memo\">필기<\/span> Troy: 자신이 Cory를 좋아할 필요 X, 부양만 하면 됨<\/li>\n<\/ul>\n<h4 class=\"sub\">상징<\/h4>\n<table>\n<thead>\n<tr>\n<th>상징<\/th>\n<th>의미<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td><strong>울타리(The Fence)<\/strong><\/td>\n<td>마당에 세우는 울타리가 <strong>가장 중요한 상징<\/strong>. <strong>Rose에게는 사랑과 보호<\/strong>: 가족을 안전하게 안에 두고 싶음. <strong>Troy에게는<\/strong> 그를 메이저리그에서 막은 <strong>인종차별의 장벽<\/strong>, 그리고 <strong>감정적 위협(결국엔 죽음의 형상)<\/strong>을 막아 내고 싶은 욕구<\/td>\n<\/tr>\n<tr>\n<td><strong>야구(Baseball)<\/strong><\/td>\n<td>Troy의 <strong>궁극적인 인생 은유<\/strong>. 외도를 Rose에게 18년 동안 <strong>\"standing on first base\"(1루에 서 있었다)<\/strong>가 <strong>\"steal second\"(2루를 훔치고)<\/strong> 싶었다고 설명. Cory를 야구 용어로 위협(<strong>\"strike one,\" \"strike two\"<\/strong>). 결국 <strong>야구에서의 실패가 개인적 삶의 실패<\/strong>를 비춤<\/td>\n<\/tr>\n<tr>\n<td><strong>Gabriel의 트럼펫<\/strong><\/td>\n<td>부서진 트럼펫은 Gabriel과 <strong>신의 연결<\/strong>. 마지막에 트럼펫이 울리지 않자 Gabriel은 <strong>자기 몸(아프리카에 뿌리를 둔 춤)<\/strong>으로 천국 문을 열어야 함 → <strong>영적 구원은 서양 종교의 도구만이 아니라 자기 유산 안에서<\/strong> 온다는 상징<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<ul>\n<li><span class=\"memo\">필기<\/span> 울타리 → Rose: 사랑·보호 / Troy: 방어벽<\/li>\n<\/ul>"}, {"week": 14, "part": 1, "title": "David Henry Hwang (1957–)", "html": "<h4 class=\"sub\">생애와 가족<\/h4>\n<ul>\n<li><strong>1957년 캘리포니아 Los Angeles<\/strong> 출생, 중국 이민자 부모<\/li>\n<li>아버지 <strong>Henry Y. Hwang<\/strong>: 은행가, American Dream을 굳게 믿음 / 어머니: 피아노 교사<\/li>\n<li>중산층의 동화된 환경에서 자라 <strong>서양 문화와 서구화된 기독교<\/strong>의 영향을 받음 → 나중에 아시아계 미국인 정체성 탐구의 중심 주제가 됨<\/li>\n<li><strong>1979년 Stanford<\/strong> 영문학 학사<\/li>\n<\/ul>\n<h4 class=\"sub\">극작가 경력 — Trilogy of Chinese America<\/h4>\n<table>\n<thead>\n<tr>\n<th>작품<\/th>\n<th>연도<\/th>\n<th>내용<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td><strong><em>FOB<\/em><\/strong> (Fresh Off the Boat)<\/td>\n<td>1980<\/td>\n<td><strong>Off-Broadway<\/strong> 초연. 새로 온 중국 이민자(<strong>FOBs<\/strong>)와 미국에서 태어나 동화된 중국인(<strong>ABCs<\/strong>)의 갈등과 대비<\/td>\n<\/tr>\n<tr>\n<td><strong><em>The Dance and the Railroad<\/em><\/strong><\/td>\n<td>1981<\/td>\n<td><strong>1867년 중국인 철도 노동자 파업<\/strong>이 배경. 등장인물 2명, 그중 한 명은 전 <strong>경극 배우<\/strong>. 미국 서부 건설의 고된 육체노동 ↔ 전통 중국 공연의 예술적 수련<\/td>\n<\/tr>\n<tr>\n<td><strong><em>Family Devotions<\/em><\/strong><\/td>\n<td>1981<\/td>\n<td>어두운 코미디. <strong>서양 종교와 물질주의<\/strong>가 부유한 중국계 미국인 가족에 미친 영향. Hwang 자신의 성장 과정에서 영감<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<h4 class=\"sub\">세계적 명성 — <em>M. Butterfly<\/em> (1988)<\/h4>\n<ul>\n<li><strong>1988년 Broadway<\/strong> 초연, <strong>Tony Award 최우수 연극상<\/strong>과 <strong>Drama Desk Award<\/strong> 등 수상<\/li>\n<li><strong>영감:<\/strong> Puccini의 <strong>1904년 오페라 <em>Madama Butterfly<\/em><\/strong>를 <strong>해체(deconstruction, 비판적으로 분해)<\/strong>한 작품. 프랑스 외교관 <strong>Bernard Boursicot<\/strong>와 남성 경극 배우이자 스파이 <strong>Shi Pei Pu<\/strong>의 실제 <strong>20년<\/strong> 관계 보도에서 영감<\/li>\n<li><strong>인물<\/strong><\/li>\n<li><strong>Rene Gallimard:<\/strong> 베이징에 사는 하급 프랑스 외교관. 힘 있고 남성적이라고 느끼고 싶어 함<\/li>\n<li><strong>Song Liling:<\/strong> 여성 배역(<strong>dan 旦<\/strong>)을 연기하는 경극 스타, <strong>중국 공산당 정부의 스파이<\/strong><\/li>\n<li><strong>줄거리:<\/strong> Gallimard는 Song을 Puccini 오페라의 주인공처럼 완벽하고 순종적인 \"Oriental\" 여성이라고 믿음 → Song은 <strong>20년<\/strong> 동안 이 환상을 유지하며 서양의 아시아 여성 고정관념을 이용해 정치 기밀을 빼냄 → 두 사람은 프랑스에서 <strong>반역죄로 체포<\/strong> → 법정에서 Song이 <strong>남성<\/strong>이라는 사실이 드러남 → Gallimard는 속았다는 것, 이상적인 \"Butterfly\"가 없다는 것을 받아들이지 못하고 <strong>Song의 경극 의상<\/strong>을 입고 자살<\/li>\n<\/ul>\n<h4 class=\"sub\">뮤지컬·오페라·TV 작가 경력<\/h4>\n<table>\n<thead>\n<tr>\n<th>분야<\/th>\n<th>작품<\/th>\n<th>내용<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>뮤지컬<\/td>\n<td><strong><em>Aida<\/em><\/strong> (2000)<\/td>\n<td>디즈니 뮤지컬 대본(book) 공동 집필, <strong>Elton John·Tim Rice<\/strong>와 함께<\/td>\n<\/tr>\n<tr>\n<td>뮤지컬<\/td>\n<td><strong><em>Flower Drum Song<\/em><\/strong> (원작 1958, 개작 2002)<\/td>\n<td>원작은 <strong>Richard Rodgers<\/strong> 작곡, <strong>Oscar Hammerstein II<\/strong> 작사. Hwang이 아시아계 미국인의 경험을 더 진정성 있게 보여 주도록 개작<\/td>\n<\/tr>\n<tr>\n<td>오페라<\/td>\n<td><strong><em>Dream of the Red Chamber<\/em><\/strong> (2016)<\/td>\n<td>중국 고전 소설이 원작, 리브레토 공동 집필<\/td>\n<\/tr>\n<tr>\n<td>뮤지컬<\/td>\n<td><strong><em>Soft Power<\/em><\/strong> (2018)<\/td>\n<td>정치 <strong>메타 뮤지컬<\/strong>. <strong><em>The King and I<\/em>를 뒤집어<\/strong>, 중국인 경영자가 <strong>2016년 대선 이후 Hillary Clinton<\/strong>을 도우러 미국에 감<\/td>\n<\/tr>\n<tr>\n<td>TV<\/td>\n<td><strong><em>The Affair<\/em><\/strong> (2014–2019)<\/td>\n<td>골든글로브 수상 드라마의 작가이자 컨설팅 프로듀서<\/td>\n<\/tr>\n<\/tbody>\n<\/table>"}, {"week": 14, "part": 2, "title": "<em>Yellow Face<\/em> (2007)", "html": "<h4 class=\"sub\">배경과 <em>Miss Saigon<\/em> 논란<\/h4>\n<ul>\n<li><strong>2007년 Los Angeles<\/strong> 초연. <strong>반자전적 media farce<\/strong>(빠르게 전개되는 풍자 코미디)<\/li>\n<li>1990년대 초 Hwang이 실제로 겪은 일에서 나옴<\/li>\n<li><em>Miss Saigon<\/em>이 Broadway로 옮겨 갈 때 <strong>백인 영국 배우 Jonathan Pryce<\/strong>가 유라시아계 인물 <strong>\"The Engineer\"<\/strong> 역을 맡음. 눈 보형물과 브론저(<strong>\"yellowface\"<\/strong>) 사용<\/li>\n<li>Hwang이 이 캐스팅에 항의 → 그 대응으로 <strong><em>Face Value<\/em><\/strong>를 씀<\/li>\n<li><em>Face Value<\/em>는 크게 실패: Broadway <strong>프리뷰 중 폐막<\/strong>, 수백만 달러 손실, 경력의 큰 걸림돌<\/li>\n<li><em>Yellow Face<\/em>는 그 실패에 대한 <strong>유머러스하고 성찰적인 응답<\/strong><\/li>\n<\/ul>\n<h4 class=\"sub\">인물<\/h4>\n<table>\n<thead>\n<tr>\n<th>인물<\/th>\n<th>설명<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td><strong>DHH<\/strong> (David Henry Hwang)<\/td>\n<td>주인공, 극작가 본인을 허구화한 인물<\/td>\n<\/tr>\n<tr>\n<td><strong>Marcus Gee<\/strong><\/td>\n<td>DHH가 실수로 아시아계 미국인 역에 캐스팅한 <strong>백인 배우<\/strong><\/td>\n<\/tr>\n<tr>\n<td><strong>HYH<\/strong> (Henry Y. Hwang)<\/td>\n<td>DHH의 아버지, 미국과 은행업을 사랑하는 자랑스러운 이민자<\/td>\n<\/tr>\n<tr>\n<td>여러 미디어 인물 (예: <strong>Jane Krakowski<\/strong>)<\/td>\n<td>배우들이 실제 정치인, 기자, 유명인을 연기해 <strong>다큐멘터리 같은 느낌<\/strong>을 줌<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<h4 class=\"sub\">줄거리<\/h4>\n<p><strong>1막 — 연극계<\/strong><\/p>\n<ol>\n<li><strong>1990년<\/strong>, DHH가 <em>Miss Saigon<\/em> Broadway 공연에 대한 공개 항의를 이끔. yellowface는 인종차별이고 아시아계 배우의 기회를 빼앗는다고 주장<\/li>\n<li>그러나 DHH는 항의에서 발을 빼고, <strong>Pryce는 결국 그 역을 연기해 Tony Award 수상<\/strong><\/li>\n<li>인종의 유동성을 증명하려고 DHH가 아시아계 주연이 필요한 <em>Face Value<\/em>를 씀<\/li>\n<li>오디션에서 <strong>Marcus G. Dahlman<\/strong>에게 끌려 백인 외모를 무의식적으로 무시하고 캐스팅 → 알았을 때는 이미 늦음<\/li>\n<li>위선자 소리를 들을까 봐 은폐: 성을 빼고 <strong>\"Marcus Gee\"<\/strong>로 부르게 하고, 아시아계 뿌리를 가진 <strong>\"Siberian Jew\"<\/strong>라는 가짜 혈통을 만듦<\/li>\n<li><em>Face Value<\/em>는 프리뷰 중 폐막, DHH 경력은 타격 → 반대로 Marcus는 승승장구: <strong><em>The King and I<\/em><\/strong> 순회공연 캐스팅, 아시아계 배우 공동체 합류, <strong>\"Asian American role model\"<\/strong> 상 수상, DHH보다 더 열정적인 아시아계 인권 운동가가 됨<\/li>\n<\/ol>\n<p><strong>2막 — 미국 정치 (1990년대 후반)<\/strong><\/p>\n<ol>\n<li>HYH는 LA에서 <strong>Far East National Bank<\/strong>를 세운 부유하고 <strong>보수적인<\/strong> 이민자. American Dream을 믿고 정치 후원을 자주 함<\/li>\n<li><strong>Clinton 행정부<\/strong> 시절 <strong>중국발 불법 선거자금<\/strong> 스캔들 → 정부와 언론이 HYH의 은행을 포함한 중국계 은행을 조사<\/li>\n<li>허구화된 <strong><em>New York Times<\/em> 기자<\/strong>(당시 언론의 <strong>인종 프로파일링<\/strong>을 대표)가 HYH가 중국계라서 공산당 정부에 몰래 충성할 거라고 가정함<\/li>\n<li>기자는 DHH가 아버지 은행의 <strong>이사<\/strong>라는 것을 알아내고 협박: 은행에 대한 폭로 기사 + Marcus의 인종 진실 폭로<\/li>\n<li>HYH는 간첩이나 불법 모금으로 유죄를 받은 적이 없지만 은행 평판은 무너짐. 자기 나라에서 <strong>\"perpetual foreigner\"<\/strong>로 보이는 스트레스로 무너짐<\/li>\n<li>HYH는 American Dream에 대한 믿음을 잃고 사망. 주류 사회에게 자신은 언제나 <strong>\"중국인이 먼저, 미국인은 그다음\"<\/strong>이라는 것을 깨달음<\/li>\n<\/ol>\n<p><strong>결말<\/strong><\/p>\n<ul>\n<li>DHH는 자기 운동의 한계와 결점을 마주하고, Marcus를 자기 삶에서 <strong>\"해고\"<\/strong>함(서사에서 상징적으로 추방)<\/li>\n<li>DHH는 인종이 <strong>불완전하고 지저분한 사회적 구성물<\/strong>이라는 것을 받아들이고, 순수한 아시아계 정체성을 위해 싸우기보다 <strong>아버지의 복잡한 유산을 기리며<\/strong> 평화를 찾음<\/li>\n<li>한편 Marcus는 여전히 아시아인으로 살며 중국 <strong>Dong 소수민족 마을<\/strong>로 \"문화적 뿌리\"를 찾으러 감. 전통 노래와 춤 <strong>Ta-ge<\/strong>를 배우며 진정한 영적 연결을 느낌<\/li>\n<li>남는 질문: 백인이 그 문화를 토박이보다 더 적극적으로 존중하고 체화한다면, 그 정체성은 누구의 것인가?<\/li>\n<\/ul>\n<blockquote>\n<p>참고: <strong>2013년<\/strong> <em>Yellow Face<\/em>는 <strong>Jeff Liu<\/strong>가 연출·각색한 <strong>2부작 YouTube 영상<\/strong>으로 만들어짐<\/p>\n<\/blockquote>\n<h4 class=\"sub\">핵심 주제<\/h4>\n<table>\n<thead>\n<tr>\n<th>주제<\/th>\n<th>내용<\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td><strong>인종: 생물학 vs 연기(Performance)<\/strong><\/td>\n<td>인종은 고정된 생물학적 특징인가, 누군가 연기할 수 있는 사회적 구성물인가? Marcus는 아시아인 피가 없는데도 DHH보다 더 효과적인 아시아계 운동가가 됨<\/td>\n<\/tr>\n<tr>\n<td><strong>American Dream<\/strong><\/td>\n<td>HYH는 미국의 절대적 공정함을 믿는 낙관적 이민자. 중국계라는 이유만으로 조사받고 마음이 무너짐 → 소수자에게 American Dream은 <strong>한계가 있고 조건부<\/strong>라는 것을 드러냄<\/td>\n<\/tr>\n<tr>\n<td><strong>Dong 마을과 Ta-ge<\/strong><\/td>\n<td>Marcus는 신체적 인종을 넘어서는 영적 소속감과 <strong>\"authenticity\"<\/strong>를 찾음 → 문화적 연결과 공감은 진정한 참여로 얻을 수 있고, 누가 문화를 주장할 <strong>\"권리\"<\/strong>가 있는지의 경계를 흐림<\/td>\n<\/tr>\n<\/tbody>\n<\/table>\n<h4 class=\"sub\">비교: 연기로서의 인종 — <em>M. Butterfly<\/em> vs <em>Yellow Face<\/em><\/h4>\n<p>두 작품 모두 <strong>meta-theater<\/strong>(스스로를 공연이라고 자각하는 연극)로 정체성을 탐구하지만 \"연기\"를 다르게 다룸.<\/p>\n<table>\n<thead>\n<tr>\n<th><\/th>\n<th><em>M. Butterfly<\/em><\/th>\n<th><em>Yellow Face<\/em><\/th>\n<\/tr>\n<\/thead>\n<tbody>\n<tr>\n<td>무엇이 연기되나<\/td>\n<td><strong>인종과 젠더<\/strong><\/td>\n<td><strong>인종<\/strong><\/td>\n<\/tr>\n<tr>\n<td>연기하는 방식<\/td>\n<td><strong>속임수, 의상, 화장<\/strong>, 서양 고정관념 조작<\/td>\n<td><strong>문화적 전유와 사회적 낙인(labeling)<\/strong><\/td>\n<\/tr>\n<tr>\n<td>핵심 인물<\/td>\n<td>Song Liling이 \"순종적인 아시아 여성\"을 연기해 <strong>백인 남성의 시선<\/strong>을 이용, 정치 권력을 얻음<\/td>\n<td>Marcus는 <strong>화장을 하지 않음<\/strong>. 아시아계에게 기대되는 문화적·정치적 행동을 잘 해내서 사회가 그를 아시아인으로 받아들임<\/td>\n<\/tr>\n<\/tbody>\n<\/table>"}]};
+const CHEER_T = "연우 최고야! 너무 멋지다.";
+const CHEER_S = "시험 잘 보길 바래.<br>항상 응원할게!";
+
+/* ---------- storage ---------- */
+const KEY = "theaterQuiz.v1";
+let store = {};
+try { store = JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { store = {}; }
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} }
+
+/* ---------- tabs ---------- */
+const tabs = {study: document.getElementById('tab-study'), quiz: document.getElementById('tab-quiz')};
+function showTab(name){
+  for (const k in tabs){
+    tabs[k].setAttribute('aria-selected', k === name);
+    document.getElementById(k).hidden = k !== name;
+  }
+  window.scrollTo(0, 0);
+}
+tabs.study.onclick = () => showTab('study');
+tabs.quiz.onclick = () => showTab('quiz');
+
+/* ---------- study ---------- */
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function wrapTables(html){ return html.replace(/<table>/g,'<div class="tbl"><table>').replace(/<\/table>/g,'</table></div>'); }
+const chipsEl = document.getElementById('chips'), listEl = document.getElementById('studyList');
+const WEEKS = ['all','overview',9,10,11,12,13,14];
+const WLABEL = {all:'전체', overview:'한눈에 보기', 9:'9주', 10:'10주', 11:'11주', 12:'12주', 13:'13주', 14:'14주'};
+let curWeek = 'all';
+function renderChips(){
+  chipsEl.innerHTML = WEEKS.map(w => `<button class="chip" data-w="${w}" aria-pressed="${String(w)===String(curWeek)}">${WLABEL[w]}</button>`).join('');
+  chipsEl.querySelectorAll('.chip').forEach(b => b.onclick = () => { curWeek = b.dataset.w; renderChips(); renderStudy(); window.scrollTo(0, 0); });
+}
+function renderStudy(){
+  let h = '';
+  if (curWeek === 'all' || curWeek === 'overview'){
+    h += `<details class="card" ${curWeek==='overview'?'open':''}><summary><span class="wk">요약</span><span class="stitle">한눈에 보기 · 주차별 키워드와 연결고리</span></summary><div class="cbody">${wrapTables(STUDY.overview)}</div></details>`;
+  }
+  if (curWeek !== 'overview'){
+    for (const p of STUDY.parts){
+      if (curWeek !== 'all' && String(p.week) !== String(curWeek)) continue;
+      h += `<details class="card" ${curWeek!=='all'?'open':''}><summary><span class="wk">${p.week}주 ${p.part}</span><span class="stitle">${p.title}</span></summary><div class="cbody">${wrapTables(p.html)}</div></details>`;
+    }
+  }
+  listEl.innerHTML = h;
+}
+renderChips(); renderStudy();
+
+/* ---------- quiz ---------- */
+const $home = document.getElementById('qHome'), $run = document.getElementById('qRun'), $res = document.getElementById('qRes');
+const LET = ['A','B','C','D','E'];
+function shuffle(a){ a = a.slice(); for (let i = a.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function fmtQ(q){ return esc(q).replace(/\b(NOT)\b/g, '<span class="neg">NOT</span>'); }
+
+function renderSets(){
+  document.getElementById('sets').innerHTML = SETS.map(s => {
+    const b = store['set' + s.id];
+    const best = b == null ? '아직 안 풀었어요' : `최고 <b>${b}</b> / 10`;
+    return `<button class="set ${b===10?'perfect':''}" data-id="${s.id}"><span class="no">SET ${s.id}</span><span class="nm">${s.title}</span><span class="best">${best}</span></button>`;
+  }).join('');
+  document.querySelectorAll('.set').forEach(b => b.onclick = () => startSet(+b.dataset.id));
+}
+
+let run = null;
+function makeItems(list){
+  return list.map(({q, set}) => {
+    const order = shuffle([0,1,2,3,4]);
+    return { q, set, order, ans: order.indexOf(0), pick: null };
+  });
+}
+function startSet(id){
+  const s = SETS.find(x => x.id === id);
+  begin({ key: 'set' + id, label: `SET ${id} · ${s.title}`, items: makeItems(s.qs.map(q => ({q, set: s}))) , retry: () => startSet(id) });
+}
+function startRandomAll(){
+  const pool = SETS.flatMap(s => s.qs.map(q => ({q, set: s})));
+  begin({ key: null, label: '전 범위 랜덤 10문제', items: makeItems(shuffle(pool).slice(0, 10)), retry: startRandomAll });
+}
+function startWrongOnly(prev){
+  const wrong = prev.items.filter(it => it.pick !== it.ans).map(it => ({q: it.q, set: it.set}));
+  begin({ key: null, label: '틀린 문제 다시 풀기', items: makeItems(wrong), retry: () => startWrongOnly(prev) });
+}
+document.getElementById('rndSet').onclick = () => startSet(SETS[Math.floor(Math.random() * SETS.length)].id);
+document.getElementById('rndAll').onclick = startRandomAll;
+
+function begin(r){
+  run = r; run.i = 0;
+  $home.hidden = true; $res.hidden = true; $run.hidden = false;
+  drawQ(); window.scrollTo(0, 0);
+}
+function goHome(){
+  run = null; $run.hidden = true; $res.hidden = true; $home.hidden = false; renderSets(); window.scrollTo(0, 0);
+}
+function drawQ(){
+  const n = run.items.length, it = run.items[run.i], done = run.items.filter(x => x.pick != null).length;
+  const last = run.i === n - 1, all = done === n;
+  $run.innerHTML = `
+    <div class="qtop"><button class="back" id="qBack">← 세트 목록</button><span class="meta">${esc(run.label)}</span></div>
+    <div class="bar"><i style="width:${done / n * 100}%"></i></div>
+    <div class="dots">${run.items.map((x, k) => `<button class="dot ${x.pick!=null?'done':''} ${k===run.i?'cur':''}" data-k="${k}" aria-label="${k+1}번 문제">${k+1}</button>`).join('')}</div>
+    <div class="qcard">
+      <span class="qtag">${it.set.tag} · Q${run.i + 1}/${n}</span>
+      <p class="qtext">${fmtQ(it.q.q)}</p>
+      <div role="radiogroup">${it.order.map((oi, k) => `<button class="opt" role="radio" aria-checked="${it.pick===k}" data-k="${k}"><span class="lt">${LET[k]}</span><span>${esc(it.q.o[oi])}</span></button>`).join('')}</div>
+    </div>
+    <div class="nav">
+      <button class="btn ghost" id="qPrev" ${run.i===0?'disabled':''}>이전</button>
+      ${last ? `<button class="btn" id="qSubmit" ${all?'':'disabled'}>채점하기</button>` : `<button class="btn" id="qNext">다음</button>`}
+    </div>
+    <div class="hint">${all ? (last ? '' : '모두 풀었어요. 마지막 문제에서 채점할 수 있어요.') : `${n - done}문제 남았어요`}</div>`;
+  document.getElementById('qBack').onclick = () => { if (done === 0 || confirmLeave()) goHome(); };
+  $run.querySelectorAll('.dot').forEach(b => b.onclick = () => { run.i = +b.dataset.k; drawQ(); });
+  $run.querySelectorAll('.opt').forEach(b => b.onclick = () => {
+    it.pick = +b.dataset.k;
+    const nowAll = run.items.every(x => x.pick != null);
+    if (!last && !nowAll) { drawQ(); setTimeout(() => { run.i++; drawQ(); }, 220); }
+    else drawQ();
+  });
+  const p = document.getElementById('qPrev'); if (p) p.onclick = () => { run.i--; drawQ(); };
+  const nx = document.getElementById('qNext'); if (nx) nx.onclick = () => { run.i++; drawQ(); };
+  const sb = document.getElementById('qSubmit'); if (sb) sb.onclick = grade;
+}
+let leaveArmed = 0;
+function confirmLeave(){
+  const now = Date.now();
+  if (now - leaveArmed < 2500) return true;
+  leaveArmed = now;
+  const h = $run.querySelector('.hint'); if (h) h.textContent = '한 번 더 누르면 세트 목록으로 나가요 (푼 기록은 사라져요)';
+  return false;
+}
+
+function grade(){
+  const items = run.items, n = items.length;
+  const score = items.filter(it => it.pick === it.ans).length;
+  if (run.key){ store[run.key] = Math.max(store[run.key] || 0, score); save(); }
+  const perfect = score === n;
+  const anyWrong = score < n;
+  let h = '';
+  if (perfect){
+    h += `<div class="cheer"><div class="confetti" id="conf"></div><div class="t">${CHEER_T}</div><div class="s">${CHEER_S}</div></div>`;
+  }
+  h += `<div class="score"><div class="big">${score}<small> / ${n}</small></div><div class="lbl">${esc(run.label)}</div></div>`;
+  h += items.map((it, k) => {
+    const ok = it.pick === it.ans;
+    return `<div class="rv">
+      <div class="h"><span class="mk ${ok?'o':'x'}">${ok?'정답':'오답'}</span><b>Q${k+1}</b><span class="tagline">${it.set.tag}</span></div>
+      <p class="qq">${fmtQ(it.q.q)}</p>
+      ${it.order.map((oi, j) => {
+        const cls = j === it.ans ? 'ans' : (j === it.pick ? 'wrong' : '');
+        const note = j === it.ans ? ' (정답)' : (j === it.pick ? ' (내 선택)' : '');
+        return `<div class="ro ${cls}"><b>${LET[j]}</b><span>${esc(it.q.o[oi])}${note ? `<strong>${note}</strong>` : ''}</span></div>`;
+      }).join('')}
+      <div class="exp">${esc(it.q.e)}</div>
+    </div>`;
+  }).join('');
+  h += `<div class="sticky-actions">
+    <button class="btn" id="rAgain">다시 풀기</button>
+    ${anyWrong ? '<button class="btn alt" id="rWrong">틀린 문제만</button>' : ''}
+    <button class="btn ghost" id="rHome">세트 목록</button></div>`;
+  const prev = run;
+  $run.hidden = true; $res.hidden = false; $res.innerHTML = h; window.scrollTo(0, 0);
+  document.getElementById('rAgain').onclick = prev.retry;
+  const w = document.getElementById('rWrong'); if (w) w.onclick = () => startWrongOnly(prev);
+  document.getElementById('rHome').onclick = goHome;
+  if (perfect) confetti();
+}
+function confetti(){
+  const box = document.getElementById('conf'); if (!box) return;
+  const colors = ['#c89b3c','#e0607e','#7a1f2b','#f2b134','#5aa9e6','#7bc47f'];
+  for (let i = 0; i < 46; i++){
+    const e = document.createElement('i');
+    e.style.left = Math.random() * 100 + '%';
+    e.style.background = colors[i % colors.length];
+    e.style.animationDuration = (1.6 + Math.random() * 1.6) + 's';
+    e.style.animationDelay = (Math.random() * .6) + 's';
+    box.appendChild(e);
+  }
+}
+renderSets();
+</script>
+</body>
+</html>
