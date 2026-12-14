@@ -184,7 +184,7 @@ footer{max-width:760px;margin:0 auto;padding:0 16px 30px;color:var(--muted);font
 <div class="modal" id="wishModal" hidden role="dialog" aria-modal="true" aria-labelledby="wishTitle">
   <div class="ticket">
     <div class="confetti" id="wishConf"></div>
-    <span class="stamp">100 / 100 CLEAR</span>
+    <span class="stamp">90점 달성 CLEAR</span>
     <div class="big" id="wishTitle">소원권 획득!</div>
     <div class="msg">무엇이든 들어줄 수 있는건<br>들어줄게!</div>
     <div class="cut"></div>
@@ -953,15 +953,16 @@ const LET = ['A','B','C','D','E'];
 function shuffle(a){ a = a.slice(); for (let i = a.length - 1; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 function fmtQ(q){ return esc(q).replace(/\b(NOT)\b/g, '<span class="neg">NOT</span>'); }
 
-function perfectCount(){ return SETS.filter(s => store['set' + s.id] === 10).length; }
+const WISH_GOAL = 90;
+function totalScore(){ return SETS.reduce((a, s) => a + (store['set' + s.id] || 0), 0); }
 function renderWish(){
-  const n = perfectCount(), el = document.getElementById('wishbar');
+  const n = totalScore(), el = document.getElementById('wishbar');
   if (store.wish){
     el.innerHTML = `<button class="wishbtn" id="wishOpen">🎟️ 소원권 다시 보기</button>`;
     document.getElementById('wishOpen').onclick = openWish;
   } else {
-    el.innerHTML = `100문제를 모두 맞히면(10세트 전부 10/10) <b>소원권</b>이 생겨요 · <b>${n * 10}</b> / 100
-      <div class="track"><i style="width:${n * 10}%"></i></div>`;
+    el.innerHTML = `10세트 최고 점수 합계가 <b>${WISH_GOAL}점</b> 이상이면 <b>소원권</b>이 생겨요 · <b>${n}</b> / ${WISH_GOAL}
+      <div class="track"><i style="width:${Math.min(100, n / WISH_GOAL * 100)}%"></i></div>`;
   }
 }
 function openWish(){
@@ -1055,7 +1056,7 @@ function grade(){
   const score = items.filter(it => it.pick === it.ans).length;
   if (run.key){ store[run.key] = Math.max(store[run.key] || 0, score); save(); }
   let newWish = false;
-  if (!store.wish && perfectCount() === SETS.length){
+  if (!store.wish && totalScore() >= WISH_GOAL){
     const d = new Date(); store.wish = `${d.getFullYear()}.${d.getMonth() + 1}.${d.getDate()}`; save(); newWish = true;
   }
   const perfect = score === n;
