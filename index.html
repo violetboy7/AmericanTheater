@@ -961,7 +961,7 @@ function renderWish(){
     el.innerHTML = `<button class="wishbtn" id="wishOpen">🎟️ 소원권 다시 보기</button>`;
     document.getElementById('wishOpen').onclick = openWish;
   } else {
-    el.innerHTML = `10세트 최고 점수 합계가 <b>${WISH_GOAL}점</b> 이상이면 <b>소원권</b>이 생겨요 · <b>${n}</b> / ${WISH_GOAL}
+    el.innerHTML = `10세트 최고 점수 합계가 <b>${WISH_GOAL}점</b> 이상이면 <b>특별한 선물</b>이 있어요 🎁 · <b>${n}</b> / ${WISH_GOAL}
       <div class="track"><i style="width:${Math.min(100, n / WISH_GOAL * 100)}%"></i></div>`;
   }
 }
